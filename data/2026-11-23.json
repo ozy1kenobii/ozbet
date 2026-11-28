@@ -26602,8 +26602,14 @@
    "away": {
     "name": "IFK Göteborg"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     1
+    ],
+    "ht": null
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -28542,8 +28548,14 @@
    "away": {
     "name": "Kalmar"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": null
+   },
    "flags": [],
    "provenance": {
     "fixture": {
