@@ -2,14 +2,14 @@
  "months": {
   "2026-11": {
    "rows": 5310,
-   "resulted": 468
+   "resulted": 482
   },
   "2026-12": {
-   "rows": 283,
+   "rows": 328,
    "resulted": 0
   }
  },
- "rows": 5593,
- "resulted": 468,
- "updated": "2026-12-01T12:22:31+03:00"
+ "rows": 5638,
+ "resulted": 482,
+ "updated": "2026-12-02T03:32:10+03:00"
 }
