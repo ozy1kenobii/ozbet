@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:29:55+03:00",
+ "generated_at": "2026-12-04T22:32:44+03:00",
  "overall": {
   "n": 139,
   "hit_rate": 0.6331,
@@ -8,7 +8,7 @@
    0.7086
   ],
   "avg_p": 0.6415,
-  "brier_1x2": 0.6026,
+  "brier_1x2": 0.6029,
   "staked": 139,
   "profit": -22.14,
   "roi": -0.1593,
@@ -27,7 +27,7 @@
    0.7086
   ],
   "avg_p": 0.6415,
-  "brier_1x2": 0.6026,
+  "brier_1x2": 0.6029,
   "staked": 139,
   "profit": -22.14,
   "roi": -0.1593,
@@ -112,7 +112,7 @@
     0.8794
    ],
    "avg_p": 0.5952,
-   "brier_1x2": 0.6031,
+   "brier_1x2": 0.6078,
    "staked": 9,
    "profit": -0.53,
    "roi": -0.0589,
@@ -973,7 +973,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 1.032
+   "trust": 1.034
   },
   {
    "market": "1",
@@ -995,7 +995,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 1.007
+   "trust": 1.005
   },
   {
    "market": "U2.5",
@@ -1017,7 +1017,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 0.9
+   "trust": 0.902
   },
   {
    "market": "O2.5",
@@ -1039,7 +1039,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 1.099
+   "trust": 1.097
   },
   {
    "market": "2",
@@ -1061,7 +1061,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 1.058
+   "trust": 1.057
   },
   {
    "market": "1X",
@@ -1083,7 +1083,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 0.938
+   "trust": 0.94
   },
   {
    "market": "X2",
@@ -1105,7 +1105,7 @@
    ],
    "value_n": 0,
    "value_roi": null,
-   "trust": 0.965
+   "trust": 0.967
   }
  ],
  "by_odds_band": [
@@ -1170,11 +1170,11 @@
   }
  ],
  "forecast": {
-  "n": 556,
-  "hit_rate": 0.5288,
+  "n": 557,
+  "hit_rate": 0.5278,
   "hit_ci": [
-   0.4872,
-   0.5699
+   0.4863,
+   0.569
   ],
   "avg_p": 0.5382,
   "by_conf": [
@@ -1190,11 +1190,11 @@
    },
    {
     "conf": "orta",
-    "n": 223,
-    "hit_rate": 0.4709,
+    "n": 224,
+    "hit_rate": 0.4688,
     "hit_ci": [
-     0.4064,
-     0.5363
+     0.4045,
+     0.5341
     ],
     "avg_p": 0.5184
    },
@@ -1210,31 +1210,31 @@
    }
   ],
   "score": {
-   "n": 417,
-   "hit_rate": 0.1175,
+   "n": 418,
+   "hit_rate": 0.1196,
    "hit_ci": [
-    0.09,
-    0.152
+    0.0919,
+    0.1542
    ],
    "avg_p": null
   },
   "goals": {
-   "n": 556,
-   "hit_rate": 0.6133,
+   "n": 557,
+   "hit_rate": 0.614,
    "hit_ci": [
-    0.5722,
-    0.6529
+    0.5729,
+    0.6535
    ],
-   "avg_p": 0.5995
+   "avg_p": 0.5993
   },
   "btts": {
-   "n": 556,
-   "hit_rate": 0.5755,
+   "n": 557,
+   "hit_rate": 0.5763,
    "hit_ci": [
-    0.5341,
-    0.616
+    0.5349,
+    0.6167
    ],
-   "avg_p": 0.5818
+   "avg_p": 0.5817
   },
   "n_retro": 139
  },
@@ -1262,7 +1262,7 @@
     0.7086
    ],
    "avg_p": 0.6415,
-   "brier_1x2": 0.6026,
+   "brier_1x2": 0.6029,
    "staked": 139,
    "profit": -22.14,
    "roi": -0.1593,
@@ -1345,53 +1345,53 @@
   }
  },
  "trust": {
-  "1": 1.007,
-  "X": 0.934,
-  "2": 1.058,
-  "BTTS_Y": 1.032,
-  "BTTS_N": 0.968,
-  "1X": 0.938,
-  "12": 1.03,
-  "X2": 0.965,
-  "U1.5": 0.972,
-  "U2.5": 0.9,
-  "O2.5": 1.099,
-  "O3.5": 1.089,
-  "U3.5": 0.91,
-  "O1.5": 1.018,
-  "HT_O0.5": 1.021,
-  "HT_U0.5": 0.981,
-  "HT_O1.5": 1.014,
-  "HT_U1.5": 0.986,
-  "1&U2.5": 0.945,
-  "X&U2.5": 0.933,
-  "2&U2.5": 0.983,
-  "1&O2.5": 1.098,
+  "1": 1.005,
+  "X": 0.937,
+  "2": 1.057,
+  "BTTS_Y": 1.034,
+  "BTTS_N": 0.966,
+  "1X": 0.94,
+  "12": 1.026,
+  "X2": 0.967,
+  "U1.5": 0.971,
+  "U2.5": 0.902,
+  "O2.5": 1.097,
+  "O3.5": 1.088,
+  "U3.5": 0.912,
+  "O1.5": 1.019,
+  "HT_O0.5": 1.023,
+  "HT_U0.5": 0.98,
+  "HT_O1.5": 1.013,
+  "HT_U1.5": 0.987,
+  "1&U2.5": 0.944,
+  "X&U2.5": 0.938,
+  "2&U2.5": 0.982,
+  "1&O2.5": 1.096,
   "X&O2.5": 1.003,
-  "2&O2.5": 1.033,
-  "BTTS_Y&U2.5": 0.968,
-  "BTTS_Y&O2.5": 1.062,
-  "BTTS_N&U2.5": 0.897,
-  "BTTS_N&O2.5": 1.08,
-  "G0-1": 0.962,
-  "G2-3": 0.943,
-  "G4-5": 1.086,
+  "2&O2.5": 1.032,
+  "BTTS_Y&U2.5": 0.973,
+  "BTTS_Y&O2.5": 1.06,
+  "BTTS_N&U2.5": 0.895,
+  "BTTS_N&O2.5": 1.079,
+  "G0-1": 0.96,
+  "G2-3": 0.945,
+  "G4-5": 1.084,
   "G6+": 1.016,
-  "ODD": 1.066,
-  "EVEN": 0.934,
-  "HT_BTTS_Y": 1.019,
-  "HT_BTTS_N": 0.955,
-  "HTFT_1/1": 1.01,
-  "HTFT_1/X": 0.96,
+  "ODD": 1.064,
+  "EVEN": 0.936,
+  "HT_BTTS_Y": 1.018,
+  "HT_BTTS_N": 0.957,
+  "HTFT_1/1": 1.009,
+  "HTFT_1/X": 0.959,
   "HTFT_1/2": 0.988,
-  "HTFT_X/1": 1.009,
-  "HTFT_X/X": 0.968,
-  "HTFT_X/2": 1.039,
+  "HTFT_X/1": 1.008,
+  "HTFT_X/X": 0.967,
+  "HTFT_X/2": 1.038,
   "HTFT_2/1": 1.03,
-  "HTFT_2/X": 1.014,
-  "HTFT_2/2": 0.982,
-  "MGH_1": 0.973,
-  "MGH_X": 0.895,
+  "HTFT_2/X": 1.02,
+  "HTFT_2/2": 0.981,
+  "MGH_1": 0.972,
+  "MGH_X": 0.899,
   "MGH_2": 1.1,
   "HT_1": 0.935,
   "HT_X": 1.052,
@@ -1438,9 +1438,9 @@
   },
   {
    "bin": "0.2-0.3",
-   "predicted": 0.2539,
-   "observed": 0.2399,
-   "n": 721
+   "predicted": 0.254,
+   "observed": 0.2407,
+   "n": 723
   },
   {
    "bin": "0.3-0.4",
@@ -1450,9 +1450,9 @@
   },
   {
    "bin": "0.4-0.5",
-   "predicted": 0.4484,
-   "observed": 0.5044,
-   "n": 228
+   "predicted": 0.4483,
+   "observed": 0.5022,
+   "n": 229
   },
   {
    "bin": "0.5-0.6",
@@ -1483,20 +1483,20 @@
   {
    "category": "ms",
    "title": "Maç sonucu",
-   "n": 4243,
+   "n": 4249,
    "model_brier": 0.2085,
-   "market_brier": 0.2021,
-   "model_logloss": 0.6063,
-   "market_logloss": 0.5914
+   "market_brier": 0.2023,
+   "model_logloss": 0.6064,
+   "market_logloss": 0.5916
   },
   {
    "category": "gol",
    "title": "Gol",
-   "n": 6774,
-   "model_brier": 0.2162,
-   "market_brier": 0.2117,
-   "model_logloss": 0.6195,
-   "market_logloss": 0.6085
+   "n": 6788,
+   "model_brier": 0.216,
+   "market_brier": 0.2115,
+   "model_logloss": 0.6192,
+   "market_logloss": 0.6082
   },
   {
    "category": "takim",
@@ -1510,20 +1510,20 @@
   {
    "category": "yari",
    "title": "Yarılar",
-   "n": 9360,
-   "model_brier": 0.1621,
-   "market_brier": 0.1611,
-   "model_logloss": 0.4891,
+   "n": 9378,
+   "model_brier": 0.162,
+   "market_brier": 0.161,
+   "model_logloss": 0.489,
    "market_logloss": 0.4864
   },
   {
    "category": "kombi",
    "title": "Kombine",
-   "n": 7016,
+   "n": 7026,
    "model_brier": 0.1407,
-   "market_brier": 0.1376,
-   "model_logloss": 0.4455,
-   "market_logloss": 0.4363
+   "market_brier": 0.1377,
+   "model_logloss": 0.4457,
+   "market_logloss": 0.4365
   }
  ],
  "calibration_markets": {
@@ -1531,56 +1531,56 @@
    {
     "bin": "0.0-0.1",
     "predicted": 0.0556,
-    "observed": 0.0593,
-    "n": 4080
+    "observed": 0.0595,
+    "n": 4087
    },
    {
     "bin": "0.1-0.2",
-    "predicted": 0.1535,
+    "predicted": 0.1536,
     "observed": 0.1563,
-    "n": 5258
+    "n": 5267
    },
    {
     "bin": "0.2-0.3",
     "predicted": 0.2486,
-    "observed": 0.2539,
-    "n": 5663
+    "observed": 0.254,
+    "n": 5674
    },
    {
     "bin": "0.3-0.4",
-    "predicted": 0.3463,
-    "observed": 0.3462,
-    "n": 3694
+    "predicted": 0.3464,
+    "observed": 0.3459,
+    "n": 3698
    },
    {
     "bin": "0.4-0.5",
     "predicted": 0.4527,
-    "observed": 0.4562,
-    "n": 4009
+    "observed": 0.4558,
+    "n": 4015
    },
    {
     "bin": "0.5-0.6",
     "predicted": 0.5403,
-    "observed": 0.5339,
-    "n": 2495
+    "observed": 0.5346,
+    "n": 2499
    },
    {
     "bin": "0.6-0.7",
     "predicted": 0.6516,
-    "observed": 0.6341,
-    "n": 1629
+    "observed": 0.6346,
+    "n": 1631
    },
    {
     "bin": "0.7-0.8",
     "predicted": 0.745,
-    "observed": 0.7288,
-    "n": 1781
+    "observed": 0.7289,
+    "n": 1785
    },
    {
     "bin": "0.8-0.9",
     "predicted": 0.824,
-    "observed": 0.7865,
-    "n": 342
+    "observed": 0.7872,
+    "n": 343
    },
    {
     "bin": "0.9-1.0",
@@ -1593,56 +1593,56 @@
    {
     "bin": "0.0-0.1",
     "predicted": 0.0521,
-    "observed": 0.0563,
-    "n": 4708
+    "observed": 0.0564,
+    "n": 4717
    },
    {
     "bin": "0.1-0.2",
     "predicted": 0.1534,
     "observed": 0.1617,
-    "n": 5200
+    "n": 5206
    },
    {
     "bin": "0.2-0.3",
     "predicted": 0.2464,
-    "observed": 0.2561,
-    "n": 5189
+    "observed": 0.2562,
+    "n": 5200
    },
    {
     "bin": "0.3-0.4",
     "predicted": 0.347,
-    "observed": 0.3397,
-    "n": 3456
+    "observed": 0.3394,
+    "n": 3459
    },
    {
     "bin": "0.4-0.5",
     "predicted": 0.4545,
-    "observed": 0.4549,
-    "n": 3906
+    "observed": 0.4545,
+    "n": 3914
    },
    {
     "bin": "0.5-0.6",
     "predicted": 0.5413,
-    "observed": 0.5323,
-    "n": 2510
+    "observed": 0.5326,
+    "n": 2514
    },
    {
     "bin": "0.6-0.7",
     "predicted": 0.6466,
-    "observed": 0.6391,
-    "n": 1582
+    "observed": 0.6393,
+    "n": 1583
    },
    {
     "bin": "0.7-0.8",
-    "predicted": 0.75,
-    "observed": 0.728,
-    "n": 1669
+    "predicted": 0.7501,
+    "observed": 0.7282,
+    "n": 1674
    },
    {
     "bin": "0.8-0.9",
     "predicted": 0.8321,
-    "observed": 0.8122,
-    "n": 735
+    "observed": 0.8125,
+    "n": 736
    }
   ]
  },
