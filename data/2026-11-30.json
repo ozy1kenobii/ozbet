@@ -24896,8 +24896,14 @@
    "away": {
     "name": "Cracovia"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     1
+    ],
+    "ht": null
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -30918,8 +30924,14 @@
    "away": {
     "name": "Hamkam"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": null
+   },
    "flags": [],
    "provenance": {
     "fixture": {
