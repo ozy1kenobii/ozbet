@@ -1,113 +1,6 @@
 {
 "runs": [
 {
-"t": "2026-11-28T21:33:51+03:00",
-"label": "18:30",
-"inputs": {
-"xg": false,
-"elo": false,
-"consensus_sources": 2,
-"squad": true,
-"news": true
-},
-"sources": {
-"nesine_results": [
-"skipped",
-0
-],
-"flashscore": [
-"skipped",
-0
-],
-"forebet": [
-"skipped",
-0
-],
-"soccerstats": [
-"skipped",
-0
-],
-"soccerstats_tr2": [
-"skipped",
-0
-],
-"api_football": [
-"skipped",
-0
-],
-"nesine": [
-"ok",
-567
-],
-"iddaa": [
-"ok",
-566
-],
-"football_data_fixtures": [
-"ok",
-99
-],
-"football_data_history": [
-"ok",
-17013
-],
-"understat": [
-"missing",
-0
-],
-"tff_tr2": [
-"ok",
-151
-],
-"archive_history": [
-"ok",
-0
-],
-"api_football_history": [
-"skipped",
-0
-],
-"tff_referees": [
-"ok",
-117
-],
-"clubelo": [
-"missing",
-0
-],
-"transfermarkt": [
-"ok",
-52
-],
-"news_rss": [
-"ok",
-3
-],
-"sportytrader": [
-"ok",
-11
-],
-"freesupertips": [
-"ok",
-20
-],
-"sharp_edge": [
-"ok",
-12
-],
-"pipeline": [
-"ok",
-463
-]
-},
-"quality": {
-"league_mapped_pct": 0.192,
-"team_match_pct": 0.9,
-"odds_coverage_pct": 1.0,
-"cross_source_match_pct": 0.931
-}
-},
-{
 "t": "2026-11-29T01:24:26+03:00",
 "label": "08:30",
 "inputs": {
@@ -4389,6 +4282,113 @@
 },
 {
 "t": "2026-12-08T07:44:32+03:00",
+"label": "08:30",
+"inputs": {
+"xg": false,
+"elo": false,
+"consensus_sources": 2,
+"squad": false,
+"news": true
+},
+"sources": {
+"nesine_results": [
+"skipped",
+0
+],
+"flashscore": [
+"skipped",
+0
+],
+"forebet": [
+"skipped",
+0
+],
+"soccerstats": [
+"skipped",
+0
+],
+"soccerstats_tr2": [
+"skipped",
+0
+],
+"api_football": [
+"skipped",
+0
+],
+"nesine": [
+"ok",
+241
+],
+"iddaa": [
+"ok",
+241
+],
+"football_data_fixtures": [
+"partial",
+0
+],
+"football_data_history": [
+"ok",
+16156
+],
+"understat": [
+"missing",
+0
+],
+"tff_tr2": [
+"ok",
+168
+],
+"archive_history": [
+"ok",
+0
+],
+"api_football_history": [
+"skipped",
+0
+],
+"tff_referees": [
+"ok",
+126
+],
+"clubelo": [
+"missing",
+0
+],
+"transfermarkt": [
+"partial",
+0
+],
+"news_rss": [
+"ok",
+25
+],
+"sportytrader": [
+"ok",
+11
+],
+"freesupertips": [
+"ok",
+19
+],
+"sharp_edge": [
+"skipped",
+0
+],
+"pipeline": [
+"ok",
+136
+]
+},
+"quality": {
+"league_mapped_pct": 0.191,
+"team_match_pct": 0.9,
+"odds_coverage_pct": 1.0,
+"cross_source_match_pct": 0.843
+}
+},
+{
+"t": "2026-12-08T08:59:25+03:00",
 "label": "08:30",
 "inputs": {
 "xg": false,
