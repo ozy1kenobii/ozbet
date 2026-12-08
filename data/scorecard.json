@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:15:38+03:00",
+ "generated_at": "2026-12-09T01:12:30+03:00",
  "overall": {
   "n": 139,
   "hit_rate": 0.6331,
@@ -20,20 +20,20 @@
   "value_roi": null
  },
  "last30": {
-  "n": 54,
-  "hit_rate": 0.6667,
+  "n": 2,
+  "hit_rate": 0.0,
   "hit_ci": [
-   0.5336,
-   0.7776
+   0.0,
+   0.6576
   ],
-  "avg_p": 0.6434,
-  "brier_1x2": 0.6086,
-  "staked": 54,
-  "profit": -6.41,
-  "roi": -0.1187,
+  "avg_p": 0.5894,
+  "brier_1x2": 0.6134,
+  "staked": 2,
+  "profit": -2.0,
+  "roi": -1.0,
   "roi_ci": [
-   -0.2967,
-   0.052
+   -1.0,
+   -1.0
   ],
   "value_n": 0,
   "value_roi": null
