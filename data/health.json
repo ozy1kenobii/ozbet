@@ -1,113 +1,6 @@
 {
 "runs": [
 {
-"t": "2026-11-29T17:41:29+03:00",
-"label": "18:30",
-"inputs": {
-"xg": false,
-"elo": false,
-"consensus_sources": 2,
-"squad": false,
-"news": true
-},
-"sources": {
-"nesine_results": [
-"skipped",
-0
-],
-"flashscore": [
-"skipped",
-0
-],
-"forebet": [
-"skipped",
-0
-],
-"soccerstats": [
-"skipped",
-0
-],
-"soccerstats_tr2": [
-"skipped",
-0
-],
-"api_football": [
-"skipped",
-0
-],
-"nesine": [
-"ok",
-305
-],
-"iddaa": [
-"ok",
-238
-],
-"football_data_fixtures": [
-"ok",
-51
-],
-"football_data_history": [
-"ok",
-21281
-],
-"understat": [
-"missing",
-0
-],
-"tff_tr2": [
-"ok",
-155
-],
-"archive_history": [
-"ok",
-0
-],
-"api_football_history": [
-"skipped",
-0
-],
-"tff_referees": [
-"ok",
-49
-],
-"clubelo": [
-"missing",
-0
-],
-"transfermarkt": [
-"missing",
-0
-],
-"news_rss": [
-"ok",
-36
-],
-"sportytrader": [
-"ok",
-13
-],
-"freesupertips": [
-"ok",
-20
-],
-"sharp_edge": [
-"ok",
-34
-],
-"pipeline": [
-"ok",
-451
-]
-},
-"quality": {
-"league_mapped_pct": 0.206,
-"team_match_pct": 0.854,
-"odds_coverage_pct": 1.0,
-"cross_source_match_pct": 0.836
-}
-},
-{
 "t": "2026-11-29T22:01:04+03:00",
 "label": "18:30",
 "inputs": {
@@ -4492,6 +4385,113 @@
 "team_match_pct": 0.885,
 "odds_coverage_pct": 1.0,
 "cross_source_match_pct": 0.93
+}
+},
+{
+"t": "2026-12-09T04:33:45+03:00",
+"label": "08:30",
+"inputs": {
+"xg": false,
+"elo": false,
+"consensus_sources": 2,
+"squad": false,
+"news": true
+},
+"sources": {
+"nesine_results": [
+"skipped",
+0
+],
+"flashscore": [
+"skipped",
+0
+],
+"forebet": [
+"skipped",
+0
+],
+"soccerstats": [
+"skipped",
+0
+],
+"soccerstats_tr2": [
+"skipped",
+0
+],
+"api_football": [
+"skipped",
+0
+],
+"nesine": [
+"ok",
+164
+],
+"iddaa": [
+"ok",
+162
+],
+"football_data_fixtures": [
+"ok",
+16
+],
+"football_data_history": [
+"ok",
+16156
+],
+"understat": [
+"missing",
+0
+],
+"tff_tr2": [
+"ok",
+168
+],
+"archive_history": [
+"ok",
+0
+],
+"api_football_history": [
+"skipped",
+0
+],
+"tff_referees": [
+"ok",
+89
+],
+"clubelo": [
+"missing",
+0
+],
+"transfermarkt": [
+"partial",
+0
+],
+"news_rss": [
+"ok",
+26
+],
+"sportytrader": [
+"ok",
+11
+],
+"freesupertips": [
+"ok",
+18
+],
+"sharp_edge": [
+"ok",
+13
+],
+"pipeline": [
+"ok",
+101
+]
+},
+"quality": {
+"league_mapped_pct": 0.218,
+"team_match_pct": 0.885,
+"odds_coverage_pct": 1.0,
+"cross_source_match_pct": 0.927
 }
 }
 ]
