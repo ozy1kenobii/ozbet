@@ -38686,8 +38686,14 @@
    "away": {
     "name": "Salzburg"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     6
+    ],
+    "ht": null
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -40771,8 +40777,14 @@
    "away": {
     "name": "Korona Kielce"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     3
+    ],
+    "ht": null
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
