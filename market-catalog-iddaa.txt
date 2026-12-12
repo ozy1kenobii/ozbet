@@ -1,0 +1,53 @@
+iddaa market kataloğu — 15303 market, 26 tür
+st=101 ad='?' n=1602 sov={'2.5': 716, '3.5': 502, '1.5': 384}
+   seçenekler: {'Alt | Üst': 1602}
+st=1 ad='Takım Kazanılan Hava Topu Mücadelesi' n=866 sov={'None': 866}
+   seçenekler: {'1 | 0 | 2': 866}
+st=89 ad='?' n=860 sov={'None': 860}
+   seçenekler: {'Var | Yok': 860}
+st=100 ad='?' n=859 sov={'-1': 516, '1': 266, '-2': 49, '2': 17, '-3': 5, '3': 4, '-4': 1, '4': 1}
+   seçenekler: {'1 | 0 | 2': 859}
+st=92 ad='?' n=859 sov={'None': 859}
+   seçenekler: {'1 ve 0 | 1 ve 2 | 0 ve 2': 859}
+st=91 ad='?' n=859 sov={'None': 859}
+   seçenekler: {'Tek | Çift': 859}
+st=60 ad='?' n=857 sov={'1.5': 506, '0.5': 351}
+   seçenekler: {'Alt | Üst': 857}
+st=603 ad='?' n=856 sov={'1.5': 633, '0.5': 111, '2.5': 103, '3.5': 9}
+   seçenekler: {'Alt | Üst': 856}
+st=604 ad='?' n=856 sov={'1.5': 537, '0.5': 275, '2.5': 39, '3.5': 5}
+   seçenekler: {'Alt | Üst': 856}
+st=88 ad='?' n=608 sov={'None': 608}
+   seçenekler: {'1 | 0 | 2': 608}
+st=36 ad='?' n=605 sov={'None': 605}
+   seçenekler: {'1 | 0 | 2': 605}
+st=77 ad='?' n=603 sov={'None': 603}
+   seçenekler: {'1 ve 0 | 1 ve 2 | 0 ve 2': 603}
+st=720 ad='?' n=603 sov={'None': 603}
+   seçenekler: {'Var | Yok': 603}
+st=722 ad='?' n=603 sov={'0.5': 570, '1.5': 33}
+   seçenekler: {'Alt | Üst': 603}
+st=723 ad='?' n=603 sov={'0.5': 594, '1.5': 9}
+   seçenekler: {'Alt | Üst': 603}
+st=700 ad='?' n=399 sov={'2.5': 399}
+   seçenekler: {'Alt ve Var | Üst ve Var | Alt ve Yok | Üst ve Yok': 399}
+st=4 ad='Karşılaşma Özel Bahisleri' n=399 sov={'None': 399}
+   seçenekler: {'0-1 gol | 2-3 gol | 4-5 gol | 6+ gol': 399}
+st=698 ad='?' n=399 sov={'None': 399}
+   seçenekler: {'1 ve Var | 1 ve Yok | 0 ve Var | 0 ve Yok | 2 ve Var | 2 ve Yok': 399}
+st=699 ad='?' n=394 sov={'None': 394}
+   seçenekler: {'1 ve Var | 1 ve Yok | 0 ve Var | 0 ve Yok | 2 ve Var | 2 ve Yok': 394}
+st=6 ad='Karşılaşma Özel Bahisleri' n=387 sov={'None': 387}
+   seçenekler: {'1. | Eşit | 2.': 387}
+st=7 ad='?' n=287 sov={'2.5': 287}
+   seçenekler: {'1 ve Alt | 0 ve Alt | 2 ve Alt | 1 ve Üst | 0 ve Üst | 2 ve Üst': 287}
+st=90 ad='?' n=230 sov={'None': 230}
+   seçenekler: {'1/1 | 1/0 | 1/2 | 0/1 | 0/0 | 0/2 | 2/1 | 2/0 | 2/2': 230}
+st=69 ad='?' n=228 sov={'None': 228}
+   seçenekler: {'Evet | Hayır': 228}
+st=72 ad='?' n=223 sov={'None': 223}
+   seçenekler: {'Evet | Hayır': 223}
+st=48 ad='?' n=129 sov={'9.5': 71, '10.5': 46, '8.5': 10, '11.5': 2}
+   seçenekler: {'Alt | Üst': 129}
+st=49 ad='?' n=129 sov={'4.5': 116, '5.5': 13}
+   seçenekler: {'Alt | Üst': 129}
