@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
  "date": "2026-12-14",
- "generated_at": "2026-12-12T12:18:55+03:00",
+ "generated_at": "2026-12-12T13:42:07+03:00",
  "run_label": "13:30",
  "sources": [
   {
    "id": "nesine_results",
    "name": "Nesine (sonuçlar)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:30+03:00",
+   "fetched_at": "2026-12-12T13:34:24+03:00",
    "note": "Devre dışı: robots.txt sonuç sayfalarına otomatik erişimi yasaklıyor.",
    "items": 0
   },
@@ -16,7 +16,7 @@
    "id": "flashscore",
    "name": "Flashscore (fikstür, sonuç, eksik oyuncu)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:30+03:00",
+   "fetched_at": "2026-12-12T13:34:24+03:00",
    "note": "Devre dışı: kullanım şartları otomatik istek ve veri çıkarmayı yasaklıyor (md. 2.9-2.10).",
    "items": 0
   },
@@ -24,7 +24,7 @@
    "id": "forebet",
    "name": "Forebet (matematiksel tahmin)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:30+03:00",
+   "fetched_at": "2026-12-12T13:34:24+03:00",
    "note": "Devre dışı: site Cloudflare bot doğrulamasıyla korunuyor (her istekte HTTP 403) ve veri çekilmeyecek kaynaklar listesinde; koruma aşılmaz.",
    "items": 0
   },
@@ -32,7 +32,7 @@
    "id": "soccerstats",
    "name": "SoccerStats (lig istatistik eğilimi)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:30+03:00",
+   "fetched_at": "2026-12-12T13:34:24+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır.",
    "items": 0
   },
@@ -40,7 +40,7 @@
    "id": "soccerstats_tr2",
    "name": "SoccerStats sonuçlar (1. Lig geçmişi)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:30+03:00",
+   "fetched_at": "2026-12-12T13:34:24+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır. 1. Lig geçmişi TFF'den geliyor.",
    "items": 0
   },
@@ -48,7 +48,7 @@
    "id": "api_football",
    "name": "API-Football (yedek, anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:30+03:00",
+   "fetched_at": "2026-12-12T13:34:24+03:00",
    "note": "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel yedek). GitHub → Settings → Secrets and variables → Actions altında bu adla secret eklenirse açılır.",
    "items": 0
   },
@@ -56,7 +56,7 @@
    "id": "nesine",
    "name": "Nesine iddaa bülteni (kod, MBS, oran)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:14:31+03:00",
+   "fetched_at": "2026-12-12T13:34:25+03:00",
    "note": null,
    "items": 50
   },
@@ -64,7 +64,7 @@
    "id": "iddaa",
    "name": "iddaa.com resmi bülten (oran, MBS)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:14:33+03:00",
+   "fetched_at": "2026-12-12T13:34:27+03:00",
    "note": null,
    "items": 50
   },
@@ -72,7 +72,7 @@
    "id": "football_data_fixtures",
    "name": "football-data.co.uk fixtures.csv (oran yedeği)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:14:33+03:00",
+   "fetched_at": "2026-12-12T13:34:27+03:00",
    "note": null,
    "items": 9
   },
@@ -80,7 +80,7 @@
    "id": "football_data_history",
    "name": "football-data.co.uk (geçmiş sonuçlar + oranlar)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:14:35+03:00",
+   "fetched_at": "2026-12-12T13:34:30+03:00",
    "note": null,
    "items": 17725
   },
@@ -88,7 +88,7 @@
    "id": "understat",
    "name": "Understat (xG, 5 büyük lig)",
    "status": "missing",
-   "fetched_at": "2026-12-12T12:14:36+03:00",
+   "fetched_at": "2026-12-12T13:34:31+03:00",
    "note": "Maintenance: understat bakımda (site 'We will come back soon' sayfası döndürüyor)",
    "items": 0
   },
@@ -96,7 +96,7 @@
    "id": "tff_tr2",
    "name": "TFF sonuçlar (1. Lig güncel sezon; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:14:45+03:00",
+   "fetched_at": "2026-12-12T13:34:44+03:00",
    "note": null,
    "items": 169
   },
@@ -104,7 +104,7 @@
    "id": "archive_history",
    "name": "Birikimli sonuç arşivi (modele giren ligler)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:14:45+03:00",
+   "fetched_at": "2026-12-12T13:34:44+03:00",
    "note": "Henüz eşik altında: BEL1 10/60, ESP1 10/60, GER1 9/60, GER2 9/60, GRE1 7/60, ITA1 12/60, ITA2 10/60, NED1 9/60, POR1 9/60, SCO1 3/60, TR1 9/60",
    "items": 0
   },
@@ -112,7 +112,7 @@
    "id": "api_football_history",
    "name": "API-Football geçmiş (1. Lig vb., anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-12T12:14:45+03:00",
+   "fetched_at": "2026-12-12T13:34:44+03:00",
    "note": "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel; GitHub Actions secret'ı eklenirse açılır).",
    "items": 0
   },
@@ -120,15 +120,15 @@
    "id": "tff_referees",
    "name": "TFF hakem atamaları (Süper Lig; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:15:12+03:00",
-   "note": "270 maç hakemi okundu; 98 geçmiş satıra, 1 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
-   "items": 270
+   "fetched_at": "2026-12-12T13:38:17+03:00",
+   "note": "135 maç hakemi okundu; 112 geçmiş satıra, 1 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
+   "items": 135
   },
   {
    "id": "clubelo",
    "name": "ClubElo (kulüp Elo puanları, lig-arası düzeltme)",
    "status": "missing",
-   "fetched_at": "2026-12-12T12:18:42+03:00",
+   "fetched_at": "2026-12-12T13:41:48+03:00",
    "note": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-12 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0",
    "items": 0
   },
@@ -136,7 +136,7 @@
    "id": "transfermarkt",
    "name": "Transfermarkt (sakatlık listesi)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:18:45+03:00",
+   "fetched_at": "2026-12-12T13:41:52+03:00",
    "note": null,
    "items": 72
   },
@@ -144,15 +144,15 @@
    "id": "news_rss",
    "name": "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:18:45+03:00",
-   "note": "13 akış okundu; okunamayan: guardian_football(Blocked)",
-   "items": 8
+   "fetched_at": "2026-12-12T13:41:55+03:00",
+   "note": "12 akış okundu; okunamayan: espn_soccer(Blocked), guardian_football(Blocked)",
+   "items": 7
   },
   {
    "id": "sportytrader",
    "name": "SportyTrader (uzman tahmini)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:18:47+03:00",
+   "fetched_at": "2026-12-12T13:41:58+03:00",
    "note": null,
    "items": 10
   },
@@ -160,7 +160,7 @@
    "id": "freesupertips",
    "name": "FreeSuperTips (ipucu)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:18:47+03:00",
+   "fetched_at": "2026-12-12T13:41:58+03:00",
    "note": null,
    "items": 20
   },
@@ -168,7 +168,7 @@
    "id": "sharp_edge",
    "name": "Keskin piyasa farkı (iddaa × Pinnacle/Betfair adil olasılık; hipotez, kanıtlanmış kazanç değil)",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:18:50+03:00",
+   "fetched_at": "2026-12-12T13:42:02+03:00",
    "note": "7 maç kıyaslandı (avg 1, betfair 6); 0 maçta fark eşiği aşıldı. Referans oranlar fixtures.csv'nin son güncellemesine aittir (anlık değil).",
    "items": 7
   },
@@ -176,7 +176,7 @@
    "id": "pipeline",
    "name": "OZBET işleme",
    "status": "ok",
-   "fetched_at": "2026-12-12T12:18:55+03:00",
+   "fetched_at": "2026-12-12T13:42:07+03:00",
    "note": "Eşlenemeyen lig adları (ilk 15): Almanya Kadınlar Bundesliga, Arjantin Prmr Nacional, Yük. PO, Azerbaycan Premier Lig, Danimarka Kupası, Ekvador Pro Lig, Endonezya 1. Lig, Etiyopya Premier Lig, Guatemala Ulusal Lig, Açılış Playoff, Hindistan Süper Ligi, Hollanda 1. Lig, Honduras Ulusal Lig, Açılış Playoff, Hırvatistan 1. HNL, Kolombiya Primera A, Macaristan 1. Ligi, Meksika P. Ligi, Açılış Playoff",
    "items": 51
   }
@@ -276,35 +276,35 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "news": {
      "source": "RSS/Atom haber akışları",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:55+03:00"
     },
     "squad": {
      "source": "transfermarkt",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:52+03:00"
     },
     "referee": {
      "source": "Kaynak: TFF (tff.org)",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -493,7 +493,7 @@
      "U2.5": -0.261
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "allowance": 0.02
    },
    "odds_analysis": {
@@ -746,6 +746,13 @@
     "home": [],
     "away": [
      {
+      "title": "Beşiktaş'ta devre arasında ilk o gönderiliyor! Leverkusen maçı sonrası...",
+      "url": "https://www.aspor.com.tr/besiktas/2026/12/12/besiktasta-devre-arasinda-ilk-o-gonderiliyor-leverkusen-maci-sonrasi",
+      "source": "A Spor",
+      "published": "2026-12-12T11:51:14+03:00",
+      "tags": []
+     },
+     {
       "title": "Beşiktaş'ın yeni stoperi İtalya'dan! Kartal'ın hedefi Oumar Solet",
       "url": "https://www.aspor.com.tr/besiktas/2026/12/12/besiktasin-yeni-stoperi-italyadan-kartalin-hedefi-oumar-solet",
       "source": "A Spor",
@@ -783,18 +790,9 @@
       "tags": [
        "transfer"
       ]
-     },
-     {
-      "title": "Beşiktaş'ta Miretti harekatı! Ödenecek bonservis bedeli ortaya çıktı",
-      "url": "https://www.fotomac.com.tr/besiktas/2026/12/11/besiktasta-miretti-harekati-odenecek-bonservis-bedeli-ortaya-cikti",
-      "source": "Fotomaç",
-      "published": "2026-12-12T01:14:05+03:00",
-      "tags": [
-       "transfer"
-      ]
      }
     ],
-    "fetched_at": "2026-12-12T12:18:45+03:00"
+    "fetched_at": "2026-12-12T13:41:55+03:00"
    },
    "squad": {
     "home": {
@@ -877,7 +875,7 @@
      "opp_adjustment": 0.03
     },
     "source": "transfermarkt",
-    "fetched_at": "2026-12-12T12:18:45+03:00",
+    "fetched_at": "2026-12-12T13:41:52+03:00",
     "signal": {
      "strength": "orta",
      "fresh": true,
@@ -2419,27 +2417,27 @@
      }
     },
     "cards": {
-     "exp_home": 2.89,
-     "exp_away": 2.38,
-     "exp_total": 5.27,
+     "exp_home": 2.81,
+     "exp_away": 2.31,
+     "exp_total": 5.12,
      "league_avg": 4.67,
      "dispersion": 1.35,
      "probs": {
-      "K_O2.5": 0.8572,
-      "K_U2.5": 0.1428,
-      "K_O3.5": 0.7264,
-      "K_U3.5": 0.2736,
-      "K_O4.5": 0.5736,
-      "K_U4.5": 0.4264,
-      "K_O5.5": 0.4228,
-      "K_U5.5": 0.5772,
-      "KR_1": 0.4985,
-      "KR_X": 0.16,
-      "KR_2": 0.3416
+      "K_O2.5": 0.8449,
+      "K_U2.5": 0.1551,
+      "K_O3.5": 0.7081,
+      "K_U3.5": 0.2919,
+      "K_O4.5": 0.5519,
+      "K_U4.5": 0.4481,
+      "K_O5.5": 0.401,
+      "K_U5.5": 0.599,
+      "KR_1": 0.496,
+      "KR_X": 0.1586,
+      "KR_2": 0.3454
      },
      "referee": "MEHMET TÜRKMEN",
-     "referee_factor": 0.947,
-     "referee_matches": 4
+     "referee_factor": 0.921,
+     "referee_matches": 5
     }
    },
    "market_model": {
@@ -2737,15 +2735,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -4665,19 +4663,19 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "squad": {
      "source": "transfermarkt",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:52+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -5036,7 +5034,7 @@
      "opp_adjustment": 0.0184
     },
     "source": "transfermarkt",
-    "fetched_at": "2026-12-12T12:18:45+03:00",
+    "fetched_at": "2026-12-12T13:41:52+03:00",
     "signal": {
      "strength": "orta",
      "fresh": true,
@@ -6688,27 +6686,27 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "squad": {
      "source": "transfermarkt",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:52+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -6903,7 +6901,7 @@
      "U2.5": -0.1705
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "allowance": 0.02
    },
    "odds_analysis": {
@@ -7191,7 +7189,7 @@
      "opp_adjustment": 0.0262
     },
     "source": "transfermarkt",
-    "fetched_at": "2026-12-12T12:18:45+03:00",
+    "fetched_at": "2026-12-12T13:41:52+03:00",
     "signal": {
      "strength": "güçlü",
      "fresh": true,
@@ -9063,72 +9061,72 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "squad": {
      "source": "transfermarkt",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:52+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
-    "U2.5": 1.92,
+    "U2.5": 1.93,
     "O2.5": 1.47,
-    "BTTS_Y": 1.44,
-    "BTTS_N": 1.98,
+    "BTTS_Y": 1.43,
+    "BTTS_N": 1.99,
     "1": 1.62,
     "X": 3.34,
     "2": 3.49,
     "1X": 1.1,
     "12": 1.11,
     "X2": 1.68,
-    "U1.5": 3.94,
+    "U1.5": 3.96,
     "O1.5": 1.05,
     "HT_O0.5": 1.18,
-    "HT_U0.5": 3.08,
+    "HT_U0.5": 3.09,
     "HT_O1.5": 2.21,
-    "HT_U1.5": 1.39,
-    "O3.5": 2.41,
-    "U3.5": 1.32,
-    "1&U2.5": 4.81,
-    "X&U2.5": 4.78,
-    "2&U2.5": 9.06,
-    "1&O2.5": 2.42,
-    "X&O2.5": 10.45,
-    "2&O2.5": 5.6,
+    "HT_U1.5": 1.4,
+    "O3.5": 2.39,
+    "U3.5": 1.33,
+    "1&U2.5": 4.84,
+    "X&U2.5": 4.8,
+    "2&U2.5": 9.11,
+    "1&O2.5": 2.41,
+    "X&O2.5": 10.35,
+    "2&O2.5": 5.58,
     "BTTS_Y&U2.5": 7.08,
     "BTTS_Y&O2.5": 1.8,
-    "BTTS_N&U2.5": 2.61,
-    "BTTS_N&O2.5": 7.99,
-    "G0-1": 4.02,
+    "BTTS_N&U2.5": 2.63,
+    "BTTS_N&O2.5": 7.98,
+    "G0-1": 4.05,
     "G2-3": 1.87,
-    "G4-5": 3.06,
-    "G6+": 9.68,
+    "G4-5": 3.04,
+    "G6+": 9.55,
     "ODD": 1.76,
     "EVEN": 1.66,
-    "HT_BTTS_Y": 3.69,
-    "HT_BTTS_N": 1.11,
-    "HTFT_1/1": 2.49,
-    "HTFT_1/X": 13.35,
+    "HT_BTTS_Y": 3.66,
+    "HT_BTTS_N": 1.12,
+    "HTFT_1/1": 2.48,
+    "HTFT_1/X": 13.3,
     "HTFT_1/2": 35.0,
-    "HTFT_X/1": 4.73,
-    "HTFT_X/X": 5.47,
-    "HTFT_X/2": 8.46,
+    "HTFT_X/1": 4.74,
+    "HTFT_X/X": 5.48,
+    "HTFT_X/2": 8.47,
     "HTFT_2/1": 22.45,
     "HTFT_2/X": 14.35,
     "HTFT_2/2": 6.09,
@@ -9139,21 +9137,21 @@
     "HT_X": 2.18,
     "HT_2": 4.0,
     "2H_1": 2.01,
-    "2H_X": 2.54,
+    "2H_X": 2.55,
     "2H_2": 3.56,
-    "H_O1.5": 1.59,
-    "H_U1.5": 1.85,
-    "A_O1.5": 2.59,
+    "H_O1.5": 1.58,
+    "H_U1.5": 1.86,
+    "A_O1.5": 2.58,
     "A_U1.5": 1.28,
     "HCP-1_1": 2.78,
-    "HCP-1_X": 3.56,
+    "HCP-1_X": 3.57,
     "HCP-1_2": 1.7,
-    "1&BTTS_Y": 3.18,
+    "1&BTTS_Y": 3.17,
     "1&BTTS_N": 3.26,
-    "X&BTTS_Y": 4.26,
-    "X&BTTS_N": 14.35,
-    "2&BTTS_Y": 6.36,
-    "2&BTTS_N": 7.58
+    "X&BTTS_Y": 4.25,
+    "X&BTTS_N": 14.45,
+    "2&BTTS_Y": 6.34,
+    "2&BTTS_N": 7.6
    },
    "odds_history": [
     {
@@ -9163,6 +9161,14 @@
      "2": 3.49,
      "O2.5": 1.47,
      "U2.5": 1.92
+    },
+    {
+     "t": "2026-12-12T13:42:00+03:00",
+     "1": 1.62,
+     "X": 3.34,
+     "2": 3.49,
+     "O2.5": 1.47,
+     "U2.5": 1.93
     }
    ],
    "market": {
@@ -9170,92 +9176,92 @@
      "1": 0.5395,
      "X": 0.2363,
      "2": 0.2242,
-     "O1.5": 0.8493,
-     "U1.5": 0.1507,
-     "O2.5": 0.5797,
-     "U2.5": 0.4203,
-     "O3.5": 0.3287,
-     "U3.5": 0.6713,
-     "BTTS_Y": 0.5947,
-     "BTTS_N": 0.4053,
+     "O1.5": 0.8499,
+     "U1.5": 0.1501,
+     "O2.5": 0.5811,
+     "U2.5": 0.4189,
+     "O3.5": 0.3333,
+     "U3.5": 0.6667,
+     "BTTS_Y": 0.5984,
+     "BTTS_N": 0.4016,
      "HT_1": 0.4026,
      "HT_X": 0.3985,
      "HT_2": 0.1989,
-     "2H_1": 0.4358,
-     "2H_X": 0.336,
-     "2H_2": 0.2282,
+     "2H_1": 0.4363,
+     "2H_X": 0.3351,
+     "2H_2": 0.2286,
      "MGH_1": 0.298,
      "MGH_X": 0.2405,
      "MGH_2": 0.4615,
-     "G0-1": 0.198,
-     "G2-3": 0.466,
-     "G4-5": 0.2708,
-     "G6+": 0.0653,
+     "G0-1": 0.1959,
+     "G2-3": 0.4655,
+     "G4-5": 0.2724,
+     "G6+": 0.0663,
      "ODD": 0.4829,
      "EVEN": 0.5171,
-     "HT_BTTS_Y": 0.1851,
-     "HT_BTTS_N": 0.8149,
-     "1&O2.5": 0.3611,
-     "1&U2.5": 0.1713,
-     "X&O2.5": 0.0688,
-     "X&U2.5": 0.1725,
-     "2&O2.5": 0.1443,
-     "2&U2.5": 0.082,
-     "1&BTTS_Y": 0.2697,
-     "1&BTTS_N": 0.2625,
-     "X&BTTS_Y": 0.196,
-     "X&BTTS_N": 0.0456,
-     "2&BTTS_Y": 0.1247,
-     "2&BTTS_N": 0.1015,
-     "BTTS_Y&O2.5": 0.4881,
-     "BTTS_Y&U2.5": 0.1004,
-     "BTTS_N&O2.5": 0.0859,
-     "BTTS_N&U2.5": 0.3257,
-     "HT_O0.5": 0.7614,
-     "HT_U0.5": 0.2386,
-     "HT_O1.5": 0.3665,
-     "HT_U1.5": 0.6335,
-     "H_O1.5": 0.5442,
-     "H_U1.5": 0.4558,
-     "A_O1.5": 0.3024,
-     "A_U1.5": 0.6976,
-     "HCP-1_1": 0.2857,
-     "HCP-1_X": 0.2118,
-     "HCP-1_2": 0.5026,
-     "HTFT_1/1": 0.3398,
-     "HTFT_1/X": 0.0495,
+     "HT_BTTS_Y": 0.1902,
+     "HT_BTTS_N": 0.8098,
+     "1&O2.5": 0.3626,
+     "1&U2.5": 0.17,
+     "X&O2.5": 0.0695,
+     "X&U2.5": 0.1716,
+     "2&O2.5": 0.1448,
+     "2&U2.5": 0.0814,
+     "1&BTTS_Y": 0.2704,
+     "1&BTTS_N": 0.2623,
+     "X&BTTS_Y": 0.1963,
+     "X&BTTS_N": 0.0451,
+     "2&BTTS_Y": 0.1249,
+     "2&BTTS_N": 0.101,
+     "BTTS_Y&O2.5": 0.4889,
+     "BTTS_Y&U2.5": 0.1009,
+     "BTTS_N&O2.5": 0.0865,
+     "BTTS_N&U2.5": 0.3237,
+     "HT_O0.5": 0.7619,
+     "HT_U0.5": 0.2381,
+     "HT_O1.5": 0.3691,
+     "HT_U1.5": 0.6309,
+     "H_O1.5": 0.5476,
+     "H_U1.5": 0.4524,
+     "A_O1.5": 0.3032,
+     "A_U1.5": 0.6968,
+     "HCP-1_1": 0.2859,
+     "HCP-1_X": 0.2112,
+     "HCP-1_2": 0.5028,
+     "HTFT_1/1": 0.3411,
+     "HTFT_1/X": 0.0496,
      "HTFT_1/2": 0.0122,
-     "HTFT_X/1": 0.1699,
-     "HTFT_X/X": 0.1444,
-     "HTFT_X/2": 0.0872,
+     "HTFT_X/1": 0.1693,
+     "HTFT_X/X": 0.144,
+     "HTFT_X/2": 0.087,
      "HTFT_2/1": 0.0242,
      "HTFT_2/X": 0.045,
-     "HTFT_2/2": 0.1279,
+     "HTFT_2/2": 0.1277,
      "1X": 0.7758,
      "X2": 0.4605,
      "12": 0.7637
     },
     "margin": {
      "1x2": 0.2032,
-     "ou15": 0.2062,
-     "ou25": 0.2011,
-     "ou35": 0.1725,
-     "btts": 0.1995,
+     "ou15": 0.2049,
+     "ou25": 0.1984,
+     "ou35": 0.1703,
+     "btts": 0.2018,
      "ht1x2": 0.1717,
-     "2h1x2": 0.1721,
+     "2h1x2": 0.1706,
      "mgh": 0.1702,
-     "goals_range": 0.2136,
+     "goals_range": 0.2153,
      "oddeven": 0.1706,
-     "htbtts": 0.1719,
-     "ms_ou25": 0.215,
-     "ms_btts": 0.2148,
-     "btts_ou25": 0.2051,
-     "ht_ou0.5": 0.1721,
-     "ht_ou1.5": 0.1719,
-     "H_ou1.5": 0.1695,
-     "A_ou1.5": 0.1674,
-     "hcp-1": 0.2288,
-     "htft": 0.296
+     "htbtts": 0.1661,
+     "ms_ou25": 0.2155,
+     "ms_btts": 0.216,
+     "btts_ou25": 0.2023,
+     "ht_ou0.5": 0.1711,
+     "ht_ou1.5": 0.1668,
+     "H_ou1.5": 0.1705,
+     "A_ou1.5": 0.1688,
+     "hcp-1": 0.2281,
+     "htft": 0.2969
     },
     "method": "shin",
     "movement": {},
@@ -9275,10 +9281,10 @@
      "X": -0.1983,
      "2": -0.258,
      "O2.5": -0.18,
-     "U2.5": -0.1971
+     "U2.5": -0.1928
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "allowance": 0.02
    },
    "odds_analysis": {
@@ -9566,7 +9572,7 @@
      "opp_adjustment": 0.0077
     },
     "source": "transfermarkt",
-    "fetched_at": "2026-12-12T12:18:45+03:00",
+    "fetched_at": "2026-12-12T13:41:52+03:00",
     "signal": {
      "strength": "zayıf",
      "fresh": false,
@@ -11129,151 +11135,151 @@
     }
    },
    "market_model": {
-    "lambda_home": 1.881,
-    "lambda_away": 1.149,
-    "rho": -0.1427,
+    "lambda_home": 1.888,
+    "lambda_away": 1.156,
+    "rho": -0.1448,
     "ht_share": 0.439,
     "probs": {
-     "1": 0.5332,
-     "X": 0.2508,
-     "2": 0.216,
-     "1X": 0.784,
-     "X2": 0.4668,
-     "12": 0.7492,
-     "O1.5": 0.8137,
-     "U1.5": 0.1863,
-     "O2.5": 0.577,
-     "U2.5": 0.423,
-     "O3.5": 0.3551,
-     "U3.5": 0.6449,
-     "BTTS_Y": 0.5834,
-     "BTTS_N": 0.4166
+     "1": 0.5226,
+     "X": 0.2622,
+     "2": 0.2152,
+     "1X": 0.7848,
+     "X2": 0.4774,
+     "12": 0.7378,
+     "O1.5": 0.8152,
+     "U1.5": 0.1848,
+     "O2.5": 0.5764,
+     "U2.5": 0.4236,
+     "O3.5": 0.3538,
+     "U3.5": 0.6462,
+     "BTTS_Y": 0.5857,
+     "BTTS_N": 0.4143
     },
     "extra": {
-     "HT_1": 0.4073,
-     "HT_X": 0.3862,
-     "HT_2": 0.2064,
-     "HT_O0.5": 0.7333,
-     "HT_U0.5": 0.2667,
-     "HT_O1.5": 0.3846,
-     "HT_U1.5": 0.6154,
-     "HT_O2.5": 0.1527,
-     "HT_U2.5": 0.8473,
-     "2H_1": 0.4405,
-     "2H_X": 0.3442,
-     "2H_2": 0.2153,
-     "MGH_1": 0.295,
-     "MGH_X": 0.2594,
-     "MGH_2": 0.4456,
-     "O0.5": 0.9351,
-     "U0.5": 0.0649,
-     "O4.5": 0.1833,
-     "U4.5": 0.8167,
-     "O5.5": 0.0851,
-     "U5.5": 0.9149,
-     "G0-1": 0.1863,
-     "G2-3": 0.4586,
-     "G4-5": 0.27,
-     "G6+": 0.0851,
-     "ODD": 0.4691,
-     "EVEN": 0.5309,
-     "H_O0.5": 0.8438,
-     "H_U0.5": 0.1562,
-     "H_O1.5": 0.5589,
-     "H_U1.5": 0.4411,
-     "H_O2.5": 0.2873,
-     "H_U2.5": 0.7127,
-     "A_O0.5": 0.6747,
-     "A_U0.5": 0.3253,
-     "A_O1.5": 0.3142,
-     "A_U1.5": 0.6858,
-     "A_O2.5": 0.1056,
-     "A_U2.5": 0.8944,
-     "HCP-2_1": 0.1444,
-     "HCP-2_X": 0.1703,
-     "HCP-2_2": 0.6853,
-     "HCP-1_1": 0.3147,
-     "HCP-1_X": 0.2185,
-     "HCP-1_2": 0.4668,
-     "HCP+1_1": 0.784,
-     "HCP+1_X": 0.1267,
-     "HCP+1_2": 0.0893,
-     "HCP+2_1": 0.9107,
-     "HCP+2_X": 0.0627,
-     "HCP+2_2": 0.0266,
-     "1&O2.5": 0.3655,
-     "1&U2.5": 0.1677,
-     "1&BTTS_Y": 0.2728,
-     "1&BTTS_N": 0.2604,
-     "X&O2.5": 0.0706,
-     "X&U2.5": 0.1802,
-     "X&BTTS_Y": 0.1859,
-     "X&BTTS_N": 0.0649,
-     "2&O2.5": 0.1409,
-     "2&U2.5": 0.0751,
-     "2&BTTS_Y": 0.1247,
-     "2&BTTS_N": 0.0913,
-     "BTTS_Y&O2.5": 0.468,
-     "BTTS_Y&U2.5": 0.1153,
-     "BTTS_N&O2.5": 0.1089,
-     "BTTS_N&U2.5": 0.3077,
-     "HT_BTTS_Y": 0.2179,
-     "HT_BTTS_N": 0.7821,
-     "BOTH_HALVES_O0.5": 0.6047,
-     "H_WIN_HALF": 0.6674,
-     "A_WIN_HALF": 0.3773,
-     "H_WIN_NIL": 0.2604,
-     "A_WIN_NIL": 0.0913
+     "HT_1": 0.4052,
+     "HT_X": 0.3894,
+     "HT_2": 0.2054,
+     "HT_O0.5": 0.7297,
+     "HT_U0.5": 0.2703,
+     "HT_O1.5": 0.3861,
+     "HT_U1.5": 0.6139,
+     "HT_O2.5": 0.1505,
+     "HT_U2.5": 0.8495,
+     "2H_1": 0.4394,
+     "2H_X": 0.3445,
+     "2H_2": 0.2162,
+     "MGH_1": 0.2914,
+     "MGH_X": 0.2659,
+     "MGH_2": 0.4427,
+     "O0.5": 0.929,
+     "U0.5": 0.071,
+     "O4.5": 0.1926,
+     "U4.5": 0.8074,
+     "O5.5": 0.0909,
+     "U5.5": 0.9091,
+     "G0-1": 0.1848,
+     "G2-3": 0.4614,
+     "G4-5": 0.2629,
+     "G6+": 0.0909,
+     "ODD": 0.4638,
+     "EVEN": 0.5362,
+     "H_O0.5": 0.8398,
+     "H_U0.5": 0.1602,
+     "H_O1.5": 0.5545,
+     "H_U1.5": 0.4455,
+     "H_O2.5": 0.2915,
+     "H_U2.5": 0.7085,
+     "A_O0.5": 0.6749,
+     "A_U0.5": 0.3251,
+     "A_O1.5": 0.3187,
+     "A_U1.5": 0.6813,
+     "A_O2.5": 0.1079,
+     "A_U2.5": 0.8921,
+     "HCP-2_1": 0.149,
+     "HCP-2_X": 0.1621,
+     "HCP-2_2": 0.6889,
+     "HCP-1_1": 0.3111,
+     "HCP-1_X": 0.2115,
+     "HCP-1_2": 0.4774,
+     "HCP+1_1": 0.7848,
+     "HCP+1_X": 0.1248,
+     "HCP+1_2": 0.0904,
+     "HCP+2_1": 0.9096,
+     "HCP+2_X": 0.0655,
+     "HCP+2_2": 0.0248,
+     "1&O2.5": 0.3641,
+     "1&U2.5": 0.1584,
+     "1&BTTS_Y": 0.2685,
+     "1&BTTS_N": 0.2541,
+     "X&O2.5": 0.0702,
+     "X&U2.5": 0.192,
+     "X&BTTS_Y": 0.1912,
+     "X&BTTS_N": 0.071,
+     "2&O2.5": 0.142,
+     "2&U2.5": 0.0732,
+     "2&BTTS_Y": 0.126,
+     "2&BTTS_N": 0.0892,
+     "BTTS_Y&O2.5": 0.4647,
+     "BTTS_Y&U2.5": 0.121,
+     "BTTS_N&O2.5": 0.1117,
+     "BTTS_N&U2.5": 0.3026,
+     "HT_BTTS_Y": 0.2216,
+     "HT_BTTS_N": 0.7784,
+     "BOTH_HALVES_O0.5": 0.6084,
+     "H_WIN_HALF": 0.6574,
+     "A_WIN_HALF": 0.3752,
+     "H_WIN_NIL": 0.2541,
+     "A_WIN_NIL": 0.0892
     },
     "htft": {
-     "1/1": 0.3383,
-     "1/X": 0.0511,
-     "1/2": 0.0179,
-     "X/1": 0.1621,
-     "X/X": 0.1471,
-     "X/2": 0.077,
-     "2/1": 0.0327,
-     "2/X": 0.0526,
-     "2/2": 0.1211
+     "1/1": 0.3334,
+     "1/X": 0.0536,
+     "1/2": 0.0183,
+     "X/1": 0.1569,
+     "X/X": 0.1588,
+     "X/2": 0.0737,
+     "2/1": 0.0323,
+     "2/X": 0.0499,
+     "2/2": 0.1232
     },
-    "fit_kl": 0.00604,
+    "fit_kl": 0.00556,
     "source": "piyasa"
    },
    "consistency": [
     {
      "market": "X&BTTS_N",
      "label": "MS X & KG Yok",
-     "odds": 14.35,
-     "fair_p": 0.0649,
-     "ev": -0.0687
+     "odds": 14.45,
+     "fair_p": 0.071,
+     "ev": 0.0259
     },
     {
-     "market": "H_O1.5",
-     "label": "Ev 1.5 Üst",
-     "odds": 1.59,
-     "fair_p": 0.5589,
-     "ev": -0.1113
-    },
-    {
-     "market": "2H_1",
-     "label": "2Y 1",
-     "odds": 2.01,
-     "fair_p": 0.4405,
-     "ev": -0.1146
+     "market": "X&U2.5",
+     "label": "MS X & 2.5 Alt",
+     "odds": 4.8,
+     "fair_p": 0.192,
+     "ev": -0.0784
     },
     {
      "market": "MGH_X",
      "label": "Çok gol: eşit",
      "odds": 3.41,
-     "fair_p": 0.2594,
-     "ev": -0.1154
+     "fair_p": 0.2659,
+     "ev": -0.0933
     },
     {
-     "market": "1&O2.5",
-     "label": "MS 1 & 2.5 Üst",
-     "odds": 2.42,
-     "fair_p": 0.3655,
-     "ev": -0.1155
+     "market": "BTTS_N&O2.5",
+     "label": "KG Yok & 2.5 Üst",
+     "odds": 7.98,
+     "fair_p": 0.1117,
+     "ev": -0.1086
+    },
+    {
+     "market": "EVEN",
+     "label": "Toplam gol çift",
+     "odds": 1.66,
+     "fair_p": 0.5362,
+     "ev": -0.1099
     }
    ],
    "consensus": {
@@ -11378,7 +11384,7 @@
     "scores": [
      {
       "score": "1-1",
-      "p": 0.1193
+      "p": 0.119
      },
      {
       "score": "2-1",
@@ -11386,28 +11392,28 @@
      },
      {
       "score": "2-0",
-      "p": 0.0855
+      "p": 0.0849
      }
     ],
     "xg": [
-     1.88,
-     1.15
+     1.89,
+     1.16
     ],
     "goals": {
      "market": "O2.5",
-     "p": 0.5835
+     "p": 0.5866
     },
     "btts": {
      "market": "BTTS_Y",
-     "p": 0.5938
+     "p": 0.5966
     },
     "lambda_source": "piyasa",
-    "text": "Tahmin: Ev sahibi kazanır (%54, güven orta); en olası skor 1-1 (%12); 2.5 Üst %58; KG Var %59."
+    "text": "Tahmin: Ev sahibi kazanır (%54, güven orta); en olası skor 1-1 (%12); 2.5 Üst %59; KG Var %60."
    },
    "pick_note": "Pas: iddaa oranı keskin piyasanın adil değerinin üzerinde değil",
    "pick": null,
    "value_note": "Değer yok",
-   "comment": "Tahmin: Ev sahibi kazanır (%54, güven orta); en olası skor 1-1 (%12); 2.5 Üst %58; KG Var %59. Atalanta son 10 iç saha maçında 3 galibiyet, 3 beraberlik, 4 mağlubiyet aldı. Genoa son 10 deplasman maçında 3 galibiyet, 2 beraberlik, 5 mağlubiyet aldı; 6 maçta gol atamadı. İki takımın son maçlarında 2.5 Üst oranı %80 ve %60 – gollü bir eğilim var. OZBET tercihi yok (iddaa oranı keskin piyasanın adil değerinin üzerinde değil).",
+   "comment": "Tahmin: Ev sahibi kazanır (%54, güven orta); en olası skor 1-1 (%12); 2.5 Üst %59; KG Var %60. Atalanta son 10 iç saha maçında 3 galibiyet, 3 beraberlik, 4 mağlubiyet aldı. Genoa son 10 deplasman maçında 3 galibiyet, 2 beraberlik, 5 mağlubiyet aldı; 6 maçta gol atamadı. İki takımın son maçlarında 2.5 Üst oranı %80 ve %60 – gollü bir eğilim var. OZBET tercihi yok (iddaa oranı keskin piyasanın adil değerinin üzerinde değil).",
    "comment_source": "kural",
    "odds_analysis_iddaa": {
     "status": "dusuk_guven",
@@ -11543,31 +11549,31 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "news": {
      "source": "RSS/Atom haber akışları",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:55+03:00"
     },
     "squad": {
      "source": "transfermarkt",
-     "t": "2026-12-12T12:18:45+03:00"
+     "t": "2026-12-12T13:41:52+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -11772,7 +11778,7 @@
      "U2.5": -0.1968
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "allowance": 0.02
    },
    "odds_analysis": {
@@ -12012,13 +12018,6 @@
    "news": {
     "home": [
      {
-      "title": "Galatasaray'dan Juventus'un yıldızına kanca! Okan Buruk çok istiyor",
-      "url": "https://www.fotomac.com.tr/galatasaray/2026/12/12/galatasaraydan-juventusun-yildizina-kanca-okan-buruk-cok-istiyor",
-      "source": "Fotomaç",
-      "published": "2026-12-11T20:55:12+03:00",
-      "tags": []
-     },
-     {
       "title": "Juventus, Avrupa Ligi'nde zirveye yerleşti!",
       "url": "https://www.haberturk.com/spor/juventus-avrupa-ligi-nde-zirveye-yerlesti-iste-gecenin-sonuclari-3934071",
       "source": "Habertürk",
@@ -12027,7 +12026,7 @@
      }
     ],
     "away": [],
-    "fetched_at": "2026-12-12T12:18:45+03:00"
+    "fetched_at": "2026-12-12T13:41:55+03:00"
    },
    "squad": {
     "home": {
@@ -12096,7 +12095,7 @@
      "opp_adjustment": 0.0032
     },
     "source": "transfermarkt",
-    "fetched_at": "2026-12-12T12:18:45+03:00",
+    "fetched_at": "2026-12-12T13:41:52+03:00",
     "signal": {
      "strength": "zayıf",
      "fresh": false,
@@ -13987,15 +13986,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -15743,15 +15742,15 @@
    "provenance": {
     "fixture": {
      "source": "iddaa.com",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -17709,23 +17708,23 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -17920,7 +17919,7 @@
      "U2.5": -0.1949
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "source_ou25": "avg",
     "allowance": 0.02
    },
@@ -19764,23 +19763,23 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -19985,7 +19984,7 @@
      "U2.5": -0.2046
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "source_ou25": "avg",
     "allowance": 0.02
    },
@@ -22002,23 +22001,23 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "sharp": {
      "source": "football-data.co.uk fixtures.csv (avg) × iddaa oranı",
-     "t": "2026-12-12T12:14:33+03:00"
+     "t": "2026-12-12T13:34:27+03:00"
     },
     "stats": {
      "source": "football-data.co.uk",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:48+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -22209,7 +22208,7 @@
      "U2.5": -0.2221
     },
     "best": null,
-    "fetched_at": "2026-12-12T12:14:33+03:00",
+    "fetched_at": "2026-12-12T13:34:27+03:00",
     "allowance": 0.02
    },
    "odds_analysis": {
@@ -24423,19 +24422,19 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "stats": {
      "source": "football-data.co.uk/new",
-     "t": "2026-12-12T12:14:35+03:00"
+     "t": "2026-12-12T13:34:30+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:48+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -26669,15 +26668,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:48+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -28592,15 +28591,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -30429,15 +30428,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -32369,15 +32368,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -34109,15 +34108,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -35828,15 +35827,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -37569,15 +37568,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -39038,15 +39037,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -40837,15 +40836,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:00+03:00"
     }
    },
    "odds": {
@@ -42729,15 +42728,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -42851,22 +42850,22 @@
      },
      {
       "market": "O2.5",
-      "observed": 0.5325,
+      "observed": 0.53,
       "ci": [
-       0.4835,
-       0.5809
+       0.481,
+       0.5784
       ],
-      "market_p": 0.5229,
+      "market_p": 0.5228,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.4675,
+      "observed": 0.47,
       "ci": [
-       0.4191,
-       0.5165
+       0.4216,
+       0.519
       ],
-      "market_p": 0.4771,
+      "market_p": 0.4772,
       "note": "piyasayla uyumlu"
      }
     ],
@@ -42874,8 +42873,8 @@
     "goals": [
      0.055,
      0.18,
-     0.2325,
-     0.27,
+     0.235,
+     0.2675,
      0.1475,
      0.115
     ],
@@ -42895,8 +42894,8 @@
       0.0075
      ],
      [
-      0.05,
-      0.1225,
+      0.0525,
+      0.12,
       0.0825,
       0.0225,
       0.0075
@@ -44576,15 +44575,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -46486,47 +46485,47 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
     "U2.5": 1.78,
     "O2.5": 1.46,
-    "1X": 1.21,
-    "12": 1.12,
-    "X2": 1.29,
-    "BTTS_Y": 1.35,
-    "BTTS_N": 1.96,
-    "1": 2.08,
-    "X": 2.9,
-    "2": 2.38,
+    "1X": 1.19,
+    "12": 1.11,
+    "X2": 1.32,
+    "BTTS_Y": 1.36,
+    "BTTS_N": 1.95,
+    "1": 2.01,
+    "X": 2.95,
+    "2": 2.44,
     "HT_O1.5": 2.16,
     "HT_U1.5": 1.33,
-    "ODD": 1.72,
-    "EVEN": 1.58,
-    "HT_BTTS_Y": 3.33,
+    "ODD": 1.71,
+    "EVEN": 1.59,
+    "HT_BTTS_Y": 3.34,
     "HT_BTTS_N": 1.09,
-    "HT_1": 2.62,
+    "HT_1": 2.56,
     "HT_X": 2.03,
-    "HT_2": 2.92,
-    "2H_1": 2.4,
-    "2H_X": 2.37,
-    "2H_2": 2.65,
-    "H_O1.5": 1.83,
-    "H_U1.5": 1.5,
-    "A_O1.5": 1.99,
-    "A_U1.5": 1.41,
-    "HCP-1_1": 3.91,
-    "HCP-1_X": 3.78,
-    "HCP-1_2": 1.33
+    "HT_2": 3.0,
+    "2H_1": 2.34,
+    "2H_X": 2.38,
+    "2H_2": 2.71,
+    "H_O1.5": 1.8,
+    "H_U1.5": 1.51,
+    "A_O1.5": 2.03,
+    "A_U1.5": 1.38,
+    "HCP-1_1": 3.74,
+    "HCP-1_X": 3.7,
+    "HCP-1_2": 1.36
    },
    "odds_history": [
     {
@@ -46544,57 +46543,66 @@
      "2": 2.38,
      "O2.5": 1.46,
      "U2.5": 1.78
+    },
+    {
+     "t": "2026-12-12T13:42:01+03:00",
+     "1": 2.01,
+     "X": 2.95,
+     "2": 2.44,
+     "O2.5": 1.46,
+     "U2.5": 1.78
     }
    ],
    "market": {
     "implied": {
-     "1": 0.3951,
-     "X": 0.2671,
-     "2": 0.3379,
+     "1": 0.4107,
+     "X": 0.2614,
+     "2": 0.3279,
      "O2.5": 0.5616,
      "U2.5": 0.4384,
-     "BTTS_Y": 0.6153,
-     "BTTS_N": 0.3847,
-     "HT_1": 0.3106,
+     "BTTS_Y": 0.6112,
+     "BTTS_N": 0.3888,
+     "HT_1": 0.3191,
      "HT_X": 0.416,
-     "HT_2": 0.2735,
-     "2H_1": 0.3441,
-     "2H_X": 0.3491,
-     "2H_2": 0.3068,
-     "ODD": 0.4742,
-     "EVEN": 0.5258,
-     "HT_BTTS_Y": 0.1914,
-     "HT_BTTS_N": 0.8086,
+     "HT_2": 0.2649,
+     "2H_1": 0.354,
+     "2H_X": 0.3472,
+     "2H_2": 0.2987,
+     "ODD": 0.4779,
+     "EVEN": 0.5221,
+     "HT_BTTS_Y": 0.191,
+     "HT_BTTS_N": 0.809,
      "HT_O1.5": 0.3555,
      "HT_U1.5": 0.6445,
-     "H_O1.5": 0.4399,
-     "H_U1.5": 0.5601,
-     "A_O1.5": 0.3966,
-     "A_U1.5": 0.6034,
-     "HCP-1_1": 0.1753,
-     "HCP-1_X": 0.1833,
-     "HCP-1_2": 0.6414,
-     "1X": 0.6622,
-     "X2": 0.605,
-     "12": 0.733
+     "H_O1.5": 0.4467,
+     "H_U1.5": 0.5533,
+     "A_O1.5": 0.384,
+     "A_U1.5": 0.616,
+     "HCP-1_1": 0.1859,
+     "HCP-1_X": 0.1885,
+     "HCP-1_2": 0.6255,
+     "1X": 0.6721,
+     "X2": 0.5893,
+     "12": 0.7386
     },
     "margin": {
-     "1x2": 0.2458,
+     "1x2": 0.2463,
      "ou25": 0.2467,
-     "btts": 0.2509,
-     "ht1x2": 0.2168,
-     "2h1x2": 0.216,
-     "oddeven": 0.2143,
-     "htbtts": 0.2177,
+     "btts": 0.2481,
+     "ht1x2": 0.2166,
+     "2h1x2": 0.2165,
+     "oddeven": 0.2137,
+     "htbtts": 0.2168,
      "ht_ou1.5": 0.2148,
-     "H_ou1.5": 0.2131,
-     "A_ou1.5": 0.2117,
-     "hcp-1": 0.2722
+     "H_ou1.5": 0.2178,
+     "A_ou1.5": 0.2172,
+     "hcp-1": 0.2729
     },
     "method": "shin",
     "movement": {
-     "1": 0.0196,
-     "X": -0.0268
+     "1": -0.0147,
+     "X": -0.0101,
+     "2": 0.0339
     },
     "drop_alarms": []
    },
@@ -46603,228 +46611,228 @@
     "n": 400,
     "scope": "tüm ligler",
     "match_point": {
-     "1": 0.395,
-     "X": 0.267,
-     "2": 0.338
+     "1": 0.411,
+     "X": 0.261,
+     "2": 0.328
     },
     "date_range": [
-     "2024-07-26",
+     "2024-08-03",
      "2026-12-08"
     ],
     "markets": [
      {
       "market": "1",
-      "observed": 0.425,
+      "observed": 0.4,
       "ci": [
-       0.3775,
-       0.4739
+       0.3532,
+       0.4487
       ],
-      "market_p": 0.3934,
+      "market_p": 0.4076,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.28,
+      "observed": 0.255,
       "ci": [
-       0.2383,
-       0.3259
+       0.2148,
+       0.2999
       ],
-      "market_p": 0.272,
+      "market_p": 0.2676,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.295,
+      "observed": 0.345,
       "ci": [
-       0.2524,
-       0.3415
+       0.3001,
+       0.3929
       ],
-      "market_p": 0.3346,
+      "market_p": 0.3248,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.5075,
+      "observed": 0.52,
       "ci": [
-       0.4587,
-       0.5562
+       0.4711,
+       0.5685
       ],
-      "market_p": 0.5303,
+      "market_p": 0.546,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.4925,
+      "observed": 0.48,
       "ci": [
-       0.4438,
-       0.5413
+       0.4315,
+       0.5289
       ],
-      "market_p": 0.4697,
+      "market_p": 0.454,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.08,
-     0.1725,
-     0.24,
-     0.2025,
-     0.1575,
-     0.1475
+     0.07,
+     0.165,
+     0.245,
+     0.2375,
+     0.155,
+     0.1275
     ],
     "scores": [
      [
-      0.08,
       0.07,
+      0.075,
+      0.0575,
+      0.0275,
+      0.0125
+     ],
+     [
+      0.09,
+      0.1125,
+      0.0825,
+      0.0275,
+      0.005
+     ],
+     [
+      0.075,
+      0.1025,
+      0.06,
+      0.0325,
+      0.005
+     ],
+     [
+      0.025,
       0.0475,
       0.0175,
-      0.0075
-     ],
-     [
-      0.1025,
-      0.12,
-      0.0625,
-      0.03,
-      0.0
-     ],
-     [
-      0.0725,
-      0.095,
-      0.0625,
-      0.035,
+      0.0125,
       0.0025
      ],
      [
-      0.0275,
-      0.04,
-      0.0375,
-      0.0175,
-      0.0075
-     ],
-     [
-      0.0175,
+      0.0075,
       0.0175,
       0.0025,
-      0.0025,
+      0.0,
       0.0
      ]
     ],
-    "scores_other": 0.025
+    "scores_other": 0.0325
    },
    "stats": null,
    "squad": null,
    "model": {
-    "lambda_home": 1.544,
-    "lambda_away": 1.416,
+    "lambda_home": 1.572,
+    "lambda_away": 1.387,
     "sims": 10000,
-    "rho": -0.113,
+    "rho": -0.0899,
     "probs": {
-     "1": 0.3987,
-     "X": 0.2672,
-     "2": 0.3341,
-     "1X": 0.6659,
-     "X2": 0.6013,
-     "12": 0.7328,
-     "O1.5": 0.8021,
-     "U1.5": 0.1979,
-     "O2.5": 0.5707,
-     "U2.5": 0.4293,
-     "O3.5": 0.344,
-     "U3.5": 0.656,
-     "BTTS_Y": 0.6026,
-     "BTTS_N": 0.3974
+     "1": 0.4158,
+     "X": 0.2679,
+     "2": 0.3162,
+     "1X": 0.6838,
+     "X2": 0.5842,
+     "12": 0.7321,
+     "O1.5": 0.805,
+     "U1.5": 0.195,
+     "O2.5": 0.5667,
+     "U2.5": 0.4333,
+     "O3.5": 0.3427,
+     "U3.5": 0.6573,
+     "BTTS_Y": 0.6034,
+     "BTTS_N": 0.3966
     },
     "htft": {
-     "1/1": 0.2327,
-     "1/X": 0.0553,
-     "1/2": 0.0229,
-     "X/1": 0.1393,
-     "X/X": 0.1576,
-     "X/2": 0.1238,
-     "2/1": 0.0267,
-     "2/X": 0.0543,
-     "2/2": 0.1874
+     "1/1": 0.2426,
+     "1/X": 0.0539,
+     "1/2": 0.0245,
+     "X/1": 0.1454,
+     "X/X": 0.1563,
+     "X/2": 0.1092,
+     "2/1": 0.0278,
+     "2/X": 0.0577,
+     "2/2": 0.1825
     },
     "top_scores": [
      {
       "score": "1-1",
-      "p": 0.1205
+      "p": 0.1238
      },
      {
       "score": "2-1",
-      "p": 0.0885
+      "p": 0.0881
      },
      {
       "score": "1-2",
-      "p": 0.081
-     },
-     {
-      "score": "0-0",
-      "p": 0.0697
+      "p": 0.0791
      },
      {
       "score": "1-0",
-      "p": 0.0663
+      "p": 0.0735
+     },
+     {
+      "score": "2-0",
+      "p": 0.0649
      }
     ],
     "score_matrix": [
      [
-      0.0697,
-      0.062,
-      0.0488,
-      0.0237,
-      0.0085,
-      0.0024
+      0.063,
+      0.0585,
+      0.0497,
+      0.0205,
+      0.0091,
+      0.0018
      ],
      [
-      0.0663,
-      0.1205,
-      0.081,
-      0.038,
-      0.0124,
-      0.0032
+      0.0735,
+      0.1238,
+      0.0791,
+      0.0341,
+      0.0109,
+      0.0043
      ],
      [
-      0.0621,
-      0.0885,
-      0.06,
-      0.0284,
-      0.0113,
-      0.0029
+      0.0649,
+      0.0881,
+      0.0646,
+      0.0268,
+      0.0083,
+      0.003
      ],
      [
-      0.0336,
-      0.0433,
-      0.0315,
-      0.0149,
-      0.005,
-      0.0016
+      0.0364,
+      0.0473,
+      0.0318,
+      0.0139,
+      0.0047,
+      0.0008
      ],
      [
-      0.0144,
-      0.0195,
-      0.0137,
-      0.0039,
-      0.0017,
+      0.0135,
+      0.0208,
+      0.0116,
+      0.0066,
+      0.0026,
       0.0007
      ],
      [
-      0.0035,
-      0.0058,
-      0.0041,
-      0.0018,
-      0.0005,
-      0.0004
+      0.0037,
+      0.0064,
+      0.0042,
+      0.0014,
+      0.0002,
+      0.0001
      ]
     ],
     "total_goals": [
-     0.0697,
-     0.1282,
-     0.2314,
-     0.2267,
-     0.1641,
-     0.0977,
-     0.0822
+     0.063,
+     0.132,
+     0.2383,
+     0.224,
+     0.1685,
+     0.0958,
+     0.0784
     ],
     "sample_runs": {
      "n": 50,
@@ -46833,17 +46841,30 @@
        "i": 1,
        "ft": [
         1,
-        1
+        0
        ],
        "ht": [
-        1,
+        0,
         0
        ],
        "goals": [
         {
-         "min": "45+3",
+         "min": "90+4",
          "side": "home"
-        },
+        }
+       ]
+      },
+      {
+       "i": 2,
+       "ft": [
+        0,
+        1
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
         {
          "min": 90,
          "side": "away"
@@ -46851,108 +46872,43 @@
        ]
       },
       {
-       "i": 2,
-       "ft": [
-        2,
-        4
-       ],
-       "ht": [
-        1,
-        3
-       ],
-       "goals": [
-        {
-         "min": 23,
-         "side": "away"
-        },
-        {
-         "min": 28,
-         "side": "away"
-        },
-        {
-         "min": 30,
-         "side": "home"
-        },
-        {
-         "min": "45+4",
-         "side": "away"
-        },
-        {
-         "min": 48,
-         "side": "away"
-        },
-        {
-         "min": "90+1",
-         "side": "home"
-        }
-       ]
-      },
-      {
        "i": 3,
        "ft": [
-        2,
-        3
+        1,
+        1
        ],
        "ht": [
         0,
-        2
+        1
        ],
        "goals": [
         {
-         "min": 2,
+         "min": 30,
          "side": "away"
         },
         {
-         "min": 5,
-         "side": "away"
-        },
-        {
-         "min": 69,
+         "min": 73,
          "side": "home"
-        },
-        {
-         "min": 76,
-         "side": "home"
-        },
-        {
-         "min": 80,
-         "side": "away"
         }
        ]
       },
       {
        "i": 4,
        "ft": [
-        4,
-        2
+        2,
+        0
        ],
        "ht": [
-        1,
-        1
+        0,
+        0
        ],
        "goals": [
         {
-         "min": 2,
+         "min": 49,
          "side": "home"
-        },
-        {
-         "min": 32,
-         "side": "away"
-        },
-        {
-         "min": 62,
-         "side": "home"
-        },
-        {
-         "min": 68,
-         "side": "away"
         },
         {
          "min": 80,
-         "side": "home"
-        },
-        {
-         "min": 83,
          "side": "home"
         }
        ]
@@ -46960,7 +46916,31 @@
       {
        "i": 5,
        "ft": [
-        1,
+        0,
+        0
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": []
+      },
+      {
+       "i": 6,
+       "ft": [
+        0,
+        0
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": []
+      },
+      {
+       "i": 7,
+       "ft": [
+        0,
         2
        ],
        "ht": [
@@ -46969,85 +46949,11 @@
        ],
        "goals": [
         {
-         "min": 44,
+         "min": "45+1",
          "side": "away"
         },
         {
-         "min": 70,
-         "side": "home"
-        },
-        {
-         "min": 90,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 6,
-       "ft": [
-        3,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 54,
-         "side": "home"
-        },
-        {
-         "min": 65,
-         "side": "home"
-        },
-        {
-         "min": 71,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 7,
-       "ft": [
-        3,
-        5
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 56,
-         "side": "away"
-        },
-        {
-         "min": 57,
-         "side": "home"
-        },
-        {
-         "min": 61,
-         "side": "home"
-        },
-        {
-         "min": 73,
-         "side": "away"
-        },
-        {
-         "min": 77,
-         "side": "away"
-        },
-        {
-         "min": 82,
-         "side": "home"
-        },
-        {
-         "min": 86,
-         "side": "away"
-        },
-        {
-         "min": "90+2",
+         "min": 74,
          "side": "away"
         }
        ]
@@ -47059,17 +46965,17 @@
         1
        ],
        "ht": [
-        0,
+        1,
         0
        ],
        "goals": [
         {
-         "min": 56,
-         "side": "away"
+         "min": 2,
+         "side": "home"
         },
         {
-         "min": 79,
-         "side": "home"
+         "min": 67,
+         "side": "away"
         }
        ]
       },
@@ -47077,202 +46983,45 @@
        "i": 9,
        "ft": [
         1,
-        1
+        0
        ],
        "ht": [
-        1,
-        1
+        0,
+        0
        ],
        "goals": [
         {
-         "min": 1,
+         "min": 76,
          "side": "home"
-        },
-        {
-         "min": 7,
-         "side": "away"
         }
        ]
       },
       {
        "i": 10,
        "ft": [
-        0,
+        1,
         1
        ],
        "ht": [
         0,
-        0
+        1
        ],
        "goals": [
         {
-         "min": 57,
+         "min": 20,
          "side": "away"
+        },
+        {
+         "min": 84,
+         "side": "home"
         }
        ]
       },
       {
        "i": 11,
        "ft": [
-        1,
-        1
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": 29,
-         "side": "home"
-        },
-        {
-         "min": 45,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 12,
-       "ft": [
-        2,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 53,
-         "side": "home"
-        },
-        {
-         "min": "90+3",
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 13,
-       "ft": [
-        1,
+        4,
         2
-       ],
-       "ht": [
-        1,
-        2
-       ],
-       "goals": [
-        {
-         "min": 26,
-         "side": "home"
-        },
-        {
-         "min": 28,
-         "side": "away"
-        },
-        {
-         "min": 38,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 14,
-       "ft": [
-        0,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": []
-      },
-      {
-       "i": 15,
-       "ft": [
-        0,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": []
-      },
-      {
-       "i": 16,
-       "ft": [
-        0,
-        2
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": "45+3",
-         "side": "away"
-        },
-        {
-         "min": 75,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 17,
-       "ft": [
-        3,
-        5
-       ],
-       "ht": [
-        3,
-        1
-       ],
-       "goals": [
-        {
-         "min": 1,
-         "side": "home"
-        },
-        {
-         "min": 6,
-         "side": "home"
-        },
-        {
-         "min": 13,
-         "side": "away"
-        },
-        {
-         "min": 45,
-         "side": "home"
-        },
-        {
-         "min": 51,
-         "side": "away"
-        },
-        {
-         "min": 61,
-         "side": "away"
-        },
-        {
-         "min": 73,
-         "side": "away"
-        },
-        {
-         "min": "90+1",
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 18,
-       "ft": [
-        3,
-        3
        ],
        "ht": [
         2,
@@ -47280,82 +47029,24 @@
        ],
        "goals": [
         {
-         "min": 27,
+         "min": 2,
          "side": "home"
+        },
+        {
+         "min": 15,
+         "side": "away"
         },
         {
          "min": 32,
          "side": "home"
         },
         {
-         "min": 42,
+         "min": 69,
+         "side": "home"
+        },
+        {
+         "min": 76,
          "side": "away"
-        },
-        {
-         "min": 72,
-         "side": "away"
-        },
-        {
-         "min": 83,
-         "side": "home"
-        },
-        {
-         "min": "90+1",
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 19,
-       "ft": [
-        4,
-        1
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": 26,
-         "side": "away"
-        },
-        {
-         "min": 45,
-         "side": "home"
-        },
-        {
-         "min": 66,
-         "side": "home"
-        },
-        {
-         "min": 81,
-         "side": "home"
-        },
-        {
-         "min": "90+5",
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 20,
-       "ft": [
-        3,
-        0
-       ],
-       "ht": [
-        1,
-        0
-       ],
-       "goals": [
-        {
-         "min": 24,
-         "side": "home"
-        },
-        {
-         "min": 46,
-         "side": "home"
         },
         {
          "min": 87,
@@ -47364,10 +47055,39 @@
        ]
       },
       {
-       "i": 21,
+       "i": 12,
        "ft": [
+        3,
+        1
+       ],
+       "ht": [
         2,
         0
+       ],
+       "goals": [
+        {
+         "min": 28,
+         "side": "home"
+        },
+        {
+         "min": 44,
+         "side": "home"
+        },
+        {
+         "min": 50,
+         "side": "home"
+        },
+        {
+         "min": 51,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 13,
+       "ft": [
+        2,
+        3
        ],
        "ht": [
         0,
@@ -47375,8 +47095,111 @@
        ],
        "goals": [
         {
-         "min": 74,
+         "min": 55,
+         "side": "away"
+        },
+        {
+         "min": 61,
          "side": "home"
+        },
+        {
+         "min": 68,
+         "side": "home"
+        },
+        {
+         "min": 68,
+         "side": "away"
+        },
+        {
+         "min": 76,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 14,
+       "ft": [
+        3,
+        3
+       ],
+       "ht": [
+        1,
+        2
+       ],
+       "goals": [
+        {
+         "min": 10,
+         "side": "away"
+        },
+        {
+         "min": 38,
+         "side": "home"
+        },
+        {
+         "min": "45+1",
+         "side": "away"
+        },
+        {
+         "min": 60,
+         "side": "home"
+        },
+        {
+         "min": 67,
+         "side": "home"
+        },
+        {
+         "min": 73,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 15,
+       "ft": [
+        2,
+        3
+       ],
+       "ht": [
+        2,
+        2
+       ],
+       "goals": [
+        {
+         "min": 2,
+         "side": "home"
+        },
+        {
+         "min": 5,
+         "side": "away"
+        },
+        {
+         "min": 31,
+         "side": "home"
+        },
+        {
+         "min": 38,
+         "side": "away"
+        },
+        {
+         "min": 74,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 16,
+       "ft": [
+        1,
+        1
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 16,
+         "side": "away"
         },
         {
          "min": "90+1",
@@ -47385,68 +47208,331 @@
        ]
       },
       {
-       "i": 22,
+       "i": 17,
        "ft": [
-        3,
-        2
+        2,
+        1
        ],
        "ht": [
-        2,
+        1,
         1
        ],
        "goals": [
         {
-         "min": 8,
+         "min": 20,
+         "side": "home"
+        },
+        {
+         "min": 24,
          "side": "away"
         },
         {
-         "min": 29,
+         "min": 55,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 18,
+       "ft": [
+        1,
+        0
+       ],
+       "ht": [
+        1,
+        0
+       ],
+       "goals": [
+        {
+         "min": 38,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 19,
+       "ft": [
+        3,
+        1
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 46,
          "side": "home"
         },
         {
-         "min": 40,
-         "side": "home"
-        },
-        {
-         "min": 66,
-         "side": "home"
-        },
-        {
-         "min": 69,
+         "min": 48,
          "side": "away"
+        },
+        {
+         "min": 53,
+         "side": "home"
+        },
+        {
+         "min": 79,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 20,
+       "ft": [
+        1,
+        2
+       ],
+       "ht": [
+        1,
+        1
+       ],
+       "goals": [
+        {
+         "min": 9,
+         "side": "away"
+        },
+        {
+         "min": 25,
+         "side": "home"
+        },
+        {
+         "min": 61,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 21,
+       "ft": [
+        1,
+        2
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 22,
+         "side": "away"
+        },
+        {
+         "min": "45+4",
+         "side": "away"
+        },
+        {
+         "min": 60,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 22,
+       "ft": [
+        3,
+        0
+       ],
+       "ht": [
+        1,
+        0
+       ],
+       "goals": [
+        {
+         "min": 27,
+         "side": "home"
+        },
+        {
+         "min": 64,
+         "side": "home"
+        },
+        {
+         "min": 86,
+         "side": "home"
         }
        ]
       },
       {
        "i": 23,
        "ft": [
-        0,
+        3,
         2
        ],
        "ht": [
         0,
-        1
+        0
        ],
        "goals": [
         {
-         "min": 30,
+         "min": 75,
          "side": "away"
         },
         {
-         "min": 68,
+         "min": 82,
          "side": "away"
+        },
+        {
+         "min": 83,
+         "side": "home"
+        },
+        {
+         "min": "90+2",
+         "side": "home"
+        },
+        {
+         "min": "90+4",
+         "side": "home"
         }
        ]
       },
       {
        "i": 24,
        "ft": [
+        0,
+        2
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 10,
+         "side": "away"
+        },
+        {
+         "min": "45+3",
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 25,
+       "ft": [
+        2,
+        0
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 56,
+         "side": "home"
+        },
+        {
+         "min": 67,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 26,
+       "ft": [
+        2,
+        1
+       ],
+       "ht": [
+        1,
+        1
+       ],
+       "goals": [
+        {
+         "min": 1,
+         "side": "away"
+        },
+        {
+         "min": 42,
+         "side": "home"
+        },
+        {
+         "min": "90+4",
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 27,
+       "ft": [
+        1,
+        0
+       ],
+       "ht": [
+        1,
+        0
+       ],
+       "goals": [
+        {
+         "min": 31,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 28,
+       "ft": [
+        0,
+        3
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 29,
+         "side": "away"
+        },
+        {
+         "min": 40,
+         "side": "away"
+        },
+        {
+         "min": 62,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 29,
+       "ft": [
+        3,
+        1
+       ],
+       "ht": [
+        2,
+        0
+       ],
+       "goals": [
+        {
+         "min": 21,
+         "side": "home"
+        },
+        {
+         "min": 24,
+         "side": "home"
+        },
+        {
+         "min": 50,
+         "side": "away"
+        },
+        {
+         "min": 75,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 30,
+       "ft": [
         2,
         1
        ],
        "ht": [
         2,
-        1
+        0
        ],
        "goals": [
         {
@@ -47458,13 +47544,13 @@
          "side": "home"
         },
         {
-         "min": 44,
+         "min": 56,
          "side": "away"
         }
        ]
       },
       {
-       "i": 25,
+       "i": 31,
        "ft": [
         0,
         0
@@ -47476,180 +47562,34 @@
        "goals": []
       },
       {
-       "i": 26,
+       "i": 32,
        "ft": [
-        0,
-        2
+        4,
+        1
        ],
        "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 83,
-         "side": "away"
-        },
-        {
-         "min": 84,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 27,
-       "ft": [
         2,
-        4
-       ],
-       "ht": [
-        0,
         0
        ],
        "goals": [
         {
-         "min": 53,
-         "side": "away"
+         "min": 38,
+         "side": "home"
         },
         {
-         "min": 54,
-         "side": "away"
+         "min": 39,
+         "side": "home"
         },
         {
          "min": 55,
          "side": "home"
         },
         {
-         "min": 69,
-         "side": "away"
-        },
-        {
-         "min": 73,
-         "side": "away"
+         "min": 76,
+         "side": "home"
         },
         {
          "min": "90+3",
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 28,
-       "ft": [
-        2,
-        1
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 52,
-         "side": "away"
-        },
-        {
-         "min": 81,
-         "side": "home"
-        },
-        {
-         "min": 81,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 29,
-       "ft": [
-        2,
-        3
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 54,
-         "side": "home"
-        },
-        {
-         "min": 57,
-         "side": "away"
-        },
-        {
-         "min": 67,
-         "side": "away"
-        },
-        {
-         "min": 80,
-         "side": "away"
-        },
-        {
-         "min": 86,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 30,
-       "ft": [
-        0,
-        2
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 62,
-         "side": "away"
-        },
-        {
-         "min": "90+3",
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 31,
-       "ft": [
-        0,
-        1
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 59,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 32,
-       "ft": [
-        1,
-        2
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": 17,
-         "side": "away"
-        },
-        {
-         "min": 30,
-         "side": "home"
-        },
-        {
-         "min": 64,
          "side": "away"
         }
        ]
@@ -47666,11 +47606,11 @@
        ],
        "goals": [
         {
-         "min": 49,
+         "min": 53,
          "side": "away"
         },
         {
-         "min": 81,
+         "min": 53,
          "side": "away"
         }
        ]
@@ -47678,7 +47618,28 @@
       {
        "i": 34,
        "ft": [
-        2,
+        0,
+        2
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 15,
+         "side": "away"
+        },
+        {
+         "min": 42,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 35,
+       "ft": [
+        3,
         2
        ],
        "ht": [
@@ -47687,46 +47648,79 @@
        ],
        "goals": [
         {
-         "min": 37,
+         "min": 17,
          "side": "home"
         },
         {
-         "min": 43,
+         "min": 32,
          "side": "away"
         },
         {
-         "min": 50,
+         "min": 54,
          "side": "home"
         },
         {
-         "min": 78,
+         "min": 57,
          "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 35,
-       "ft": [
-        2,
-        0
-       ],
-       "ht": [
-        1,
-        0
-       ],
-       "goals": [
-        {
-         "min": 27,
-         "side": "home"
         },
         {
-         "min": 61,
+         "min": 86,
          "side": "home"
         }
        ]
       },
       {
        "i": 36,
+       "ft": [
+        4,
+        1
+       ],
+       "ht": [
+        3,
+        0
+       ],
+       "goals": [
+        {
+         "min": 11,
+         "side": "home"
+        },
+        {
+         "min": 25,
+         "side": "home"
+        },
+        {
+         "min": 30,
+         "side": "home"
+        },
+        {
+         "min": 57,
+         "side": "home"
+        },
+        {
+         "min": 66,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 37,
+       "ft": [
+        0,
+        1
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 75,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 38,
        "ft": [
         1,
         1
@@ -47737,7 +47731,186 @@
        ],
        "goals": [
         {
-         "min": 70,
+         "min": 51,
+         "side": "away"
+        },
+        {
+         "min": 79,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 39,
+       "ft": [
+        3,
+        0
+       ],
+       "ht": [
+        1,
+        0
+       ],
+       "goals": [
+        {
+         "min": 36,
+         "side": "home"
+        },
+        {
+         "min": 55,
+         "side": "home"
+        },
+        {
+         "min": 90,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 40,
+       "ft": [
+        1,
+        1
+       ],
+       "ht": [
+        1,
+        1
+       ],
+       "goals": [
+        {
+         "min": 10,
+         "side": "away"
+        },
+        {
+         "min": 42,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 41,
+       "ft": [
+        2,
+        1
+       ],
+       "ht": [
+        2,
+        0
+       ],
+       "goals": [
+        {
+         "min": 38,
+         "side": "home"
+        },
+        {
+         "min": "45+3",
+         "side": "home"
+        },
+        {
+         "min": 61,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 42,
+       "ft": [
+        3,
+        2
+       ],
+       "ht": [
+        2,
+        1
+       ],
+       "goals": [
+        {
+         "min": 5,
+         "side": "away"
+        },
+        {
+         "min": 25,
+         "side": "home"
+        },
+        {
+         "min": 40,
+         "side": "home"
+        },
+        {
+         "min": 63,
+         "side": "home"
+        },
+        {
+         "min": 72,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 43,
+       "ft": [
+        2,
+        1
+       ],
+       "ht": [
+        1,
+        1
+       ],
+       "goals": [
+        {
+         "min": 8,
+         "side": "away"
+        },
+        {
+         "min": 24,
+         "side": "home"
+        },
+        {
+         "min": 49,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 44,
+       "ft": [
+        2,
+        0
+       ],
+       "ht": [
+        2,
+        0
+       ],
+       "goals": [
+        {
+         "min": 3,
+         "side": "home"
+        },
+        {
+         "min": "45+3",
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 45,
+       "ft": [
+        1,
+        3
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 25,
+         "side": "away"
+        },
+        {
+         "min": 47,
+         "side": "away"
+        },
+        {
+         "min": 74,
          "side": "home"
         },
         {
@@ -47747,7 +47920,32 @@
        ]
       },
       {
-       "i": 37,
+       "i": 46,
+       "ft": [
+        1,
+        2
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 40,
+         "side": "away"
+        },
+        {
+         "min": 82,
+         "side": "away"
+        },
+        {
+         "min": 84,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 47,
        "ft": [
         0,
         0
@@ -47759,300 +47957,18 @@
        "goals": []
       },
       {
-       "i": 38,
-       "ft": [
-        3,
-        5
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 46,
-         "side": "away"
-        },
-        {
-         "min": 63,
-         "side": "home"
-        },
-        {
-         "min": 63,
-         "side": "away"
-        },
-        {
-         "min": 72,
-         "side": "away"
-        },
-        {
-         "min": 72,
-         "side": "away"
-        },
-        {
-         "min": 82,
-         "side": "home"
-        },
-        {
-         "min": 83,
-         "side": "home"
-        },
-        {
-         "min": 86,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 39,
-       "ft": [
-        4,
-        2
-       ],
-       "ht": [
-        2,
-        1
-       ],
-       "goals": [
-        {
-         "min": 7,
-         "side": "away"
-        },
-        {
-         "min": 45,
-         "side": "home"
-        },
-        {
-         "min": "45+1",
-         "side": "home"
-        },
-        {
-         "min": 61,
-         "side": "away"
-        },
-        {
-         "min": 62,
-         "side": "home"
-        },
-        {
-         "min": 66,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 40,
-       "ft": [
-        1,
-        2
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": 16,
-         "side": "home"
-        },
-        {
-         "min": 43,
-         "side": "away"
-        },
-        {
-         "min": 52,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 41,
-       "ft": [
-        0,
-        2
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 46,
-         "side": "away"
-        },
-        {
-         "min": 62,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 42,
-       "ft": [
-        2,
-        1
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": 2,
-         "side": "away"
-        },
-        {
-         "min": 17,
-         "side": "home"
-        },
-        {
-         "min": 86,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 43,
-       "ft": [
-        2,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 73,
-         "side": "home"
-        },
-        {
-         "min": 83,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 44,
-       "ft": [
-        1,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 70,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 45,
-       "ft": [
-        2,
-        2
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": 27,
-         "side": "away"
-        },
-        {
-         "min": 73,
-         "side": "away"
-        },
-        {
-         "min": 76,
-         "side": "home"
-        },
-        {
-         "min": 82,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 46,
-       "ft": [
-        2,
-        3
-       ],
-       "ht": [
-        0,
-        3
-       ],
-       "goals": [
-        {
-         "min": 12,
-         "side": "away"
-        },
-        {
-         "min": 24,
-         "side": "away"
-        },
-        {
-         "min": 35,
-         "side": "away"
-        },
-        {
-         "min": 51,
-         "side": "home"
-        },
-        {
-         "min": 77,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 47,
-       "ft": [
-        0,
-        1
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 49,
-         "side": "away"
-        }
-       ]
-      },
-      {
        "i": 48,
        "ft": [
-        2,
-        2
+        0,
+        1
        ],
        "ht": [
-        1,
+        0,
         0
        ],
        "goals": [
         {
-         "min": 26,
-         "side": "home"
-        },
-        {
-         "min": 49,
-         "side": "home"
-        },
-        {
-         "min": 50,
-         "side": "away"
-        },
-        {
-         "min": "90+2",
+         "min": 89,
          "side": "away"
         }
        ]
@@ -48060,16 +47976,32 @@
       {
        "i": 49,
        "ft": [
-        1,
-        0
+        4,
+        1
        ],
        "ht": [
-        1,
+        2,
         0
        ],
        "goals": [
         {
-         "min": 38,
+         "min": 7,
+         "side": "home"
+        },
+        {
+         "min": "45+4",
+         "side": "home"
+        },
+        {
+         "min": 56,
+         "side": "home"
+        },
+        {
+         "min": 59,
+         "side": "away"
+        },
+        {
+         "min": "90+4",
          "side": "home"
         }
        ]
@@ -48078,33 +48010,41 @@
        "i": 50,
        "ft": [
         1,
-        0
+        2
        ],
        "ht": [
-        0,
-        0
+        1,
+        1
        ],
        "goals": [
         {
-         "min": 71,
+         "min": 15,
+         "side": "away"
+        },
+        {
+         "min": 41,
          "side": "home"
+        },
+        {
+         "min": 56,
+         "side": "away"
         }
        ]
       }
      ],
      "summary": {
-      "1": 16,
-      "X": 13,
-      "2": 21,
-      "O2.5": 25,
-      "BTTS_Y": 28,
+      "1": 24,
+      "X": 11,
+      "2": 15,
+      "O2.5": 26,
+      "BTTS_Y": 29,
       "top_scores": [
        [
-        "0-2",
+        "1-1",
         6
        ],
        [
-        "1-1",
+        "2-1",
         5
        ],
        [
@@ -48112,11 +48052,11 @@
         4
        ],
        [
-        "1-2",
+        "0-2",
         4
        ],
        [
-        "2-0",
+        "1-0",
         4
        ]
       ]
@@ -48124,86 +48064,86 @@
      "note": "50 örnek koşu yalnızca gösterim içindir; olasılıklar 10.000 simülasyondan hesaplanır."
     },
     "extra": {
-     "HT_1": 0.3109,
-     "HT_X": 0.4208,
-     "HT_2": 0.2683,
-     "HT_O0.5": 0.7025,
-     "HT_U0.5": 0.2975,
-     "HT_O1.5": 0.3564,
-     "HT_U1.5": 0.6436,
-     "HT_O2.5": 0.1311,
-     "HT_U2.5": 0.8689,
-     "2H_1": 0.3535,
-     "2H_X": 0.3442,
-     "2H_2": 0.3023,
-     "MGH_1": 0.2652,
-     "MGH_X": 0.2628,
-     "MGH_2": 0.4721,
-     "O0.5": 0.9303,
-     "U0.5": 0.0697,
-     "O4.5": 0.1798,
-     "U4.5": 0.8202,
-     "O5.5": 0.0822,
-     "U5.5": 0.9178,
-     "G0-1": 0.1979,
-     "G2-3": 0.4581,
-     "G4-5": 0.2618,
-     "G6+": 0.0822,
-     "ODD": 0.4753,
-     "EVEN": 0.5247,
-     "H_O0.5": 0.784,
-     "H_U0.5": 0.216,
-     "H_O1.5": 0.4615,
-     "H_U1.5": 0.5385,
-     "H_O2.5": 0.2071,
-     "H_U2.5": 0.7929,
-     "A_O0.5": 0.749,
-     "A_U0.5": 0.251,
-     "A_O1.5": 0.4065,
-     "A_U1.5": 0.5935,
-     "A_O2.5": 0.1664,
-     "A_U2.5": 0.8336,
-     "HCP-2_1": 0.0871,
-     "HCP-2_X": 0.1211,
-     "HCP-2_2": 0.7919,
-     "HCP-1_1": 0.2081,
-     "HCP-1_X": 0.1906,
-     "HCP-1_2": 0.6013,
-     "HCP+1_1": 0.6659,
-     "HCP+1_X": 0.177,
-     "HCP+1_2": 0.157,
-     "HCP+2_1": 0.843,
-     "HCP+2_X": 0.0999,
-     "HCP+2_2": 0.0572,
-     "1&O2.5": 0.2704,
-     "1&U2.5": 0.1283,
-     "1&BTTS_Y": 0.2174,
-     "1&BTTS_N": 0.1813,
-     "X&O2.5": 0.077,
-     "X&U2.5": 0.1902,
-     "X&BTTS_Y": 0.1975,
-     "X&BTTS_N": 0.0697,
-     "2&O2.5": 0.2233,
-     "2&U2.5": 0.1108,
-     "2&BTTS_Y": 0.1877,
-     "2&BTTS_N": 0.1464,
-     "BTTS_Y&O2.5": 0.4821,
-     "BTTS_Y&U2.5": 0.1205,
-     "BTTS_N&O2.5": 0.0886,
-     "BTTS_N&U2.5": 0.3088,
-     "HT_BTTS_Y": 0.2155,
-     "HT_BTTS_N": 0.7845,
-     "BOTH_HALVES_O0.5": 0.5881,
-     "H_WIN_HALF": 0.5509,
-     "A_WIN_HALF": 0.4895,
-     "H_WIN_NIL": 0.1813,
-     "A_WIN_NIL": 0.1464
+     "HT_1": 0.321,
+     "HT_X": 0.4109,
+     "HT_2": 0.2681,
+     "HT_O0.5": 0.7075,
+     "HT_U0.5": 0.2925,
+     "HT_O1.5": 0.3533,
+     "HT_U1.5": 0.6467,
+     "HT_O2.5": 0.13,
+     "HT_U2.5": 0.87,
+     "2H_1": 0.3662,
+     "2H_X": 0.3462,
+     "2H_2": 0.2876,
+     "MGH_1": 0.2691,
+     "MGH_X": 0.2555,
+     "MGH_2": 0.4754,
+     "O0.5": 0.937,
+     "U0.5": 0.063,
+     "O4.5": 0.1741,
+     "U4.5": 0.8259,
+     "O5.5": 0.0784,
+     "U5.5": 0.9216,
+     "G0-1": 0.195,
+     "G2-3": 0.4623,
+     "G4-5": 0.2643,
+     "G6+": 0.0784,
+     "ODD": 0.4761,
+     "EVEN": 0.5239,
+     "H_O0.5": 0.7963,
+     "H_U0.5": 0.2037,
+     "H_O1.5": 0.47,
+     "H_U1.5": 0.53,
+     "H_O2.5": 0.2132,
+     "H_U2.5": 0.7868,
+     "A_O0.5": 0.7441,
+     "A_U0.5": 0.2559,
+     "A_O1.5": 0.3966,
+     "A_U1.5": 0.6034,
+     "A_O2.5": 0.1546,
+     "A_U2.5": 0.8454,
+     "HCP-2_1": 0.0905,
+     "HCP-2_X": 0.1251,
+     "HCP-2_2": 0.7844,
+     "HCP-1_1": 0.2156,
+     "HCP-1_X": 0.2002,
+     "HCP-1_2": 0.5842,
+     "HCP+1_1": 0.6838,
+     "HCP+1_X": 0.1699,
+     "HCP+1_2": 0.1463,
+     "HCP+2_1": 0.8537,
+     "HCP+2_X": 0.093,
+     "HCP+2_2": 0.0534,
+     "1&O2.5": 0.2775,
+     "1&U2.5": 0.1384,
+     "1&BTTS_Y": 0.2229,
+     "1&BTTS_N": 0.1929,
+     "X&O2.5": 0.0812,
+     "X&U2.5": 0.1868,
+     "X&BTTS_Y": 0.2049,
+     "X&BTTS_N": 0.063,
+     "2&O2.5": 0.208,
+     "2&U2.5": 0.1082,
+     "2&BTTS_Y": 0.1755,
+     "2&BTTS_N": 0.1407,
+     "BTTS_Y&O2.5": 0.4796,
+     "BTTS_Y&U2.5": 0.1238,
+     "BTTS_N&O2.5": 0.0871,
+     "BTTS_N&U2.5": 0.3096,
+     "HT_BTTS_Y": 0.2106,
+     "HT_BTTS_N": 0.7894,
+     "BOTH_HALVES_O0.5": 0.5874,
+     "H_WIN_HALF": 0.5694,
+     "A_WIN_HALF": 0.4754,
+     "H_WIN_NIL": 0.1929,
+     "A_WIN_NIL": 0.1407
     },
     "source": "piyasa",
     "method": "market",
     "data_quality": "market",
     "ht_share": 0.42,
-    "fit_kl": 0.0002,
+    "fit_kl": 0.00019,
     "fit_markets": [
      "1x2",
      "btts",
@@ -48221,39 +48161,39 @@
    },
    "consistency": [
     {
-     "market": "HT_U1.5",
-     "label": "İY 1.5 Alt",
-     "odds": 1.33,
-     "fair_p": 0.6436,
-     "ev": -0.144
-    },
-    {
      "market": "HT_BTTS_N",
      "label": "İY KG Yok",
      "odds": 1.09,
-     "fair_p": 0.7845,
-     "ev": -0.1449
+     "fair_p": 0.7894,
+     "ev": -0.1396
+    },
+    {
+     "market": "HT_U1.5",
+     "label": "İY 1.5 Alt",
+     "odds": 1.33,
+     "fair_p": 0.6467,
+     "ev": -0.1399
+    },
+    {
+     "market": "2H_1",
+     "label": "2Y 1",
+     "odds": 2.34,
+     "fair_p": 0.3662,
+     "ev": -0.1431
+    },
+    {
+     "market": "H_O1.5",
+     "label": "Ev 1.5 Üst",
+     "odds": 1.8,
+     "fair_p": 0.47,
+     "ev": -0.154
     },
     {
      "market": "HT_X",
      "label": "İY X",
      "odds": 2.03,
-     "fair_p": 0.4208,
-     "ev": -0.1458
-    },
-    {
-     "market": "2H_1",
-     "label": "2Y 1",
-     "odds": 2.4,
-     "fair_p": 0.3535,
-     "ev": -0.1516
-    },
-    {
-     "market": "H_O1.5",
-     "label": "Ev 1.5 Üst",
-     "odds": 1.83,
-     "fair_p": 0.4615,
-     "ev": -0.1555
+     "fair_p": 0.4109,
+     "ev": -0.1659
     }
    ],
    "consensus": {
@@ -48266,9 +48206,9 @@
        "BTTS": "BTTS_Y"
       },
       "probs": {
-       "1": 0.3951,
-       "X": 0.2671,
-       "2": 0.3379
+       "1": 0.4107,
+       "X": 0.2614,
+       "2": 0.3279
       }
      }
     ],
@@ -48278,61 +48218,61 @@
    "forecast": {
     "outcome": "1",
     "label": "Ev sahibi kazanır",
-    "p": 0.3951,
+    "p": 0.4107,
     "probs": {
-     "1": 0.3951,
-     "X": 0.2671,
-     "2": 0.3379
+     "1": 0.4107,
+     "X": 0.2614,
+     "2": 0.3279
     },
-    "margin": 0.0572,
+    "margin": 0.0828,
     "confidence": "düşük",
     "basis": "piyasa",
     "dc": {
      "market": "12",
-     "p": 0.7329
+     "p": 0.7386
     },
     "scores": [
      {
       "score": "1-1",
-      "p": 0.1261
+      "p": 0.1233
      },
      {
       "score": "2-1",
-      "p": 0.0875
+      "p": 0.0889
      },
      {
       "score": "1-2",
-      "p": 0.0802
+      "p": 0.0784
      }
     ],
     "xg": [
-     1.54,
-     1.42
+     1.57,
+     1.39
     ],
     "goals": {
      "market": "O2.5",
-     "p": 0.5678
+     "p": 0.5676
     },
     "btts": {
      "market": "BTTS_Y",
-     "p": 0.6084
+     "p": 0.6046
     },
     "lambda_source": "piyasa",
-    "text": "Tahmin: Ev sahibi kazanır (%40, güven düşük); en olası skor 1-1 (%13); 2.5 Üst %57; KG Var %61."
+    "text": "Tahmin: Ev sahibi kazanır (%41, güven düşük); en olası skor 1-1 (%12); 2.5 Üst %57; KG Var %60."
    },
    "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)",
    "pick": null,
    "value_note": "Değer yok",
-   "comment": "Tahmin: Ev sahibi kazanır (%40, güven düşük); en olası skor 1-1 (%13); 2.5 Üst %57; KG Var %61. OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
+   "comment": "Tahmin: Ev sahibi kazanır (%41, güven düşük); en olası skor 1-1 (%12); 2.5 Üst %57; KG Var %60. OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
    "comment_source": "kural",
    "odds_analysis_iddaa": {
     "status": "dusuk_guven",
-    "n": 54,
+    "n": 57,
     "scope": "tüm ligler",
     "match_point": {
-     "1": 0.395,
-     "X": 0.267,
-     "2": 0.338
+     "1": 0.411,
+     "X": 0.261,
+     "2": 0.328
     },
     "date_range": [
      "2026-11-07",
@@ -48341,102 +48281,102 @@
     "markets": [
      {
       "market": "1",
-      "observed": 0.3704,
+      "observed": 0.386,
       "ci": [
-       0.2542,
-       0.5037
+       0.2706,
+       0.5157
       ],
-      "market_p": 0.3945,
+      "market_p": 0.409,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.3333,
+      "observed": 0.3158,
       "ci": [
-       0.2224,
-       0.4664
+       0.21,
+       0.4448
       ],
-      "market_p": 0.2691,
+      "market_p": 0.2643,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.2963,
+      "observed": 0.2982,
       "ci": [
-       0.1914,
-       0.4283
+       0.1953,
+       0.4266
       ],
-      "market_p": 0.3363,
+      "market_p": 0.3267,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.4815,
+      "observed": 0.5614,
       "ci": [
-       0.3539,
-       0.6115
+       0.4328,
+       0.6823
       ],
-      "market_p": 0.5234,
+      "market_p": 0.5402,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.5185,
+      "observed": 0.4386,
       "ci": [
-       0.3885,
-       0.6461
+       0.3177,
+       0.5672
       ],
-      "market_p": 0.4766,
+      "market_p": 0.4598,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.1481,
-     0.1852,
-     0.1852,
-     0.2407,
-     0.1111,
-     0.1296
+     0.1754,
+     0.1053,
+     0.1579,
+     0.2281,
+     0.2105,
+     0.1228
     ],
     "scores": [
      [
-      0.1481,
-      0.0926,
-      0.037,
+      0.1754,
+      0.0351,
+      0.0351,
+      0.0,
+      0.0175
+     ],
+     [
+      0.0702,
+      0.0877,
+      0.1404,
+      0.0175,
+      0.0351
+     ],
+     [
+      0.0351,
+      0.0526,
+      0.0526,
+      0.0,
+      0.0175
+     ],
+     [
+      0.0351,
+      0.0877,
+      0.0351,
       0.0,
       0.0
      ],
      [
-      0.0926,
-      0.1111,
-      0.1296,
-      0.0,
-      0.0
-     ],
-     [
-      0.037,
-      0.0741,
-      0.0556,
-      0.0185,
-      0.0185
-     ],
-     [
-      0.037,
-      0.037,
-      0.037,
-      0.0185,
-      0.0
-     ],
-     [
-      0.0185,
-      0.0185,
+      0.0351,
+      0.0175,
       0.0,
       0.0,
       0.0
      ]
     ],
-    "scores_other": 0.0185
+    "scores_other": 0.0175
    }
   },
   {
@@ -48462,15 +48402,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -50133,15 +50073,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -52130,15 +52070,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -53985,15 +53925,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -55863,20 +55803,20 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     }
    },
    "odds": {
-    "1": 2.56,
-    "X": 2.66,
-    "2": 2.08,
-    "1X": 1.29,
-    "12": 1.16,
-    "X2": 1.17
+    "1": 2.7,
+    "X": 2.68,
+    "2": 1.98,
+    "1X": 1.33,
+    "12": 1.15,
+    "X2": 1.14
    },
    "odds_history": [
     {
@@ -55884,22 +55824,31 @@
      "1": 2.56,
      "X": 2.66,
      "2": 2.08
+    },
+    {
+     "t": "2026-12-12T13:42:01+03:00",
+     "1": 2.7,
+     "X": 2.68,
+     "2": 1.98
     }
    ],
    "market": {
     "implied": {
-     "1": 0.3096,
-     "X": 0.2958,
-     "2": 0.3946,
-     "1X": 0.6054,
-     "X2": 0.6904,
-     "12": 0.7042
+     "1": 0.2901,
+     "X": 0.2927,
+     "2": 0.4171,
+     "1X": 0.5828,
+     "X2": 0.7098,
+     "12": 0.7072
     },
     "margin": {
-     "1x2": 0.2473
+     "1x2": 0.2486
     },
     "method": "shin",
-    "movement": {},
+    "movement": {
+     "1": 0.0547,
+     "2": -0.0481
+    },
     "drop_alarms": []
    },
    "odds_analysis": {
@@ -55907,113 +55856,113 @@
     "n": 400,
     "scope": "tüm ligler",
     "match_point": {
-     "1": 0.31,
-     "X": 0.296,
-     "2": 0.395
+     "1": 0.29,
+     "X": 0.293,
+     "2": 0.417
     },
     "date_range": [
-     "2024-08-03",
-     "2026-12-05"
+     "2024-07-27",
+     "2026-12-09"
     ],
     "markets": [
      {
       "market": "1",
-      "observed": 0.28,
+      "observed": 0.27,
       "ci": [
-       0.2383,
-       0.3259
+       0.2288,
+       0.3155
       ],
-      "market_p": 0.3116,
+      "market_p": 0.293,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.305,
+      "observed": 0.2975,
       "ci": [
-       0.2619,
-       0.3518
+       0.2548,
+       0.3441
       ],
-      "market_p": 0.2921,
+      "market_p": 0.2882,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.415,
+      "observed": 0.4325,
       "ci": [
-       0.3677,
-       0.4639
+       0.3848,
+       0.4815
       ],
-      "market_p": 0.3963,
+      "market_p": 0.4188,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.45,
+      "observed": 0.48,
       "ci": [
-       0.402,
-       0.499
+       0.4315,
+       0.5289
       ],
-      "market_p": 0.4512,
+      "market_p": 0.4554,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.55,
+      "observed": 0.52,
       "ci": [
-       0.501,
-       0.598
+       0.4711,
+       0.5685
       ],
-      "market_p": 0.5488,
+      "market_p": 0.5446,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.0975,
-     0.2,
-     0.2525,
-     0.23,
-     0.1375,
-     0.0825
+     0.0925,
+     0.18,
+     0.2475,
+     0.2325,
+     0.16,
+     0.0875
     ],
     "scores": [
      [
-      0.0975,
-      0.0975,
-      0.0675,
-      0.0525,
+      0.0925,
+      0.105,
+      0.075,
+      0.0325,
       0.005
      ],
      [
-      0.1025,
-      0.1525,
-      0.1,
-      0.0525,
-      0.0025
+      0.075,
+      0.135,
+      0.1175,
+      0.0475,
+      0.0075
      ],
      [
-      0.0325,
+      0.0375,
       0.0625,
-      0.0425,
+      0.0675,
       0.02,
       0.005
      ],
      [
-      0.015,
+      0.02,
       0.035,
-      0.0175,
-      0.0125,
-      0.0025
+      0.015,
+      0.0025,
+      0.005
      ],
      [
-      0.0025,
       0.005,
-      0.0,
+      0.0075,
+      0.0025,
       0.0025,
       0.0
      ]
     ],
-    "scores_other": 0.015
+    "scores_other": 0.02
    },
    "stats": null,
    "squad": null,
@@ -56027,9 +55976,9 @@
        "1X2": "2"
       },
       "probs": {
-       "1": 0.3096,
-       "X": 0.2958,
-       "2": 0.3946
+       "1": 0.2901,
+       "X": 0.2927,
+       "2": 0.4171
       }
      }
     ],
@@ -56039,25 +55988,30 @@
    "forecast": {
     "outcome": "2",
     "label": "Deplasman kazanır",
-    "p": 0.3946,
+    "p": 0.4171,
     "probs": {
-     "1": 0.3096,
-     "X": 0.2958,
-     "2": 0.3946
+     "1": 0.2901,
+     "X": 0.2927,
+     "2": 0.4171
     },
-    "margin": 0.085,
+    "margin": 0.1244,
     "confidence": "düşük",
     "basis": "piyasa",
     "dc": {
-     "market": "12",
-     "p": 0.7042
+     "market": "X2",
+     "p": 0.7099
     },
-    "text": "Tahmin: Deplasman kazanır (%39, güven düşük)."
+    "move": {
+     "delta": 0.0225,
+     "dir": "güçleniyor",
+     "since": "2026-12-12T11:17:17+03:00"
+    },
+    "text": "Tahmin: Deplasman kazanır (%42, güven düşük). Oran hareketi: tahmin güçleniyor (+2.2 puan)."
    },
    "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)",
    "pick": null,
    "value_note": "Oran/model yok – değer hesaplanamadı",
-   "comment": "Tahmin: Deplasman kazanır (%39, güven düşük). OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
+   "comment": "Tahmin: Deplasman kazanır (%42, güven düşük). Oran hareketi: tahmin güçleniyor (+2.2 puan). OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
    "comment_source": "kural"
   },
   {
@@ -56083,15 +56037,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -57710,15 +57664,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -59555,15 +59509,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -61528,15 +61482,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -63237,15 +63191,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -65061,15 +65015,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -66991,64 +66945,64 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
     "U2.5": 1.8,
     "O2.5": 1.44,
-    "1": 4.91,
-    "X": 3.56,
+    "1": 4.72,
+    "X": 3.66,
     "2": 1.31,
     "1X": 1.94,
-    "BTTS_Y": 1.53,
+    "BTTS_Y": 1.54,
     "BTTS_N": 1.67,
-    "U1.5": 3.47,
-    "HT_O1.5": 2.11,
-    "HT_U1.5": 1.35,
-    "O1.5": 1.06,
-    "O3.5": 2.34,
-    "U3.5": 1.27,
-    "BTTS_Y&U2.5": 7.52,
-    "BTTS_Y&O2.5": 1.94,
-    "BTTS_N&U2.5": 2.38,
-    "BTTS_N&O2.5": 5.56,
-    "G0-1": 3.76,
-    "G2-3": 1.81,
-    "G4-5": 3.04,
-    "G6+": 9.86,
-    "ODD": 1.68,
-    "EVEN": 1.61,
+    "U1.5": 3.45,
+    "HT_O1.5": 2.12,
+    "HT_U1.5": 1.34,
+    "O1.5": 1.07,
+    "O3.5": 2.36,
+    "U3.5": 1.26,
+    "BTTS_Y&U2.5": 7.73,
+    "BTTS_Y&O2.5": 1.93,
+    "BTTS_N&U2.5": 2.36,
+    "BTTS_N&O2.5": 5.64,
+    "G0-1": 3.72,
+    "G2-3": 1.8,
+    "G4-5": 3.05,
+    "G6+": 9.99,
+    "ODD": 1.66,
+    "EVEN": 1.63,
     "HT_BTTS_Y": 3.72,
     "HT_BTTS_N": 1.06,
-    "MGH_1": 2.65,
-    "MGH_X": 3.22,
-    "MGH_2": 1.89,
-    "HT_1": 5.16,
-    "HT_X": 2.19,
-    "HT_2": 1.77,
-    "2H_1": 4.56,
-    "2H_X": 2.51,
+    "MGH_1": 2.66,
+    "MGH_X": 3.26,
+    "MGH_2": 1.87,
+    "HT_1": 5.05,
+    "HT_X": 2.18,
+    "HT_2": 1.79,
+    "2H_1": 4.5,
+    "2H_X": 2.53,
     "2H_2": 1.67,
-    "H_O0.5": 1.39,
+    "H_O0.5": 1.38,
     "H_U0.5": 2.02,
-    "A_O1.5": 1.39,
-    "A_U1.5": 2.01,
+    "A_O1.5": 1.4,
+    "A_U1.5": 2.0,
     "HCP+1_1": 2.09,
-    "HCP+1_X": 3.25,
-    "HCP+1_2": 2.05,
-    "1&BTTS_Y": 9.55,
-    "1&BTTS_N": 10.05,
-    "X&BTTS_Y": 4.79,
-    "X&BTTS_N": 13.1,
+    "HCP+1_X": 3.21,
+    "HCP+1_2": 2.07,
+    "1&BTTS_Y": 9.2,
+    "1&BTTS_N": 9.64,
+    "X&BTTS_Y": 4.93,
+    "X&BTTS_N": 13.45,
     "2&BTTS_Y": 2.82,
     "2&BTTS_N": 2.33
    },
@@ -67076,84 +67030,92 @@
      "2": 1.31,
      "O2.5": 1.44,
      "U2.5": 1.8
+    },
+    {
+     "t": "2026-12-12T13:42:01+03:00",
+     "1": 4.72,
+     "X": 3.66,
+     "2": 1.31,
+     "O2.5": 1.44,
+     "U2.5": 1.8
     }
    ],
    "market": {
     "implied": {
-     "1": 0.1341,
-     "X": 0.2045,
-     "2": 0.6614,
-     "O1.5": 0.8276,
-     "U1.5": 0.1724,
+     "1": 0.1414,
+     "X": 0.1974,
+     "2": 0.6613,
+     "O1.5": 0.8224,
+     "U1.5": 0.1776,
      "O2.5": 0.5694,
      "U2.5": 0.4306,
-     "O3.5": 0.32,
-     "U3.5": 0.68,
-     "BTTS_Y": 0.5274,
-     "BTTS_N": 0.4726,
-     "HT_1": 0.1341,
-     "HT_X": 0.3812,
-     "HT_2": 0.4846,
-     "2H_1": 0.1575,
-     "2H_X": 0.3257,
-     "2H_2": 0.5168,
-     "MGH_1": 0.3063,
-     "MGH_X": 0.2432,
-     "MGH_2": 0.4505,
-     "G0-1": 0.2058,
-     "G2-3": 0.4718,
-     "G4-5": 0.2639,
-     "G6+": 0.0585,
-     "ODD": 0.4871,
-     "EVEN": 0.5129,
+     "O3.5": 0.315,
+     "U3.5": 0.685,
+     "BTTS_Y": 0.5253,
+     "BTTS_N": 0.4747,
+     "HT_1": 0.1381,
+     "HT_X": 0.3833,
+     "HT_2": 0.4787,
+     "2H_1": 0.1603,
+     "2H_X": 0.3229,
+     "2H_2": 0.5169,
+     "MGH_1": 0.3048,
+     "MGH_X": 0.2395,
+     "MGH_2": 0.4558,
+     "G0-1": 0.2076,
+     "G2-3": 0.4736,
+     "G4-5": 0.262,
+     "G6+": 0.0569,
+     "ODD": 0.4945,
+     "EVEN": 0.5055,
      "HT_BTTS_Y": 0.1627,
      "HT_BTTS_N": 0.8373,
-     "1&BTTS_Y": 0.0698,
-     "1&BTTS_N": 0.0653,
-     "X&BTTS_Y": 0.1624,
-     "X&BTTS_N": 0.0455,
+     "1&BTTS_Y": 0.0732,
+     "1&BTTS_N": 0.0689,
+     "X&BTTS_Y": 0.1571,
+     "X&BTTS_N": 0.0438,
      "2&BTTS_Y": 0.2946,
      "2&BTTS_N": 0.3624,
-     "BTTS_Y&O2.5": 0.4376,
-     "BTTS_Y&U2.5": 0.0859,
-     "BTTS_N&O2.5": 0.1276,
-     "BTTS_N&U2.5": 0.3489,
-     "HT_O1.5": 0.3666,
-     "HT_U1.5": 0.6334,
-     "H_O0.5": 0.6122,
-     "H_U0.5": 0.3878,
-     "A_O1.5": 0.611,
-     "A_U1.5": 0.389,
-     "HCP+1_1": 0.3835,
-     "HCP+1_X": 0.2243,
-     "HCP+1_2": 0.3923,
-     "1X": 0.3386,
-     "X2": 0.8659,
-     "12": 0.7955
+     "BTTS_Y&O2.5": 0.44,
+     "BTTS_Y&U2.5": 0.0826,
+     "BTTS_N&O2.5": 0.1252,
+     "BTTS_N&U2.5": 0.3521,
+     "HT_O1.5": 0.3627,
+     "HT_U1.5": 0.6373,
+     "H_O0.5": 0.6148,
+     "H_U0.5": 0.3852,
+     "A_O1.5": 0.6071,
+     "A_U1.5": 0.3929,
+     "HCP+1_1": 0.3838,
+     "HCP+1_X": 0.2281,
+     "HCP+1_2": 0.3881,
+     "1X": 0.3388,
+     "X2": 0.8587,
+     "12": 0.8027
     },
     "margin": {
-     "1x2": 0.2479,
-     "ou15": 0.2316,
+     "1x2": 0.2484,
+     "ou15": 0.2244,
      "ou25": 0.25,
-     "ou35": 0.2148,
-     "btts": 0.2524,
+     "ou35": 0.2174,
+     "btts": 0.2482,
      "ht1x2": 0.2154,
-     "2h1x2": 0.2165,
-     "mgh": 0.217,
-     "goals_range": 0.2488,
-     "oddeven": 0.2164,
+     "2h1x2": 0.2163,
+     "mgh": 0.2174,
+     "goals_range": 0.2523,
+     "oddeven": 0.2159,
      "htbtts": 0.2122,
-     "ms_btts": 0.2731,
+     "ms_btts": 0.2734,
      "btts_ou25": 0.2485,
-     "ht_ou1.5": 0.2147,
-     "H_ou0.5": 0.2145,
-     "A_ou1.5": 0.2169,
-     "hcp+1": 0.274
+     "ht_ou1.5": 0.218,
+     "H_ou0.5": 0.2197,
+     "A_ou1.5": 0.2143,
+     "hcp+1": 0.2731
     },
     "method": "shin",
     "movement": {
-     "1": -0.02,
-     "X": -0.0681,
+     "1": -0.0579,
+     "X": -0.0419,
      "2": 0.0315,
      "O2.5": 0.0213,
      "U2.5": -0.0323
@@ -67162,11 +67124,11 @@
    },
    "odds_analysis": {
     "status": "dusuk_guven",
-    "n": 247,
+    "n": 245,
     "scope": "tüm ligler",
     "match_point": {
-     "1": 0.134,
-     "X": 0.204,
+     "1": 0.141,
+     "X": 0.197,
      "2": 0.661
     },
     "date_range": [
@@ -67176,217 +67138,217 @@
     "markets": [
      {
       "market": "1",
-      "observed": 0.1255,
+      "observed": 0.1306,
       "ci": [
-       0.0898,
-       0.1726
+       0.0941,
+       0.1786
       ],
-      "market_p": 0.1361,
+      "market_p": 0.1385,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.251,
+      "observed": 0.249,
       "ci": [
-       0.201,
-       0.3086
+       0.199,
+       0.3067
       ],
-      "market_p": 0.2044,
+      "market_p": 0.2042,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.6235,
+      "observed": 0.6204,
       "ci": [
-       0.5616,
-       0.6816
+       0.5582,
+       0.6789
       ],
-      "market_p": 0.6595,
+      "market_p": 0.6573,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.5951,
+      "observed": 0.5918,
       "ci": [
-       0.5329,
-       0.6544
+       0.5293,
+       0.6515
       ],
-      "market_p": 0.5767,
+      "market_p": 0.5828,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.4049,
+      "observed": 0.4082,
       "ci": [
-       0.3456,
-       0.4671
+       0.3485,
+       0.4707
       ],
-      "market_p": 0.4233,
+      "market_p": 0.4172,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.0607,
-     0.1377,
-     0.2065,
-     0.2186,
-     0.1903,
-     0.1862
+     0.0612,
+     0.1388,
+     0.2082,
+     0.2122,
+     0.1878,
+     0.1918
     ],
     "scores": [
      [
-      0.0607,
-      0.1134,
-      0.0931,
-      0.0607,
-      0.0324
+      0.0612,
+      0.1143,
+      0.098,
+      0.049,
+      0.0367
      ],
      [
-      0.0243,
-      0.085,
-      0.1053,
-      0.0607,
-      0.0445
+      0.0245,
+      0.0857,
+      0.1061,
+      0.0571,
+      0.0408
      ],
      [
-      0.0283,
-      0.0526,
-      0.0891,
-      0.0283,
-      0.0121
+      0.0245,
+      0.0571,
+      0.0816,
+      0.0327,
+      0.0122
      ],
      [
       0.0,
-      0.0081,
-      0.004,
-      0.0121,
+      0.0122,
+      0.0041,
+      0.0163,
       0.0
      ],
      [
       0.0,
-      0.004,
-      0.004,
+      0.0041,
+      0.0041,
       0.0,
-      0.004
+      0.0041
      ]
     ],
-    "scores_other": 0.0729
+    "scores_other": 0.0735
    },
    "stats": null,
    "squad": null,
    "model": {
-    "lambda_home": 0.863,
-    "lambda_away": 2.113,
+    "lambda_home": 0.87,
+    "lambda_away": 2.097,
     "sims": 10000,
-    "rho": -0.1174,
+    "rho": -0.0691,
     "probs": {
-     "1": 0.1386,
-     "X": 0.2205,
-     "2": 0.6408,
-     "1X": 0.3592,
-     "X2": 0.8614,
-     "12": 0.7795,
-     "O1.5": 0.8048,
-     "U1.5": 0.1952,
-     "O2.5": 0.567,
-     "U2.5": 0.433,
-     "O3.5": 0.3464,
-     "U3.5": 0.6536,
-     "BTTS_Y": 0.5185,
-     "BTTS_N": 0.4815
+     "1": 0.1435,
+     "X": 0.2144,
+     "2": 0.6421,
+     "1X": 0.3579,
+     "X2": 0.8565,
+     "12": 0.7856,
+     "O1.5": 0.7997,
+     "U1.5": 0.2003,
+     "O2.5": 0.5653,
+     "U2.5": 0.4347,
+     "O3.5": 0.3434,
+     "U3.5": 0.6566,
+     "BTTS_Y": 0.5131,
+     "BTTS_N": 0.4869
     },
     "htft": {
-     "1/1": 0.0751,
-     "1/X": 0.04,
-     "1/2": 0.0294,
-     "X/1": 0.0538,
-     "X/X": 0.1368,
-     "X/2": 0.1921,
-     "2/1": 0.0097,
-     "2/X": 0.0437,
-     "2/2": 0.4193
+     "1/1": 0.0736,
+     "1/X": 0.0394,
+     "1/2": 0.0345,
+     "X/1": 0.059,
+     "X/X": 0.1285,
+     "X/2": 0.1951,
+     "2/1": 0.0109,
+     "2/X": 0.0465,
+     "2/2": 0.4125
     },
     "top_scores": [
      {
       "score": "0-2",
-      "p": 0.1147
-     },
-     {
-      "score": "1-1",
-      "p": 0.1029
+      "p": 0.1139
      },
      {
       "score": "0-1",
-      "p": 0.0976
+      "p": 0.1024
+     },
+     {
+      "score": "1-1",
+      "p": 0.1014
      },
      {
       "score": "1-2",
-      "p": 0.094
+      "p": 0.0952
      },
      {
       "score": "0-3",
-      "p": 0.0773
+      "p": 0.0797
      }
     ],
     "score_matrix": [
      [
-      0.0621,
-      0.0976,
-      0.1147,
-      0.0773,
-      0.0423,
-      0.016
+      0.0559,
+      0.1024,
+      0.1139,
+      0.0797,
+      0.0398,
+      0.0182
      ],
      [
-      0.0355,
-      0.1029,
-      0.094,
-      0.0696,
-      0.0349,
-      0.0156
+      0.042,
+      0.1014,
+      0.0952,
+      0.0664,
+      0.0356,
+      0.014
      ],
      [
-      0.0201,
-      0.0439,
+      0.0191,
+      0.0412,
       0.0465,
-      0.0288,
-      0.0148,
-      0.0065
+      0.0273,
+      0.0157,
+      0.0056
      ],
      [
-      0.0054,
-      0.011,
-      0.0134,
-      0.0081,
-      0.0041,
-      0.002
+      0.0058,
+      0.0136,
+      0.0112,
+      0.0093,
+      0.0057,
+      0.0023
      ],
      [
-      0.0015,
-      0.0024,
-      0.0023,
-      0.0016,
-      0.0007,
-      0.0007
+      0.0014,
+      0.0028,
+      0.0031,
+      0.0009,
+      0.0011,
+      0.0003
      ],
      [
-      0.0001,
       0.0002,
-      0.0006,
-      0.0002,
-      0.0002,
-      0.0002
+      0.001,
+      0.0008,
+      0.0003,
+      0.0,
+      0.0001
      ]
     ],
     "total_goals": [
-     0.0621,
-     0.1331,
-     0.2377,
-     0.2206,
-     0.171,
-     0.0957,
-     0.0798
+     0.0559,
+     0.1444,
+     0.2344,
+     0.2219,
+     0.1677,
+     0.0954,
+     0.0803
     ],
     "sample_runs": {
      "n": 50,
@@ -67394,37 +67356,21 @@
       {
        "i": 1,
        "ft": [
-        2,
-        4
+        0,
+        2
        ],
        "ht": [
-        1,
-        3
+        0,
+        0
        ],
        "goals": [
         {
-         "min": 16,
-         "side": "home"
-        },
-        {
-         "min": 18,
+         "min": 61,
          "side": "away"
         },
         {
-         "min": 28,
+         "min": 80,
          "side": "away"
-        },
-        {
-         "min": 35,
-         "side": "away"
-        },
-        {
-         "min": 57,
-         "side": "away"
-        },
-        {
-         "min": 67,
-         "side": "home"
         }
        ]
       },
@@ -67432,27 +67378,23 @@
        "i": 2,
        "ft": [
         1,
-        3
+        2
        ],
        "ht": [
         1,
-        2
+        1
        ],
        "goals": [
         {
-         "min": 6,
-         "side": "home"
-        },
-        {
-         "min": 16,
+         "min": 26,
          "side": "away"
         },
         {
          "min": 42,
-         "side": "away"
+         "side": "home"
         },
         {
-         "min": 59,
+         "min": 67,
          "side": "away"
         }
        ]
@@ -67465,15 +67407,15 @@
        ],
        "ht": [
         0,
-        2
+        1
        ],
        "goals": [
         {
-         "min": 11,
+         "min": "45+1",
          "side": "away"
         },
         {
-         "min": 35,
+         "min": 51,
          "side": "away"
         }
        ]
@@ -67481,8 +67423,8 @@
       {
        "i": 4,
        "ft": [
-        1,
-        1
+        2,
+        0
        ],
        "ht": [
         1,
@@ -67490,12 +67432,12 @@
        ],
        "goals": [
         {
-         "min": 40,
+         "min": 14,
          "side": "home"
         },
         {
-         "min": 58,
-         "side": "away"
+         "min": 47,
+         "side": "home"
         }
        ]
       },
@@ -67503,36 +67445,74 @@
        "i": 5,
        "ft": [
         0,
-        0
+        2
        ],
        "ht": [
         0,
-        0
+        1
        ],
-       "goals": []
+       "goals": [
+        {
+         "min": 14,
+         "side": "away"
+        },
+        {
+         "min": 56,
+         "side": "away"
+        }
+       ]
       },
       {
        "i": 6,
+       "ft": [
+        1,
+        3
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 20,
+         "side": "away"
+        },
+        {
+         "min": 75,
+         "side": "away"
+        },
+        {
+         "min": 85,
+         "side": "home"
+        },
+        {
+         "min": 87,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 7,
        "ft": [
         2,
         3
        ],
        "ht": [
-        1,
+        0,
         1
        ],
        "goals": [
         {
-         "min": 37,
+         "min": 40,
          "side": "away"
         },
         {
-         "min": 45,
-         "side": "home"
+         "min": 51,
+         "side": "away"
         },
         {
          "min": 72,
-         "side": "away"
+         "side": "home"
         },
         {
          "min": 79,
@@ -67545,33 +67525,20 @@
        ]
       },
       {
-       "i": 7,
-       "ft": [
-        0,
-        1
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 68,
-         "side": "away"
-        }
-       ]
-      },
-      {
        "i": 8,
        "ft": [
-        0,
-        7
+        2,
+        5
        ],
        "ht": [
-        0,
+        1,
         3
        ],
        "goals": [
+        {
+         "min": 11,
+         "side": "away"
+        },
         {
          "min": 28,
          "side": "away"
@@ -67581,23 +67548,19 @@
          "side": "away"
         },
         {
-         "min": "45+1",
-         "side": "away"
+         "min": "45+4",
+         "side": "home"
         },
         {
          "min": 46,
+         "side": "home"
+        },
+        {
+         "min": 48,
          "side": "away"
         },
         {
-         "min": 55,
-         "side": "away"
-        },
-        {
-         "min": 60,
-         "side": "away"
-        },
-        {
-         "min": "90+2",
+         "min": 65,
          "side": "away"
         }
        ]
@@ -67605,7 +67568,7 @@
       {
        "i": 9,
        "ft": [
-        0,
+        2,
         2
        ],
        "ht": [
@@ -67618,16 +67581,24 @@
          "side": "away"
         },
         {
-         "min": 84,
+         "min": 74,
          "side": "away"
+        },
+        {
+         "min": 84,
+         "side": "home"
+        },
+        {
+         "min": 84,
+         "side": "home"
         }
        ]
       },
       {
        "i": 10,
        "ft": [
-        1,
-        2
+        3,
+        1
        ],
        "ht": [
         0,
@@ -67635,45 +67606,53 @@
        ],
        "goals": [
         {
-         "min": 29,
+         "min": "45+4",
          "side": "away"
         },
         {
-         "min": 60,
+         "min": 52,
          "side": "home"
         },
         {
-         "min": 61,
-         "side": "away"
+         "min": 81,
+         "side": "home"
+        },
+        {
+         "min": 83,
+         "side": "home"
         }
        ]
       },
       {
        "i": 11,
        "ft": [
-        1,
+        2,
         3
        ],
        "ht": [
-        0,
-        3
+        2,
+        1
        ],
        "goals": [
         {
-         "min": 7,
+         "min": 5,
          "side": "away"
         },
         {
-         "min": 36,
-         "side": "away"
-        },
-        {
-         "min": 38,
-         "side": "away"
-        },
-        {
-         "min": 59,
+         "min": 14,
          "side": "home"
+        },
+        {
+         "min": 24,
+         "side": "home"
+        },
+        {
+         "min": 46,
+         "side": "away"
+        },
+        {
+         "min": 90,
+         "side": "away"
         }
        ]
       },
@@ -67681,6 +67660,43 @@
        "i": 12,
        "ft": [
         0,
+        6
+       ],
+       "ht": [
+        0,
+        4
+       ],
+       "goals": [
+        {
+         "min": 22,
+         "side": "away"
+        },
+        {
+         "min": 25,
+         "side": "away"
+        },
+        {
+         "min": 31,
+         "side": "away"
+        },
+        {
+         "min": "45+2",
+         "side": "away"
+        },
+        {
+         "min": 70,
+         "side": "away"
+        },
+        {
+         "min": 86,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 13,
+       "ft": [
+        1,
         2
        ],
        "ht": [
@@ -67693,128 +67709,33 @@
          "side": "away"
         },
         {
-         "min": 85,
+         "min": 62,
+         "side": "home"
+        },
+        {
+         "min": 79,
          "side": "away"
         }
        ]
-      },
-      {
-       "i": 13,
-       "ft": [
-        0,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": []
       },
       {
        "i": 14,
        "ft": [
-        1,
-        2
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": 45,
-         "side": "away"
-        },
-        {
-         "min": 59,
-         "side": "home"
-        },
-        {
-         "min": 85,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 15,
-       "ft": [
-        0,
-        2
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": 38,
-         "side": "away"
-        },
-        {
-         "min": "90+1",
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 16,
-       "ft": [
-        1,
-        5
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": 19,
-         "side": "away"
-        },
-        {
-         "min": 55,
-         "side": "away"
-        },
-        {
-         "min": 70,
-         "side": "away"
-        },
-        {
-         "min": 74,
-         "side": "away"
-        },
-        {
-         "min": 86,
-         "side": "home"
-        },
-        {
-         "min": 89,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 17,
-       "ft": [
-        3,
-        1
-       ],
-       "ht": [
         2,
+        1
+       ],
+       "ht": [
+        0,
         0
        ],
        "goals": [
         {
-         "min": 25,
-         "side": "home"
-        },
-        {
-         "min": 39,
-         "side": "home"
-        },
-        {
-         "min": 78,
+         "min": 63,
          "side": "away"
+        },
+        {
+         "min": 70,
+         "side": "home"
         },
         {
          "min": 84,
@@ -67823,10 +67744,35 @@
        ]
       },
       {
-       "i": 18,
+       "i": 15,
+       "ft": [
+        0,
+        3
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 56,
+         "side": "away"
+        },
+        {
+         "min": 78,
+         "side": "away"
+        },
+        {
+         "min": "90+3",
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 16,
        "ft": [
         1,
-        0
+        2
        ],
        "ht": [
         1,
@@ -67834,8 +67780,62 @@
        ],
        "goals": [
         {
-         "min": 9,
+         "min": 3,
          "side": "home"
+        },
+        {
+         "min": 77,
+         "side": "away"
+        },
+        {
+         "min": 78,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 17,
+       "ft": [
+        0,
+        3
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 9,
+         "side": "away"
+        },
+        {
+         "min": 42,
+         "side": "away"
+        },
+        {
+         "min": 84,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 18,
+       "ft": [
+        0,
+        2
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 11,
+         "side": "away"
+        },
+        {
+         "min": 78,
+         "side": "away"
         }
        ]
       },
@@ -67846,12 +67846,12 @@
         0
        ],
        "ht": [
-        0,
+        1,
         0
        ],
        "goals": [
         {
-         "min": 58,
+         "min": 14,
          "side": "home"
         }
        ]
@@ -67863,16 +67863,16 @@
         1
        ],
        "ht": [
-        0,
+        1,
         0
        ],
        "goals": [
         {
-         "min": 48,
+         "min": 5,
          "side": "home"
         },
         {
-         "min": 90,
+         "min": 84,
          "side": "away"
         }
        ]
@@ -67880,237 +67880,11 @@
       {
        "i": 21,
        "ft": [
-        0,
-        2
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": 34,
-         "side": "away"
-        },
-        {
-         "min": 54,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 22,
-       "ft": [
-        2,
-        0
-       ],
-       "ht": [
-        2,
-        0
-       ],
-       "goals": [
-        {
-         "min": 2,
-         "side": "home"
-        },
-        {
-         "min": 44,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 23,
-       "ft": [
-        2,
-        4
-       ],
-       "ht": [
-        0,
-        3
-       ],
-       "goals": [
-        {
-         "min": 11,
-         "side": "away"
-        },
-        {
-         "min": 40,
-         "side": "away"
-        },
-        {
-         "min": 42,
-         "side": "away"
-        },
-        {
-         "min": 50,
-         "side": "home"
-        },
-        {
-         "min": 75,
-         "side": "away"
-        },
-        {
-         "min": 85,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 24,
-       "ft": [
         1,
-        1
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": 14,
-         "side": "home"
-        },
-        {
-         "min": 29,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 25,
-       "ft": [
-        2,
-        1
-       ],
-       "ht": [
-        1,
-        0
-       ],
-       "goals": [
-        {
-         "min": 4,
-         "side": "home"
-        },
-        {
-         "min": 82,
-         "side": "home"
-        },
-        {
-         "min": 88,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 26,
-       "ft": [
-        1,
-        1
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 64,
-         "side": "home"
-        },
-        {
-         "min": 64,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 27,
-       "ft": [
-        0,
         3
        ],
        "ht": [
-        0,
-        2
-       ],
-       "goals": [
-        {
-         "min": 30,
-         "side": "away"
-        },
-        {
-         "min": 35,
-         "side": "away"
-        },
-        {
-         "min": 60,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 28,
-       "ft": [
         1,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 68,
-         "side": "home"
-        }
-       ]
-      },
-      {
-       "i": 29,
-       "ft": [
-        0,
-        1
-       ],
-       "ht": [
-        0,
-        1
-       ],
-       "goals": [
-        {
-         "min": 37,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 30,
-       "ft": [
-        1,
-        1
-       ],
-       "ht": [
-        1,
-        1
-       ],
-       "goals": [
-        {
-         "min": "45+3",
-         "side": "home"
-        },
-        {
-         "min": "45+4",
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 31,
-       "ft": [
-        0,
-        3
-       ],
-       "ht": [
-        0,
         2
        ],
        "goals": [
@@ -68119,120 +67893,207 @@
          "side": "away"
         },
         {
-         "min": 39,
+         "min": 28,
          "side": "away"
         },
         {
-         "min": 88,
+         "min": 36,
+         "side": "home"
+        },
+        {
+         "min": 49,
          "side": "away"
         }
        ]
       },
       {
-       "i": 32,
+       "i": 22,
        "ft": [
         1,
-        0
+        1
        ],
        "ht": [
-        0,
-        0
+        1,
+        1
        ],
        "goals": [
         {
-         "min": "90+1",
+         "min": 37,
+         "side": "home"
+        },
+        {
+         "min": 43,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 23,
+       "ft": [
+        2,
+        2
+       ],
+       "ht": [
+        1,
+        2
+       ],
+       "goals": [
+        {
+         "min": 19,
+         "side": "home"
+        },
+        {
+         "min": 19,
+         "side": "away"
+        },
+        {
+         "min": 43,
+         "side": "away"
+        },
+        {
+         "min": 72,
          "side": "home"
         }
        ]
       },
       {
-       "i": 33,
+       "i": 24,
+       "ft": [
+        1,
+        3
+       ],
+       "ht": [
+        1,
+        3
+       ],
+       "goals": [
+        {
+         "min": 12,
+         "side": "away"
+        },
+        {
+         "min": 15,
+         "side": "home"
+        },
+        {
+         "min": 38,
+         "side": "away"
+        },
+        {
+         "min": 43,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 25,
        "ft": [
         0,
-        1
+        2
        ],
        "ht": [
         0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 3,
+         "side": "away"
+        },
+        {
+         "min": 22,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 26,
+       "ft": [
+        0,
+        3
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 21,
+         "side": "away"
+        },
+        {
+         "min": 31,
+         "side": "away"
+        },
+        {
+         "min": "90+1",
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 27,
+       "ft": [
+        1,
         1
+       ],
+       "ht": [
+        1,
+        0
        ],
        "goals": [
         {
          "min": 27,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 34,
-       "ft": [
-        1,
-        2
-       ],
-       "ht": [
-        1,
-        2
-       ],
-       "goals": [
-        {
-         "min": 22,
-         "side": "away"
-        },
-        {
-         "min": 34,
-         "side": "away"
-        },
-        {
-         "min": 40,
          "side": "home"
+        },
+        {
+         "min": 85,
+         "side": "away"
         }
        ]
       },
       {
-       "i": 35,
+       "i": 28,
        "ft": [
-        3,
-        2
+        1,
+        1
        ],
        "ht": [
-        1,
+        0,
         0
        ],
        "goals": [
         {
-         "min": 25,
+         "min": 77,
          "side": "home"
         },
         {
-         "min": 51,
+         "min": 85,
          "side": "away"
-        },
-        {
-         "min": 55,
-         "side": "away"
-        },
-        {
-         "min": 58,
-         "side": "home"
-        },
-        {
-         "min": 90,
-         "side": "home"
         }
        ]
       },
       {
-       "i": 36,
+       "i": 29,
        "ft": [
         0,
-        2
+        4
        ],
        "ht": [
         0,
-        1
+        2
        ],
        "goals": [
         {
-         "min": "45+2",
+         "min": 25,
+         "side": "away"
+        },
+        {
+         "min": 40,
+         "side": "away"
+        },
+        {
+         "min": 50,
          "side": "away"
         },
         {
@@ -68242,96 +68103,106 @@
        ]
       },
       {
-       "i": 37,
+       "i": 30,
        "ft": [
-        0,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": []
-      },
-      {
-       "i": 38,
-       "ft": [
-        0,
-        0
-       ],
-       "ht": [
-        0,
-        0
-       ],
-       "goals": []
-      },
-      {
-       "i": 39,
-       "ft": [
-        1,
-        5
-       ],
-       "ht": [
-        1,
+        2,
         2
+       ],
+       "ht": [
+        1,
+        1
        ],
        "goals": [
         {
-         "min": 16,
+         "min": 28,
          "side": "away"
         },
         {
-         "min": 18,
+         "min": 41,
          "side": "home"
         },
         {
-         "min": 22,
-         "side": "away"
+         "min": 82,
+         "side": "home"
         },
         {
-         "min": 46,
-         "side": "away"
-        },
-        {
-         "min": 51,
-         "side": "away"
-        },
-        {
-         "min": 74,
+         "min": 86,
          "side": "away"
         }
        ]
       },
       {
-       "i": 40,
+       "i": 31,
        "ft": [
-        1,
-        5
+        2,
+        2
        ],
        "ht": [
-        0,
+        1,
         2
        ],
        "goals": [
         {
-         "min": 25,
-         "side": "away"
-        },
-        {
-         "min": 29,
-         "side": "away"
-        },
-        {
-         "min": 63,
-         "side": "away"
-        },
-        {
-         "min": 71,
-         "side": "away"
-        },
-        {
-         "min": 73,
+         "min": 1,
          "side": "home"
+        },
+        {
+         "min": 36,
+         "side": "away"
+        },
+        {
+         "min": 43,
+         "side": "away"
+        },
+        {
+         "min": 81,
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 32,
+       "ft": [
+        0,
+        4
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 51,
+         "side": "away"
+        },
+        {
+         "min": 78,
+         "side": "away"
+        },
+        {
+         "min": 86,
+         "side": "away"
+        },
+        {
+         "min": 88,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 33,
+       "ft": [
+        0,
+        2
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 15,
+         "side": "away"
         },
         {
          "min": "90+2",
@@ -68340,7 +68211,60 @@
        ]
       },
       {
-       "i": 41,
+       "i": 34,
+       "ft": [
+        0,
+        0
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": []
+      },
+      {
+       "i": 35,
+       "ft": [
+        0,
+        0
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": []
+      },
+      {
+       "i": 36,
+       "ft": [
+        3,
+        1
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 4,
+         "side": "away"
+        },
+        {
+         "min": 50,
+         "side": "home"
+        },
+        {
+         "min": "90+2",
+         "side": "home"
+        },
+        {
+         "min": "90+5",
+         "side": "home"
+        }
+       ]
+      },
+      {
+       "i": 37,
        "ft": [
         1,
         1
@@ -68351,12 +68275,100 @@
        ],
        "goals": [
         {
-         "min": 10,
+         "min": 14,
          "side": "home"
         },
         {
-         "min": "90+1",
+         "min": 74,
          "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 38,
+       "ft": [
+        0,
+        2
+       ],
+       "ht": [
+        0,
+        1
+       ],
+       "goals": [
+        {
+         "min": 17,
+         "side": "away"
+        },
+        {
+         "min": 49,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 39,
+       "ft": [
+        0,
+        2
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 63,
+         "side": "away"
+        },
+        {
+         "min": 73,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 40,
+       "ft": [
+        0,
+        1
+       ],
+       "ht": [
+        0,
+        0
+       ],
+       "goals": [
+        {
+         "min": 57,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 41,
+       "ft": [
+        1,
+        3
+       ],
+       "ht": [
+        0,
+        2
+       ],
+       "goals": [
+        {
+         "min": 18,
+         "side": "away"
+        },
+        {
+         "min": 34,
+         "side": "away"
+        },
+        {
+         "min": 86,
+         "side": "away"
+        },
+        {
+         "min": 89,
+         "side": "home"
         }
        ]
       },
@@ -68372,11 +68384,11 @@
        ],
        "goals": [
         {
-         "min": 66,
+         "min": 50,
          "side": "away"
         },
         {
-         "min": 90,
+         "min": 59,
          "side": "home"
         }
        ]
@@ -68384,28 +68396,7 @@
       {
        "i": 43,
        "ft": [
-        1,
-        1
-       ],
-       "ht": [
         0,
-        0
-       ],
-       "goals": [
-        {
-         "min": 74,
-         "side": "home"
-        },
-        {
-         "min": 78,
-         "side": "away"
-        }
-       ]
-      },
-      {
-       "i": 44,
-       "ft": [
-        1,
         3
        ],
        "ht": [
@@ -68414,19 +68405,56 @@
        ],
        "goals": [
         {
-         "min": 4,
-         "side": "away"
-        },
-        {
          "min": 24,
          "side": "away"
         },
         {
-         "min": 57,
+         "min": 27,
+         "side": "away"
+        },
+        {
+         "min": 50,
+         "side": "away"
+        }
+       ]
+      },
+      {
+       "i": 44,
+       "ft": [
+        3,
+        4
+       ],
+       "ht": [
+        1,
+        0
+       ],
+       "goals": [
+        {
+         "min": 33,
          "side": "home"
         },
         {
-         "min": 66,
+         "min": 52,
+         "side": "home"
+        },
+        {
+         "min": 62,
+         "side": "away"
+        },
+        {
+         "min": 68,
+         "side": "home"
+        },
+        {
+         "min": 70,
+         "side": "away"
+        },
+        {
+         "min": 81,
+         "side": "away"
+        },
+        {
+         "min": "90+1",
          "side": "away"
         }
        ]
@@ -68434,16 +68462,32 @@
       {
        "i": 45,
        "ft": [
-        0,
-        1
+        3,
+        2
        ],
        "ht": [
-        0,
-        0
+        1,
+        1
        ],
        "goals": [
         {
+         "min": 38,
+         "side": "away"
+        },
+        {
+         "min": 40,
+         "side": "home"
+        },
+        {
          "min": 63,
+         "side": "home"
+        },
+        {
+         "min": 63,
+         "side": "home"
+        },
+        {
+         "min": 81,
          "side": "away"
         }
        ]
@@ -68451,134 +68495,125 @@
       {
        "i": 46,
        "ft": [
-        0,
-        2
+        3,
+        0
        ],
        "ht": [
-        0,
-        1
+        2,
+        0
        ],
        "goals": [
         {
-         "min": 22,
-         "side": "away"
+         "min": 1,
+         "side": "home"
         },
         {
-         "min": 89,
-         "side": "away"
+         "min": 43,
+         "side": "home"
+        },
+        {
+         "min": 48,
+         "side": "home"
         }
        ]
       },
       {
        "i": 47,
        "ft": [
-        2,
-        0
+        0,
+        1
        ],
        "ht": [
-        2,
+        0,
         0
        ],
        "goals": [
         {
-         "min": 20,
-         "side": "home"
-        },
-        {
-         "min": 44,
-         "side": "home"
+         "min": "90+5",
+         "side": "away"
         }
        ]
       },
       {
        "i": 48,
        "ft": [
-        3,
+        0,
         1
        ],
        "ht": [
-        1,
+        0,
         0
        ],
        "goals": [
         {
-         "min": 10,
-         "side": "home"
-        },
-        {
-         "min": 64,
+         "min": 60,
          "side": "away"
-        },
-        {
-         "min": 72,
-         "side": "home"
-        },
-        {
-         "min": "90+5",
-         "side": "home"
         }
        ]
       },
       {
        "i": 49,
        "ft": [
-        1,
+        0,
         0
        ],
        "ht": [
         0,
         0
        ],
-       "goals": [
-        {
-         "min": 78,
-         "side": "home"
-        }
-       ]
+       "goals": []
       },
       {
        "i": 50,
        "ft": [
         0,
-        1
+        3
        ],
        "ht": [
         0,
-        0
+        1
        ],
        "goals": [
         {
-         "min": "90+1",
+         "min": "45+3",
+         "side": "away"
+        },
+        {
+         "min": 57,
+         "side": "away"
+        },
+        {
+         "min": 86,
          "side": "away"
         }
        ]
       }
      ],
      "summary": {
-      "1": 11,
-      "X": 12,
-      "2": 27,
-      "O2.5": 19,
-      "BTTS_Y": 24,
+      "1": 7,
+      "X": 13,
+      "2": 30,
+      "O2.5": 28,
+      "BTTS_Y": 25,
       "top_scores": [
        [
-        "1-1",
+        "0-2",
         8
        ],
        [
-        "0-2",
-        7
+        "1-1",
+        6
        ],
        [
-        "0-1",
+        "0-3",
         5
        ],
        [
-        "1-0",
-        5
+        "1-3",
+        4
        ],
        [
-        "0-0",
+        "2-2",
         4
        ]
       ]
@@ -68586,86 +68621,86 @@
      "note": "50 örnek koşu yalnızca gösterim içindir; olasılıklar 10.000 simülasyondan hesaplanır."
     },
     "extra": {
-     "HT_1": 0.1446,
-     "HT_X": 0.3827,
-     "HT_2": 0.4727,
-     "HT_O0.5": 0.7227,
-     "HT_U0.5": 0.2773,
-     "HT_O1.5": 0.3667,
-     "HT_U1.5": 0.6333,
-     "HT_O2.5": 0.1372,
-     "HT_U2.5": 0.8628,
-     "2H_1": 0.1522,
-     "2H_X": 0.3221,
-     "2H_2": 0.5257,
-     "MGH_1": 0.285,
-     "MGH_X": 0.2564,
-     "MGH_2": 0.4586,
-     "O0.5": 0.9379,
-     "U0.5": 0.0621,
-     "O4.5": 0.1755,
-     "U4.5": 0.8245,
-     "O5.5": 0.0798,
-     "U5.5": 0.9202,
-     "G0-1": 0.1952,
-     "G2-3": 0.4583,
-     "G4-5": 0.2667,
-     "G6+": 0.0798,
-     "ODD": 0.4731,
-     "EVEN": 0.5269,
-     "H_O0.5": 0.5813,
-     "H_U0.5": 0.4187,
-     "H_O1.5": 0.2206,
-     "H_U1.5": 0.7794,
-     "H_O2.5": 0.0564,
-     "H_U2.5": 0.9436,
-     "A_O0.5": 0.8752,
-     "A_U0.5": 0.1248,
-     "A_O1.5": 0.6171,
-     "A_U1.5": 0.3829,
-     "A_O2.5": 0.3455,
-     "A_U2.5": 0.6545,
-     "HCP-2_1": 0.0103,
-     "HCP-2_X": 0.0336,
-     "HCP-2_2": 0.9561,
-     "HCP-1_1": 0.0439,
-     "HCP-1_X": 0.0947,
-     "HCP-1_2": 0.8614,
-     "HCP+1_1": 0.3592,
-     "HCP+1_X": 0.2252,
-     "HCP+1_2": 0.4156,
-     "HCP+2_1": 0.5844,
-     "HCP+2_X": 0.2013,
-     "HCP+2_2": 0.2143,
-     "1&O2.5": 0.083,
-     "1&U2.5": 0.0556,
-     "1&BTTS_Y": 0.0759,
-     "1&BTTS_N": 0.0628,
-     "X&O2.5": 0.0556,
-     "X&U2.5": 0.165,
+     "HT_1": 0.1476,
+     "HT_X": 0.3826,
+     "HT_2": 0.4699,
+     "HT_O0.5": 0.7224,
+     "HT_U0.5": 0.2776,
+     "HT_O1.5": 0.3615,
+     "HT_U1.5": 0.6385,
+     "HT_O2.5": 0.1345,
+     "HT_U2.5": 0.8655,
+     "2H_1": 0.1584,
+     "2H_X": 0.3168,
+     "2H_2": 0.5248,
+     "MGH_1": 0.2834,
+     "MGH_X": 0.2511,
+     "MGH_2": 0.4655,
+     "O0.5": 0.9441,
+     "U0.5": 0.0559,
+     "O4.5": 0.1756,
+     "U4.5": 0.8244,
+     "O5.5": 0.0803,
+     "U5.5": 0.9197,
+     "G0-1": 0.2003,
+     "G2-3": 0.4563,
+     "G4-5": 0.2631,
+     "G6+": 0.0803,
+     "ODD": 0.4842,
+     "EVEN": 0.5158,
+     "H_O0.5": 0.5816,
+     "H_U0.5": 0.4184,
+     "H_O1.5": 0.2193,
+     "H_U1.5": 0.7807,
+     "H_O2.5": 0.0615,
+     "H_U2.5": 0.9385,
+     "A_O0.5": 0.8756,
+     "A_U0.5": 0.1244,
+     "A_O1.5": 0.6131,
+     "A_U1.5": 0.3869,
+     "A_O2.5": 0.3424,
+     "A_U2.5": 0.6576,
+     "HCP-2_1": 0.012,
+     "HCP-2_X": 0.0361,
+     "HCP-2_2": 0.9519,
+     "HCP-1_1": 0.0481,
+     "HCP-1_X": 0.0954,
+     "HCP-1_2": 0.8565,
+     "HCP+1_1": 0.3579,
+     "HCP+1_X": 0.231,
+     "HCP+1_2": 0.4111,
+     "HCP+2_1": 0.5889,
+     "HCP+2_X": 0.1988,
+     "HCP+2_2": 0.2124,
+     "1&O2.5": 0.0824,
+     "1&U2.5": 0.0611,
+     "1&BTTS_Y": 0.075,
+     "1&BTTS_N": 0.0685,
+     "X&O2.5": 0.057,
+     "X&U2.5": 0.1573,
      "X&BTTS_Y": 0.1585,
-     "X&BTTS_N": 0.0621,
-     "2&O2.5": 0.4285,
-     "2&U2.5": 0.2123,
-     "2&BTTS_Y": 0.2842,
-     "2&BTTS_N": 0.3567,
-     "BTTS_Y&O2.5": 0.4156,
-     "BTTS_Y&U2.5": 0.1029,
-     "BTTS_N&O2.5": 0.1514,
-     "BTTS_N&U2.5": 0.3301,
-     "HT_BTTS_Y": 0.1901,
-     "HT_BTTS_N": 0.8099,
-     "BOTH_HALVES_O0.5": 0.595,
-     "H_WIN_HALF": 0.2741,
-     "A_WIN_HALF": 0.7434,
-     "H_WIN_NIL": 0.0628,
-     "A_WIN_NIL": 0.3567
+     "X&BTTS_N": 0.0559,
+     "2&O2.5": 0.4259,
+     "2&U2.5": 0.2162,
+     "2&BTTS_Y": 0.2796,
+     "2&BTTS_N": 0.3625,
+     "BTTS_Y&O2.5": 0.4117,
+     "BTTS_Y&U2.5": 0.1014,
+     "BTTS_N&O2.5": 0.1536,
+     "BTTS_N&U2.5": 0.3333,
+     "HT_BTTS_Y": 0.1886,
+     "HT_BTTS_N": 0.8114,
+     "BOTH_HALVES_O0.5": 0.5912,
+     "H_WIN_HALF": 0.2832,
+     "A_WIN_HALF": 0.7448,
+     "H_WIN_NIL": 0.0685,
+     "A_WIN_NIL": 0.3625
     },
     "source": "piyasa",
     "method": "market",
     "data_quality": "market",
-    "ht_share": 0.431,
-    "fit_kl": 0.00361,
+    "ht_share": 0.429,
+    "fit_kl": 0.00408,
     "fit_markets": [
      "1x2",
      "btts",
@@ -68688,36 +68723,36 @@
      "market": "2H_2",
      "label": "2Y 2",
      "odds": 1.67,
-     "fair_p": 0.5257,
-     "ev": -0.1221
+     "fair_p": 0.5248,
+     "ev": -0.1236
     },
     {
      "market": "MGH_2",
      "label": "Çok gol: 2. yarı",
-     "odds": 1.89,
-     "fair_p": 0.4586,
-     "ev": -0.1332
+     "odds": 1.87,
+     "fair_p": 0.4655,
+     "ev": -0.1295
+    },
+    {
+     "market": "BTTS_N&O2.5",
+     "label": "KG Yok & 2.5 Üst",
+     "odds": 5.64,
+     "fair_p": 0.1536,
+     "ev": -0.1337
     },
     {
      "market": "HT_BTTS_N",
      "label": "İY KG Yok",
      "odds": 1.06,
-     "fair_p": 0.8099,
-     "ev": -0.1415
+     "fair_p": 0.8114,
+     "ev": -0.1399
     },
     {
      "market": "A_O1.5",
      "label": "Dep 1.5 Üst",
-     "odds": 1.39,
-     "fair_p": 0.6171,
-     "ev": -0.1422
-    },
-    {
-     "market": "HT_U1.5",
-     "label": "İY 1.5 Alt",
-     "odds": 1.35,
-     "fair_p": 0.6333,
-     "ev": -0.145
+     "odds": 1.4,
+     "fair_p": 0.6131,
+     "ev": -0.1417
     }
    ],
    "consensus": {
@@ -68730,9 +68765,9 @@
        "BTTS": "BTTS_Y"
       },
       "probs": {
-       "1": 0.1341,
-       "X": 0.2045,
-       "2": 0.6614
+       "1": 0.1414,
+       "X": 0.1974,
+       "2": 0.6613
       }
      }
     ],
@@ -68742,57 +68777,57 @@
    "forecast": {
     "outcome": "2",
     "label": "Deplasman kazanır",
-    "p": 0.6614,
+    "p": 0.6613,
     "probs": {
-     "1": 0.1341,
-     "X": 0.2045,
-     "2": 0.6614
+     "1": 0.1414,
+     "X": 0.1974,
+     "2": 0.6613
     },
-    "margin": 0.4569,
+    "margin": 0.4639,
     "confidence": "yüksek",
     "basis": "piyasa",
     "dc": {
      "market": "X2",
-     "p": 0.8659
+     "p": 0.8586
     },
     "scores": [
      {
       "score": "0-2",
-      "p": 0.1138
+      "p": 0.1131
+     },
+     {
+      "score": "0-1",
+      "p": 0.1014
      },
      {
       "score": "1-1",
-      "p": 0.1039
-     },
-     {
-      "score": "1-2",
-      "p": 0.0982
+      "p": 0.1004
      }
     ],
     "xg": [
-     0.86,
-     2.11
+     0.87,
+     2.1
     ],
     "goals": {
      "market": "O2.5",
-     "p": 0.5714
+     "p": 0.5694
     },
     "btts": {
      "market": "BTTS_Y",
-     "p": 0.5191
+     "p": 0.5162
     },
     "lambda_source": "piyasa",
     "move": {
-     "delta": -0.0225,
+     "delta": -0.0226,
      "dir": "zayıflıyor",
      "since": "2026-12-12T07:04:49+03:00"
     },
-    "text": "Tahmin: Deplasman kazanır (%66, güven yüksek); en olası skor 0-2 (%11); 2.5 Üst %57; KG Var %52. Oran hareketi: tahmin zayıflıyor (-2.2 puan)."
+    "text": "Tahmin: Deplasman kazanır (%66, güven yüksek); en olası skor 0-2 (%11); 2.5 Üst %57; KG Var %52. Oran hareketi: tahmin zayıflıyor (-2.3 puan)."
    },
    "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)",
    "pick": null,
    "value_note": "Değer yok",
-   "comment": "Tahmin: Deplasman kazanır (%66, güven yüksek); en olası skor 0-2 (%11); 2.5 Üst %57; KG Var %52. Oran hareketi: tahmin zayıflıyor (-2.2 puan). OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
+   "comment": "Tahmin: Deplasman kazanır (%66, güven yüksek); en olası skor 0-2 (%11); 2.5 Üst %57; KG Var %52. Oran hareketi: tahmin zayıflıyor (-2.3 puan). OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
    "comment_source": "kural"
   },
   {
@@ -68818,15 +68853,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -70657,15 +70692,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -72671,15 +72706,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -74666,15 +74701,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:49+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -76600,15 +76635,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -78566,15 +78601,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -80612,15 +80647,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -82291,15 +82326,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -84128,15 +84163,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -86139,15 +86174,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -87995,15 +88030,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:02+03:00"
     }
    },
    "odds": {
@@ -89969,15 +90004,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:01+03:00"
     }
    },
    "odds": {
@@ -92251,15 +92286,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:02+03:00"
     }
    },
    "odds": {
@@ -93958,15 +93993,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:02+03:00"
     }
    },
    "odds": {
@@ -95903,15 +95938,15 @@
    "provenance": {
     "fixture": {
      "source": "nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "odds": {
      "source": "iddaa.com, nesine",
-     "t": "2026-12-12T12:14:31+03:00"
+     "t": "2026-12-12T13:34:25+03:00"
     },
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
-     "t": "2026-12-12T12:18:50+03:00"
+     "t": "2026-12-12T13:42:02+03:00"
     }
    },
    "odds": {
@@ -105230,7 +105265,7 @@
   }
  },
  "iddaa_archive": {
-  "rows": 8075,
+  "rows": 8080,
   "resulted": 706,
   "filled_now": 0,
   "min_n": 30,
