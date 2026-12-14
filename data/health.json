@@ -1,113 +1,6 @@
 {
 "runs": [
 {
-"t": "2026-12-05T22:03:34+03:00",
-"label": "18:30",
-"inputs": {
-"xg": false,
-"elo": false,
-"consensus_sources": 2,
-"squad": false,
-"news": true
-},
-"sources": {
-"nesine_results": [
-"skipped",
-0
-],
-"flashscore": [
-"skipped",
-0
-],
-"forebet": [
-"skipped",
-0
-],
-"soccerstats": [
-"skipped",
-0
-],
-"soccerstats_tr2": [
-"skipped",
-0
-],
-"api_football": [
-"skipped",
-0
-],
-"nesine": [
-"ok",
-510
-],
-"iddaa": [
-"ok",
-504
-],
-"football_data_fixtures": [
-"ok",
-88
-],
-"football_data_history": [
-"ok",
-17233
-],
-"understat": [
-"missing",
-0
-],
-"tff_tr2": [
-"ok",
-159
-],
-"archive_history": [
-"ok",
-0
-],
-"api_football_history": [
-"skipped",
-0
-],
-"tff_referees": [
-"ok",
-126
-],
-"clubelo": [
-"missing",
-0
-],
-"transfermarkt": [
-"missing",
-0
-],
-"news_rss": [
-"ok",
-9
-],
-"sportytrader": [
-"ok",
-14
-],
-"freesupertips": [
-"ok",
-19
-],
-"sharp_edge": [
-"ok",
-11
-],
-"pipeline": [
-"ok",
-474
-]
-},
-"quality": {
-"league_mapped_pct": 0.196,
-"team_match_pct": 0.824,
-"odds_coverage_pct": 1.0,
-"cross_source_match_pct": 0.821
-}
-},
-{
 "t": "2026-12-06T01:36:37+03:00",
 "label": "08:30",
 "inputs": {
@@ -4429,6 +4322,113 @@
 "iddaa": [
 "ok",
 83
+],
+"football_data_fixtures": [
+"ok",
+9
+],
+"football_data_history": [
+"ok",
+17725
+],
+"understat": [
+"missing",
+0
+],
+"tff_tr2": [
+"ok",
+178
+],
+"archive_history": [
+"ok",
+0
+],
+"api_football_history": [
+"skipped",
+0
+],
+"tff_referees": [
+"ok",
+135
+],
+"clubelo": [
+"missing",
+0
+],
+"transfermarkt": [
+"missing",
+0
+],
+"news_rss": [
+"ok",
+12
+],
+"sportytrader": [
+"ok",
+14
+],
+"freesupertips": [
+"ok",
+5
+],
+"sharp_edge": [
+"ok",
+7
+],
+"pipeline": [
+"ok",
+93
+]
+},
+"quality": {
+"league_mapped_pct": 0.14,
+"team_match_pct": 0.769,
+"odds_coverage_pct": 1.0,
+"cross_source_match_pct": 0.915
+}
+},
+{
+"t": "2026-12-14T10:21:16+03:00",
+"label": "08:30",
+"inputs": {
+"xg": false,
+"elo": false,
+"consensus_sources": 2,
+"squad": false,
+"news": true
+},
+"sources": {
+"nesine_results": [
+"skipped",
+0
+],
+"flashscore": [
+"skipped",
+0
+],
+"forebet": [
+"skipped",
+0
+],
+"soccerstats": [
+"skipped",
+0
+],
+"soccerstats_tr2": [
+"skipped",
+0
+],
+"api_football": [
+"skipped",
+0
+],
+"nesine": [
+"ok",
+83
+],
+"iddaa": [
+"ok",
+172
 ],
 "football_data_fixtures": [
 "ok",
