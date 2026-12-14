@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
  "date": "2026-12-15",
- "generated_at": "2026-12-13T11:26:48+03:00",
- "run_label": "13:30",
+ "generated_at": "2026-12-14T05:24:18+03:00",
+ "run_label": "08:30",
  "sources": [
   {
    "id": "nesine_results",
    "name": "Nesine (sonuçlar)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:33+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Devre dışı: robots.txt sonuç sayfalarına otomatik erişimi yasaklıyor.",
    "items": 0
   },
@@ -16,7 +16,7 @@
    "id": "flashscore",
    "name": "Flashscore (fikstür, sonuç, eksik oyuncu)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:33+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Devre dışı: kullanım şartları otomatik istek ve veri çıkarmayı yasaklıyor (md. 2.9-2.10).",
    "items": 0
   },
@@ -24,7 +24,7 @@
    "id": "forebet",
    "name": "Forebet (matematiksel tahmin)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:33+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Devre dışı: site Cloudflare bot doğrulamasıyla korunuyor (her istekte HTTP 403) ve veri çekilmeyecek kaynaklar listesinde; koruma aşılmaz.",
    "items": 0
   },
@@ -32,7 +32,7 @@
    "id": "soccerstats",
    "name": "SoccerStats (lig istatistik eğilimi)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:33+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır.",
    "items": 0
   },
@@ -40,7 +40,7 @@
    "id": "soccerstats_tr2",
    "name": "SoccerStats sonuçlar (1. Lig geçmişi)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:33+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır. 1. Lig geçmişi TFF'den geliyor.",
    "items": 0
   },
@@ -48,31 +48,31 @@
    "id": "api_football",
    "name": "API-Football (yedek, anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:33+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel yedek). GitHub → Settings → Secrets and variables → Actions altında bu adla secret eklenirse açılır.",
    "items": 0
   },
   {
    "id": "nesine",
    "name": "Nesine iddaa bülteni (kod, MBS, oran)",
-   "status": "partial",
-   "fetched_at": "2026-12-13T11:22:34+03:00",
-   "note": "Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
-   "items": 0
+   "status": "ok",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
+   "note": null,
+   "items": 1
   },
   {
    "id": "iddaa",
    "name": "iddaa.com resmi bülten (oran, MBS)",
-   "status": "partial",
-   "fetched_at": "2026-12-13T11:22:34+03:00",
-   "note": "Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
-   "items": 0
+   "status": "ok",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
+   "note": null,
+   "items": 1
   },
   {
    "id": "football_data_fixtures",
    "name": "football-data.co.uk fixtures.csv (oran yedeği)",
    "status": "partial",
-   "fetched_at": "2026-12-13T11:22:34+03:00",
+   "fetched_at": "2026-12-14T05:17:07+03:00",
    "note": "Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
    "items": 0
   },
@@ -80,7 +80,7 @@
    "id": "football_data_history",
    "name": "football-data.co.uk (geçmiş sonuçlar + oranlar)",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:22:35+03:00",
+   "fetched_at": "2026-12-14T05:17:09+03:00",
    "note": null,
    "items": 16182
   },
@@ -88,7 +88,7 @@
    "id": "understat",
    "name": "Understat (xG, 5 büyük lig)",
    "status": "missing",
-   "fetched_at": "2026-12-13T11:22:36+03:00",
+   "fetched_at": "2026-12-14T05:17:10+03:00",
    "note": "Maintenance: understat bakımda (site 'We will come back soon' sayfası döndürüyor)",
    "items": 0
   },
@@ -96,15 +96,15 @@
    "id": "tff_tr2",
    "name": "TFF sonuçlar (1. Lig güncel sezon; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:22:44+03:00",
+   "fetched_at": "2026-12-14T05:17:18+03:00",
    "note": null,
-   "items": 173
+   "items": 178
   },
   {
    "id": "archive_history",
    "name": "Birikimli sonuç arşivi (modele giren ligler)",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:22:44+03:00",
+   "fetched_at": "2026-12-14T05:17:18+03:00",
    "note": "Henüz eşik altında: BEL1 10/60, ESP1 10/60, GER1 9/60, GER2 9/60, GRE1 7/60, ITA1 12/60, ITA2 10/60, NED1 9/60, POR1 9/60, SCO1 3/60, TR1 9/60",
    "items": 0
   },
@@ -112,7 +112,7 @@
    "id": "api_football_history",
    "name": "API-Football geçmiş (1. Lig vb., anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:22:44+03:00",
+   "fetched_at": "2026-12-14T05:17:18+03:00",
    "note": "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel; GitHub Actions secret'ı eklenirse açılır).",
    "items": 0
   },
@@ -120,23 +120,23 @@
    "id": "tff_referees",
    "name": "TFF hakem atamaları (Süper Lig; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:23:08+03:00",
-   "note": "270 maç hakemi okundu; 98 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
-   "items": 270
+   "fetched_at": "2026-12-14T05:20:41+03:00",
+   "note": "129 maç hakemi okundu; 112 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
+   "items": 129
   },
   {
    "id": "clubelo",
    "name": "ClubElo (kulüp Elo puanları, lig-arası düzeltme)",
    "status": "missing",
-   "fetched_at": "2026-12-13T11:26:38+03:00",
-   "note": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-13 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0",
+   "fetched_at": "2026-12-14T05:24:10+03:00",
+   "note": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-14 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0",
    "items": 0
   },
   {
    "id": "transfermarkt",
    "name": "Transfermarkt (sakatlık listesi)",
    "status": "partial",
-   "fetched_at": "2026-12-13T11:26:40+03:00",
+   "fetched_at": "2026-12-14T05:24:12+03:00",
    "note": "Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
    "items": 0
   },
@@ -144,7 +144,7 @@
    "id": "news_rss",
    "name": "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...)",
    "status": "partial",
-   "fetched_at": "2026-12-13T11:26:40+03:00",
+   "fetched_at": "2026-12-14T05:24:12+03:00",
    "note": "Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
    "items": 0
   },
@@ -152,23 +152,23 @@
    "id": "sportytrader",
    "name": "SportyTrader (uzman tahmini)",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:26:43+03:00",
+   "fetched_at": "2026-12-14T05:24:13+03:00",
    "note": null,
-   "items": 15
+   "items": 14
   },
   {
    "id": "freesupertips",
    "name": "FreeSuperTips (ipucu)",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:26:43+03:00",
+   "fetched_at": "2026-12-14T05:24:13+03:00",
    "note": null,
-   "items": 18
+   "items": 5
   },
   {
    "id": "sharp_edge",
    "name": "Keskin piyasa farkı (iddaa × Pinnacle/Betfair adil olasılık; hipotez, kanıtlanmış kazanç değil)",
    "status": "skipped",
-   "fetched_at": "2026-12-13T11:26:44+03:00",
+   "fetched_at": "2026-12-14T05:24:14+03:00",
    "note": "Bugün fixtures.csv ile güvenle eşleşen gerçek iddaa oranlı maç yok.",
    "items": 0
   },
@@ -176,17 +176,173 @@
    "id": "pipeline",
    "name": "OZBET işleme",
    "status": "ok",
-   "fetched_at": "2026-12-13T11:26:48+03:00",
-   "note": null,
-   "items": 0
+   "fetched_at": "2026-12-14T05:24:18+03:00",
+   "note": "Eşlenemeyen lig adları (ilk 15): Meksika Liga MX Kadınlar, Açılış",
+   "items": 1
   }
  ],
- "leagues": [],
- "matches": [],
+ "leagues": [
+  {
+   "id": "OTHER",
+   "name": "Diğer ligler",
+   "country": "",
+   "priority": 99
+  }
+ ],
+ "matches": [
+  {
+   "id": "20261215-america--w-pumas-unam--w",
+   "code": "3409682",
+   "mbs": 3,
+   "league": "OTHER",
+   "league_name": "Meksika Liga MX Kadınlar, Açılış",
+   "league_priority": 99,
+   "kickoff": "2026-12-15T04:00:00+03:00",
+   "home": {
+    "name": "America (K)"
+   },
+   "away": {
+    "name": "Pumas Unam (K)"
+   },
+   "status": "scheduled",
+   "result": null,
+   "flags": [
+    "Veri yetersiz",
+    "Lig dışı/düşük kapsam"
+   ],
+   "provenance": {
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-14T05:17:07+03:00"
+    },
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-14T05:17:07+03:00"
+    }
+   },
+   "odds": {
+    "X2": 3.27,
+    "BTTS_Y": 1.42,
+    "BTTS_N": 1.83,
+    "HT_O1.5": 1.5,
+    "HT_U1.5": 1.83,
+    "O3.5": 1.43,
+    "U3.5": 1.95,
+    "ODD": 1.65,
+    "EVEN": 1.64,
+    "HT_BTTS_Y": 3.06,
+    "HT_BTTS_N": 1.13
+   },
+   "odds_history": [
+    {
+     "t": "2026-12-14T05:24:14+03:00"
+    }
+   ],
+   "market": {
+    "implied": {
+     "O3.5": 0.5932,
+     "U3.5": 0.4068,
+     "BTTS_Y": 0.5789,
+     "BTTS_N": 0.4211,
+     "ODD": 0.4982,
+     "EVEN": 0.5018,
+     "HT_BTTS_Y": 0.2209,
+     "HT_BTTS_N": 0.7791,
+     "HT_O1.5": 0.5601,
+     "HT_U1.5": 0.4399
+    },
+    "margin": {
+     "ou35": 0.2121,
+     "btts": 0.2507,
+     "oddeven": 0.2158,
+     "htbtts": 0.2118,
+     "ht_ou1.5": 0.2131
+    },
+    "method": "shin",
+    "movement": {},
+    "drop_alarms": []
+   },
+   "odds_analysis": null,
+   "stats": null,
+   "squad": null,
+   "model": null,
+   "consistency": [],
+   "consensus": {
+    "sources": [
+     {
+      "source": "Piyasa (oran)",
+      "picks": {
+       "BTTS": "BTTS_Y"
+      },
+      "probs": {}
+     }
+    ],
+    "summary": []
+   },
+   "value": [],
+   "forecast": {
+    "outcome": "1",
+    "label": "Ev sahibi kazanır",
+    "p": 0.7699,
+    "probs": {
+     "1": 0.7699,
+     "X": 0.1329,
+     "2": 0.0972
+    },
+    "margin": 0.637,
+    "confidence": "düşük",
+    "basis": "kısmi",
+    "dc": {
+     "market": "1X",
+     "p": 0.9028
+    },
+    "scores": [
+     {
+      "score": "2-1",
+      "p": 0.0826
+     },
+     {
+      "score": "3-1",
+      "p": 0.0824
+     },
+     {
+      "score": "2-0",
+      "p": 0.0808
+     }
+    ],
+    "xg": [
+     2.99,
+     1.02
+    ],
+    "goals": {
+     "market": "O2.5",
+     "p": 0.7641
+    },
+    "btts": {
+     "market": "BTTS_Y",
+     "p": 0.608
+    },
+    "lambda_source": "kısmi",
+    "used": [
+     "BTTS_N",
+     "BTTS_Y",
+     "O3.5",
+     "U3.5",
+     "X2"
+    ],
+    "text": "Tahmin: Ev sahibi kazanır (%77, güven düşük); en olası skor 2-1 (%8); 2.5 Üst %76; KG Var %61. Maç sonu oranı açılmadığı için eldeki marketlerden kısmi çözüm; güven düşük."
+   },
+   "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)",
+   "pick": null,
+   "value_note": "Oran/model yok – değer hesaplanamadı",
+   "comment": "Tahmin: Ev sahibi kazanır (%77, güven düşük); en olası skor 2-1 (%8); 2.5 Üst %76; KG Var %61. Maç sonu oranı açılmadığı için eldeki marketlerden kısmi çözüm; güven düşük. OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
+   "comment_source": "kural"
+  }
+ ],
  "standings": {},
  "iddaa_archive": {
-  "rows": 8147,
-  "resulted": 706,
+  "rows": 8186,
+  "resulted": 709,
   "filled_now": 0,
   "min_n": 30,
   "months": [
