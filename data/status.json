@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T16:38:56+03:00",
+ "generated_at": "2026-12-15T17:56:54+03:00",
  "run_label": "18:30",
  "sources": [
   {
    "id": "nesine_results",
    "name": "Nesine (sonuçlar)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:30:54+03:00",
+   "fetched_at": "2026-12-15T17:47:41+03:00",
    "note": "Devre dışı: robots.txt sonuç sayfalarına otomatik erişimi yasaklıyor.",
    "items": 0
   },
@@ -14,7 +14,7 @@
    "id": "flashscore",
    "name": "Flashscore (fikstür, sonuç, eksik oyuncu)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:30:54+03:00",
+   "fetched_at": "2026-12-15T17:47:41+03:00",
    "note": "Devre dışı: kullanım şartları otomatik istek ve veri çıkarmayı yasaklıyor (md. 2.9-2.10).",
    "items": 0
   },
@@ -22,7 +22,7 @@
    "id": "forebet",
    "name": "Forebet (matematiksel tahmin)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:30:54+03:00",
+   "fetched_at": "2026-12-15T17:47:41+03:00",
    "note": "Devre dışı: site Cloudflare bot doğrulamasıyla korunuyor (her istekte HTTP 403) ve veri çekilmeyecek kaynaklar listesinde; koruma aşılmaz.",
    "items": 0
   },
@@ -30,7 +30,7 @@
    "id": "soccerstats",
    "name": "SoccerStats (lig istatistik eğilimi)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:30:54+03:00",
+   "fetched_at": "2026-12-15T17:47:41+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır.",
    "items": 0
   },
@@ -38,7 +38,7 @@
    "id": "soccerstats_tr2",
    "name": "SoccerStats sonuçlar (1. Lig geçmişi)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:30:54+03:00",
+   "fetched_at": "2026-12-15T17:47:41+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır. 1. Lig geçmişi TFF'den geliyor.",
    "items": 0
   },
@@ -46,7 +46,7 @@
    "id": "api_football",
    "name": "API-Football (yedek, anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:30:54+03:00",
+   "fetched_at": "2026-12-15T17:47:41+03:00",
    "note": "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel yedek). GitHub → Settings → Secrets and variables → Actions altında bu adla secret eklenirse açılır.",
    "items": 0
   },
@@ -54,23 +54,23 @@
    "id": "nesine",
    "name": "Nesine iddaa bülteni (kod, MBS, oran)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:30:55+03:00",
+   "fetched_at": "2026-12-15T17:47:42+03:00",
    "note": null,
-   "items": 186
+   "items": 196
   },
   {
    "id": "iddaa",
    "name": "iddaa.com resmi bülten (oran, MBS)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:30:57+03:00",
+   "fetched_at": "2026-12-15T17:47:45+03:00",
    "note": null,
-   "items": 183
+   "items": 204
   },
   {
    "id": "football_data_fixtures",
    "name": "football-data.co.uk fixtures.csv (oran yedeği)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:30:57+03:00",
+   "fetched_at": "2026-12-15T17:47:46+03:00",
    "note": null,
    "items": 7
   },
@@ -78,7 +78,7 @@
    "id": "football_data_history",
    "name": "football-data.co.uk (geçmiş sonuçlar + oranlar)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:31:00+03:00",
+   "fetched_at": "2026-12-15T17:47:48+03:00",
    "note": null,
    "items": 16356
   },
@@ -86,7 +86,7 @@
    "id": "understat",
    "name": "Understat (xG, 5 büyük lig)",
    "status": "missing",
-   "fetched_at": "2026-12-15T16:31:01+03:00",
+   "fetched_at": "2026-12-15T17:47:49+03:00",
    "note": "Maintenance: understat bakımda (site 'We will come back soon' sayfası döndürüyor)",
    "items": 0
   },
@@ -94,7 +94,7 @@
    "id": "tff_tr2",
    "name": "TFF sonuçlar (1. Lig güncel sezon; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:31:10+03:00",
+   "fetched_at": "2026-12-15T17:48:05+03:00",
    "note": null,
    "items": 179
   },
@@ -102,7 +102,7 @@
    "id": "archive_history",
    "name": "Birikimli sonuç arşivi (modele giren ligler)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:31:10+03:00",
+   "fetched_at": "2026-12-15T17:48:05+03:00",
    "note": "Henüz eşik altında: BEL1 10/60, ESP1 10/60, GER1 9/60, GER2 9/60, GRE1 7/60, ITA1 12/60, ITA2 10/60, NED1 9/60, POR1 9/60, SCO1 3/60, TR1 9/60",
    "items": 0
   },
@@ -110,7 +110,7 @@
    "id": "api_football_history",
    "name": "API-Football geçmiş (1. Lig vb., anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-15T16:31:10+03:00",
+   "fetched_at": "2026-12-15T17:48:05+03:00",
    "note": "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel; GitHub Actions secret'ı eklenirse açılır).",
    "items": 0
   },
@@ -118,15 +118,15 @@
    "id": "tff_referees",
    "name": "TFF hakem atamaları (Süper Lig; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:34:39+03:00",
-   "note": "135 maç hakemi okundu; 120 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
-   "items": 135
+   "fetched_at": "2026-12-15T17:51:36+03:00",
+   "note": "55 maç hakemi okundu; 50 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
+   "items": 55
   },
   {
    "id": "clubelo",
    "name": "ClubElo (kulüp Elo puanları, lig-arası düzeltme)",
    "status": "missing",
-   "fetched_at": "2026-12-15T16:38:09+03:00",
+   "fetched_at": "2026-12-15T17:55:04+03:00",
    "note": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-15 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0",
    "items": 0
   },
@@ -134,7 +134,7 @@
    "id": "transfermarkt",
    "name": "Transfermarkt (sakatlık listesi)",
    "status": "partial",
-   "fetched_at": "2026-12-15T16:38:12+03:00",
+   "fetched_at": "2026-12-15T17:55:06+03:00",
    "note": "Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
    "items": 0
   },
@@ -142,15 +142,15 @@
    "id": "news_rss",
    "name": "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...)",
    "status": "partial",
-   "fetched_at": "2026-12-15T16:38:12+03:00",
-   "note": "10 akış okundu; okunamayan: espn_soccer(Blocked), guardian_football(Blocked)",
+   "fetched_at": "2026-12-15T17:55:17+03:00",
+   "note": "11 akış okundu; okunamayan: guardian_football(Blocked)",
    "items": 0
   },
   {
    "id": "sportytrader",
    "name": "SportyTrader (uzman tahmini)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:38:14+03:00",
+   "fetched_at": "2026-12-15T17:56:03+03:00",
    "note": null,
    "items": 12
   },
@@ -158,7 +158,7 @@
    "id": "freesupertips",
    "name": "FreeSuperTips (ipucu)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:38:14+03:00",
+   "fetched_at": "2026-12-15T17:56:21+03:00",
    "note": null,
    "items": 8
   },
@@ -166,7 +166,7 @@
    "id": "sharp_edge",
    "name": "Keskin piyasa farkı (iddaa × Pinnacle/Betfair adil olasılık; hipotez, kanıtlanmış kazanç değil)",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:38:37+03:00",
+   "fetched_at": "2026-12-15T17:56:39+03:00",
    "note": "5 maç kıyaslandı (betfair 5); 0 maçta fark eşiği aşıldı. Referans oranlar fixtures.csv'nin son güncellemesine aittir (anlık değil).",
    "items": 5
   },
@@ -174,8 +174,8 @@
    "id": "pipeline",
    "name": "OZBET işleme",
    "status": "ok",
-   "fetched_at": "2026-12-15T16:38:56+03:00",
-   "note": "Eşlenemeyen lig adları (ilk 15): Bahreyn 2. Lig, Belçika Süper Lig, Kadınlar, Botsvana Premier Ligi, Bulgaristan Kupası, Cezayir 1. Lig, Güney Afrika Championship, Güney Afrika Premier Lig, Kuzey İrlanda Lig Kupası, Mısır Premier Lig, Portekiz U23 Next Gen Ligi, Romanya 2. Lig, Ruanda Ulusal Lig, Suudi Arabistan Pro Lig, Uganda Premier Ligi, İngiltere 1. Lig",
+   "fetched_at": "2026-12-15T17:56:54+03:00",
+   "note": "Eşlenemeyen lig adları (ilk 15): Bahreyn 2. Lig, Belçika Süper Lig, Kadınlar, Botsvana Premier Ligi, Bulgaristan Kupası, Cezayir 1. Lig, Güney Afrika Championship, Güney Afrika Premier Lig, Kuzey İrlanda Lig Kupası, Mısır Premier Lig, Portekiz U23 Next Gen Ligi, Romanya 2. Lig, Ruanda Ulusal Lig, Suudi Arabistan 1. Lig, Suudi Arabistan 2.Lig, 2. Grup, Suudi Arabistan Pro Lig",
    "items": 95
   }
  ],
@@ -332,7 +332,7 @@
     ],
     "streak": 0,
     "ok_rate": 0.976,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "iddaa": {
@@ -354,7 +354,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "football_data_fixtures": {
@@ -368,15 +368,15 @@
      "ok",
      "ok",
      "ok",
+     "partial",
+     "partial",
      "ok",
-     "partial",
-     "partial",
      "ok",
      "ok"
     ],
     "streak": 0,
     "ok_rate": 0.738,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "football_data_history": {
@@ -398,7 +398,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "understat": {
@@ -442,7 +442,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "archive_history": {
@@ -464,7 +464,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "api_football_history": {
@@ -508,7 +508,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "clubelo": {
@@ -535,45 +535,45 @@
    },
    "transfermarkt": {
     "history": [
+     "missing",
+     "missing",
+     "missing",
+     "missing",
+     "missing",
+     "missing",
+     "missing",
+     "missing",
+     "missing",
      "partial",
-     "missing",
-     "missing",
-     "missing",
-     "missing",
-     "missing",
-     "missing",
-     "missing",
-     "missing",
-     "missing",
      "partial",
      "partial",
      "partial",
      "partial"
     ],
-    "streak": 14,
+    "streak": 15,
     "ok_rate": 0.071,
     "last_ok": "2026-12-12T13:26:02+03:00",
     "level": "alarm"
    },
    "news_rss": {
     "history": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
      "partial",
-     "ok",
-     "ok",
-     "ok",
-     "ok",
-     "ok",
-     "ok",
-     "ok",
-     "ok",
-     "ok",
      "partial",
      "partial",
      "partial",
      "partial"
     ],
-    "streak": 4,
-    "ok_rate": 0.857,
+    "streak": 5,
+    "ok_rate": 0.833,
     "last_ok": "2026-12-14T11:51:41+03:00",
     "level": "alarm"
    },
@@ -596,7 +596,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "freesupertips": {
@@ -618,12 +618,11 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "sharp_edge": {
     "history": [
-     "skipped",
      "ok",
      "ok",
      "ok",
@@ -635,12 +634,13 @@
      "ok",
      "skipped",
      "skipped",
+     "ok",
      "ok",
      "ok"
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    },
    "pipeline": {
@@ -662,13 +662,13 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-15T16:38:56+03:00",
+    "last_ok": "2026-12-15T17:56:54+03:00",
     "level": "ok"
    }
   },
   "alerts": [
-   "Transfermarkt (sakatlık listesi): 14 çalıştırmadır veri gelmiyor (son başarılı: 2026-12-12 13:26)",
-   "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...): 4 çalıştırmadır veri gelmiyor (son başarılı: 2026-12-14 11:51)"
+   "Transfermarkt (sakatlık listesi): 15 çalıştırmadır veri gelmiyor (son başarılı: 2026-12-12 13:26)",
+   "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...): 5 çalıştırmadır veri gelmiyor (son başarılı: 2026-12-14 11:51)"
   ],
   "runs": 42,
   "inputs": {
@@ -682,7 +682,7 @@
     "xG (Understat) yok — Understat (xG, 5 büyük lig): Maintenance: understat bakımda (site 'We will come back soon' sayfası döndürüyor)",
     "Elo (ClubElo) yok — ClubElo (kulüp Elo puanları, lig-arası düzeltme): ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-15 (Caused by ConnectTimeoutErr",
     "kadro/sakatlık listesi yok — Transfermarkt (sakatlık listesi): Veri dönmedi (sayfa yapısı değişmiş veya bugün maç yok olabilir)",
-    "haber akışları yok — Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...): 10 akış okundu; okunamayan: espn_soccer(Blocked), guardian_football(Blocked)"
+    "haber akışları yok — Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...): 11 akış okundu; okunamayan: guardian_football(Blocked)"
    ],
    "stale": {},
    "degraded": true
@@ -694,12 +694,12 @@
   "team_match_pct": 1.0,
   "odds_coverage_pct": 1.0,
   "model_coverage_pct": 1.0,
-  "cross_source_match_pct": 0.933,
+  "cross_source_match_pct": 0.932,
   "cross_source": {
-   "pct": 0.933,
-   "joined": 56,
-   "nesine": 63,
-   "iddaa": 60
+   "pct": 0.932,
+   "joined": 55,
+   "nesine": 80,
+   "iddaa": 59
   },
   "unmatched_teams": {},
   "unknown_leagues": [
@@ -715,7 +715,10 @@
    "Portekiz U23 Next Gen Ligi",
    "Romanya 2. Lig",
    "Ruanda Ulusal Lig",
+   "Suudi Arabistan 1. Lig",
+   "Suudi Arabistan 2.Lig, 2. Grup",
    "Suudi Arabistan Pro Lig",
+   "Tunus 2. Lig",
    "Uganda Premier Ligi",
    "İngiltere 1. Lig",
    "İngiltere 2. Lig",
@@ -725,6 +728,7 @@
    "İngiltere Isthmian Ligi",
    "İngiltere Kuzey Premier Ligi",
    "İngiltere Lig Kupası",
+   "İngiltere Profesyonel Gelişim Ligi",
    "İngiltere U21 Premier Lig Kupası",
    "İngiltere Ulusal Lig, Güney",
    "İskoçya 1. Lig",
@@ -734,14 +738,14 @@
    "İtalya Kupası"
   ],
   "validation": {
-   "eksik_1x2": 22
+   "eksik_1x2": 21
   },
   "market_map": {
    "half": {
     "n": 1,
     "mse": {
-     "36=HT": 0.01421,
-     "36=2H": 0.01372
+     "36=HT": 0.0156,
+     "36=2H": 0.01513
     },
     "decision": null,
     "why": "yetersiz örnek"
@@ -749,8 +753,8 @@
    "team": {
     "n": 1,
     "mse": {
-     "603=H": 0.0278,
-     "603=A": 0.14602
+     "603=H": 0.03088,
+     "603=A": 0.15297
     },
     "decision": null,
     "why": "yetersiz örnek"
@@ -758,8 +762,8 @@
    "hcp": {
     "n": 1,
     "mse": {
-     "sov=ev": 0.01897,
-     "sov=dep": 0.21816
+     "sov=ev": 0.0209,
+     "sov=dep": 0.21207
     },
     "decision": null,
     "why": "yetersiz örnek"
@@ -767,8 +771,8 @@
    "mskg": {
     "n": 1,
     "mse": {
-     "698": 0.00289,
-     "699": 0.01181
+     "698": 0.0032,
+     "699": 0.01174
     },
     "decision": null,
     "why": "yetersiz örnek"
