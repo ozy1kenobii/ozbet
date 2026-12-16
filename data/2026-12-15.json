@@ -210,8 +210,17 @@
    "away": {
     "name": "G. Morton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Model-piyasa farkı çok büyük (veri hatası olabilir)"
    ],
@@ -123984,8 +123993,17 @@
    "away": {
     "name": "Port Vale"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
@@ -130076,8 +130094,17 @@
    "away": {
     "name": "Oxford"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -139902,8 +139929,17 @@
    "away": {
     "name": "Notts County"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     4
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
