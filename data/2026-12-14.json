@@ -24464,8 +24464,14 @@
    "away": {
     "name": "Zaglebie Lubin"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     1
+    ],
+    "ht": null
+   },
    "flags": [],
    "provenance": {
     "fixture": {
