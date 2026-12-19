@@ -1,6 +1,38 @@
 {
  "checks": [
   {
+   "id": "20261219-batman-petrol-antalyaspor",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-esenler-erokspor-bandirmaspor",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-augsburg-paderborn",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-leverkusen-e-frankfurt",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-mainz-koln",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-rb-leipzig-borussia-dortmund",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-karlsruhe-d-dresden",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-wolfsburg-a-bielefeld",
+   "state": "candidate"
+  },
+  {
    "id": "20261218-bayern-munih-werder-bremen",
    "state": "candidate"
   },
@@ -546,9 +578,9 @@
   }
  ],
  "counts": {
-  "excluded": 1,
-  "missing": 178,
-  "candidate": 135,
+  "excluded": 6,
+  "missing": 222,
+  "candidate": 143,
   "time": 1
  },
  "forward": {
@@ -585,7 +617,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "health": [
   {
    "file": "xg.csv",
@@ -620,14 +652,14 @@
   {
    "file": "bl1.json",
    "source": "OpenLigaDB",
-   "n": 118,
-   "last": "2026-12-18"
+   "n": 123,
+   "last": "2026-12-19"
   },
   {
    "file": "bl2.json",
    "source": "OpenLigaDB",
-   "n": 137,
-   "last": "2026-12-18"
+   "n": 140,
+   "last": "2026-12-19"
   },
   {
    "file": "2025tr.1.json",
@@ -709,8 +741,7 @@
   }
  ],
  "days": {
-  "2026-12-19": 49,
-  "2026-12-20": 28,
+  "2026-12-20": 29,
   "2026-12-21": 4
  },
  "research": {

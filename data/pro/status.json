@@ -2,7 +2,7 @@
  "train": 63087,
  "warm": 3422,
  "archive": 78265,
- "extra": 2704,
+ "extra": 2736,
  "errors": {},
  "weights": {
   "Lig": 0.001315,
@@ -408,10 +408,9 @@
   -0.03709
  ],
  "version": "12.0",
- "created": "2026-12-19T23:39:47+03:00",
+ "created": "2026-12-20T01:41:15+03:00",
  "days": {
-  "2026-12-19": 48,
-  "2026-12-20": 28,
+  "2026-12-20": 29,
   "2026-12-21": 4
  },
  "health": [
@@ -448,14 +447,14 @@
   {
    "file": "bl1.json",
    "source": "OpenLigaDB",
-   "n": 118,
-   "last": "2026-12-18"
+   "n": 123,
+   "last": "2026-12-19"
   },
   {
    "file": "bl2.json",
    "source": "OpenLigaDB",
-   "n": 137,
-   "last": "2026-12-18"
+   "n": 140,
+   "last": "2026-12-19"
   },
   {
    "file": "2025tr.1.json",
@@ -537,11 +536,11 @@
   }
  ],
  "events": 881,
- "excluded": 419,
- "locked": 39,
+ "excluded": 421,
+ "locked": 31,
  "forward": {
   "n": 0,
-  "unscored": 0
+  "unscored": 8
  },
  "previous": {
   "all": {
