@@ -41,7 +41,7 @@ const TABS: { label: string; anchors: string[] }[] = [
   { label: 'Kadro/Haber', anchors: ['kadro', 'haberler'] },
   { label: 'Kaynaklar', anchors: ['kaynaklar'] },
 ];
-const STICKY_OFFSET = 128; // uygulama başlığı (56) + yapışkan maç başlığı
+const STICKY_OFFSET = 155; // uygulama başlığı (56) + yapışkan maç başlığı
 
 function useSectionTabs(root: React.RefObject<HTMLElement>) {
   const [avail, setAvail] = useState<{ label: string; id: string }[]>([]);
@@ -173,7 +173,7 @@ function Detail({ m, date, cats, table }: { m: Match; date: string; cats?: Marke
       </div>
 
       {/* ÖZET */}
-      {m.mbs===1 && <Link className="btn btn-ghost w-full text-accent" to={'/pro/'+date+'/'+encodeURIComponent(m.id)}>REV12 ile incele →</Link>}
+      {m.mbs===1 && <Link className="btn btn-ghost w-full text-accent" to={'/pro/'+date+'/'+encodeURIComponent(m.id)}>Model karşılaştırmasını aç →</Link>}
       {m.mbs===1 && <Link className="btn btn-ghost w-full text-accent" to={'/lab/'+date+'/'+encodeURIComponent(m.id)}>Simülasyon ve veri kontrolü →</Link>}
       <section id="ozet" className="scroll-mt-32" aria-label="Özet">
         <ForecastPanel m={m} />

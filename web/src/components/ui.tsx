@@ -37,7 +37,7 @@ const FORM_MAP: Record<FormLetter, { t: string; cls: string; full: string }> = {
 export function FormStrip({ form }: { form: FormLetter[] | null | undefined }) {
   if (!form || !form.length) return <span className="text-muted text-sm">Veri yok</span>;
   return (
-    <span className="inline-flex gap-1" aria-label={`Form: ${form.map((f) => FORM_MAP[f]?.full ?? f).join(', ')}`}>
+    <span className="inline-flex gap-1 flex-wrap max-w-full" aria-label={`Form: ${form.map((f) => FORM_MAP[f]?.full ?? f).join(', ')}`}>
       {form.map((f, i) => (
         <span key={i} className={`grid h-6 w-6 place-items-center rounded-[4px] text-xs font-bold ${FORM_MAP[f]?.cls ?? 'bg-sunken text-muted'}`} aria-hidden="true">
           {FORM_MAP[f]?.t ?? '?'}

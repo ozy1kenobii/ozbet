@@ -17,6 +17,7 @@ function serveDataDir(): Plugin {
     const m = url.match(/\/data\/(.+)$/);
     if (!m) return next();
     const rel = decodeURIComponent(m[1]);
+    if (rel.startsWith('desk/')) return next();
     const file = path.resolve(dir, rel);
     if (!file.startsWith(dir + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
       res.statusCode = 404;
@@ -57,8 +58,8 @@ export default defineConfig({
         start_url: './',
         scope: './',
         display: 'standalone',
-        theme_color: '#2340C8',
-        background_color: '#2340C8',
+        theme_color: '#0a332c',
+        background_color: '#0a332c',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
@@ -72,7 +73,7 @@ export default defineConfig({
         navigateFallbackDenylist: [/\/data\//],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => /\/data\/[^/]+\.json$/.test(url.pathname),
+            urlPattern: ({ url }) => /\/data\/(?:desk\/)?[^/]+\.json$/.test(url.pathname),
             handler: 'NetworkFirst',
             options: {
               cacheName: 'ozbet-data',

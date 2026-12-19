@@ -6,7 +6,7 @@ const BASE = 'data/';
 
 export type Loadable<T> =
   | { state: 'loading' }
-  | { state: 'empty' }            // dosya yok / 404 / bozuk
+  | { state: 'empty' } // dosya yok / 404 / bozuk
   | { state: 'ready'; data: T };
 
 const cache = new Map<string, Promise<unknown | null>>();
@@ -27,24 +27,48 @@ async function fetchJson<T>(file: string): Promise<T | null> {
 export function loadJson<T>(file: string): Promise<T | null> {
   let p = cache.get(file);
   if (!p) {
-    p = fetchJson<T>(file);
+    p = fetchJson<T>(file).then((d) => (d == null && file.startsWith('desk/') ? loadJson<T>(file.slice(5)) : d));
     cache.set(file, p);
     // Başarısız yüklemeyi önbellekte tutma, bir sonraki ziyarette tekrar dene
-    p.then((v) => { if (v == null) cache.delete(file); });
+    p.then((v) => {
+      if (v == null && cache.get(file) === p) cache.delete(file);
+    });
   }
   return p as Promise<T | null>;
 }
 
+export function refreshCache() {
+  cache.clear();
+  window.dispatchEvent(new Event('oz:refresh'));
+}
+
 export function useJson<T>(file: string | null): Loadable<T> {
-  const [s, setS] = useState<Loadable<T>>({ state: 'loading' });
+  const [rev, setRev] = useState(0);
+  const [current, set] = useState<{ file: string | null; s: Loadable<T> }>({
+    file: null,
+    s: { state: 'loading' },
+  });
   useEffect(() => {
+    const refresh = () => setRev((n) => n + 1);
+    window.addEventListener('oz:refresh', refresh);
+    return () => window.removeEventListener('oz:refresh', refresh);
+  }, []);
+  useEffect(() => {
+    const setS = (s: Loadable<T>) => set({ file, s });
     let alive = true;
-    if (!file) { setS({ state: 'empty' }); return; }
-    setS({ state: 'loading' });
-    loadJson<T>(file).then((d) => { if (alive) setS(d == null ? { state: 'empty' } : { state: 'ready', data: d }); });
-    return () => { alive = false; };
-  }, [file]);
-  return s;
+    if (!file) {
+      setS({ state: 'empty' });
+      return;
+    }
+    // Yenilemede seçimleri ve filtreleri koru. Dosya değiştiğinde eski veri gösterilmez.
+    loadJson<T>(file).then((d) => {
+      if (alive) setS(d == null ? { state: 'empty' } : { state: 'ready', data: d });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [file, rev]);
+  return current.file === file ? current.s : { state: 'loading' };
 }
 
 export const useIndex = () => useJson<IndexFile>('index.json');
@@ -59,7 +83,7 @@ export function useDay(date: string | null | undefined): Loadable<DayFile> {
 
 export function statusSources(s: StatusFile | undefined): Source[] {
   if (!s) return [];
-  return Array.isArray(s) ? s : s.sources ?? [];
+  return Array.isArray(s) ? s : (s.sources ?? []);
 }
 
 export function useOnline(): boolean {
@@ -69,7 +93,10 @@ export function useOnline(): boolean {
     const down = () => setOn(false);
     window.addEventListener('online', up);
     window.addEventListener('offline', down);
-    return () => { window.removeEventListener('online', up); window.removeEventListener('offline', down); };
+    return () => {
+      window.removeEventListener('online', up);
+      window.removeEventListener('offline', down);
+    };
   }, []);
   return on;
 }

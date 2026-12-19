@@ -47,7 +47,7 @@ export default function Home() {
   const pos = dates.indexOf(shownDate);
   const older = pos >= 0 && pos < dates.length - 1 ? dates[pos + 1] : null;
   const newer = pos > 0 ? dates[pos - 1] : null;
-  const go = (d: string | null) => d && nav(d === latest ? '/' : `/gun/${d}`);
+  const go = (d: string | null) => d && nav(`/klasik/${d}`);
 
   return (
     <div>

@@ -15,8 +15,7 @@ export default function Scorecard() {
     <div>
       <h1 className="display text-[32px] font-bold leading-tight">Karne</h1>
       <p className="t-meta">Biten maçlarda OZBET Tercihlerinin sonuçları. Sanal kasa: her tercihe 1 birim. Terimler için <Link to="/rehber" className="text-accent underline underline-offset-2">Rehber</Link>.</p>
-      {bt.state === 'ready' && <HonestBox b={bt.data} />}
-      <ComboMarginBox />
+      <Link className="btn btn-ghost mt-3" to="/takip">Sanal kuponlarım</Link>
       {(sc.state === 'loading' || bt.state === 'loading') && <div className="mt-4"><Loading variant="page" /></div>}
       {sc.state === 'empty' && <div className="mt-4"><Empty /></div>}
       {sc.state === 'ready' && (() => {
@@ -38,11 +37,11 @@ export default function Scorecard() {
                 <b className="text-ink">Örneklem küçük ({d.overall.n} tahmin).</b> Bu sayıda sonuçta isabet ve ROI şansla kolayca yön değiştirir; sayıları bir eğilim olarak değil, ara durum olarak okuyun.
               </p>
             )}
-            <ForecastBox f={d.forecast} />
+            <details className="panel mt-4 p-4"><summary className="font-bold">Pazarlar ve tahmin ayrıntıları</summary><ForecastBox f={d.forecast} />
             <OddsBands rows={d.by_odds_band} />
             <ClvBox c={d.clv} />
 
-            <AllMarkets d={d} />
+            <AllMarkets d={d} /></details>
 
             {bank.length > 1 && (
               <Section title="Kasa eğrisi">
@@ -116,8 +115,10 @@ export default function Scorecard() {
         );
       })()}
 
+      <details className="panel p-4 mt-5"><summary className="font-bold">Geçmiş sezon testi ve oran marjı</summary>
+      {bt.state === 'ready' && <HonestBox b={bt.data} />}<ComboMarginBox/>
       {bt.state === 'ready' && <BacktestView b={bt.data} />}
-      {bt.state === 'ready' && <BacktestExtras b={bt.data} />}
+      {bt.state === 'ready' && <BacktestExtras b={bt.data} />}</details>
       <p className="mt-8 t-meta">Marketlerin ve sayıların nasıl okunacağı: <Link to="/rehber" className="text-accent underline underline-offset-2">Rehber</Link>.</p>
     </div>
   );

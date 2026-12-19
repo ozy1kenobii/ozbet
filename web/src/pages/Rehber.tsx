@@ -48,10 +48,16 @@ export default function Rehber() {
   return (
     <div className="max-w-3xl">
       <h1 className="display text-[32px] font-bold leading-tight">Rehber</h1>
-      <p className="t-meta">Marketler, sayıların anlamı, yöntem ve sorumlu oyun. Sorularınızın çoğu burada.</p>
+      <p className="t-meta">Bülten, kuponlar ve analiz yöntemleri.</p>
+      <div className="panel p-4 my-4 space-y-2">
+        <h2 className="h-section">Günlük kullanım</h2>
+        <p>Maç adına dokunarak özeti aç. Orana dokunarak kendi kuponunu oluştur. Yıldız, maçı Takibim bölümüne ekler.</p>
+        <p>Hazır kuponlar günlük bültenden hesaplanır. Oran eşiğini değiştirebilir, seçim gerekçelerini inceleyebilir ve maç başlamadan önce bir sanal kayıt oluşturabilirsin.</p>
+        <p>Takibim, seçili tarihte bu cihazda kaydedilen kuponları gösterir. Karne ise sistemin ayrı tahmin geçmişini gösterir. Tarayıcı verilerini silmek yerel kayıtları kaldırır.</p>
+      </div>
       <nav className="mt-3 flex flex-wrap gap-2 text-[14px]" aria-label="Rehber bölümleri">
         {[['yaklasim', 'Seçim yaklaşımı'], ['sayilar', 'Sayılar nasıl okunur'], ['yontem', 'Yöntem'], ['sozluk', 'Market sözlüğü'], ['sorumlu', 'Sorumlu oyun']].map(([id, t]) => (
-          <a key={id} href={`#${id}`} className="tap inline-flex items-center rounded-full border border-line px-3 text-muted hover:text-ink">{t}</a>
+          <a onClick={e=>{e.preventDefault();document.getElementById(id)?.scrollIntoView({block:'start'})}} key={id} href={`#${id}`} className="tap inline-flex items-center rounded-full border border-line px-3 text-muted hover:text-ink">{t}</a>
         ))}
       </nav>
 
