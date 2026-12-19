@@ -132,11 +132,25 @@ def attach(m: dict, f: Fixture, fd_fixtures: list[Fixture] | None) -> dict | Non
     if not odds:
         return None
     fx = find_fixture(f.kickoff, f.home, f.away, fd_fixtures)
-    if fx is None:
+    # Eski bültendeki EN1, football-data E0 için kullanılan ENG1 ile aynı lig.
+    aliases = {"EN1": "ENG1"}
+    if fx is None or (f.league_id and fx.league_id and
+                      aliases.get(f.league_id, f.league_id) != aliases.get(fx.league_id, fx.league_id)):
         return None
     blk = compute(odds, fx.extra.get("books"), fx.fetched_at)
     if not blk:
         return None
+    # MS için ayrı büroları karşılaştır. Avg ve Max bağımsız oy sayılmaz.
+    # Gecikme riski olan PS, bu karşılaştırmada ve yeni takip kararında yok.
+    comparison = {}
+    for book in ("BFE", "B365", "BW", "WH", "VC", "UNB", "LB"):
+        d = fx.extra["books"].get(book) or {}
+        group = [d.get(k) for k in GROUPS["1x2"]]
+        if (all(type(o) in (float, int) and o > 1 for o in group)
+                and MIN_BOOK_SUM <= sum(1 / o for o in group) <= MAX_BOOK_SUM):
+            comparison[book] = dict(zip(GROUPS["1x2"], (round(v, 4) for v in shin(group))))
+    if comparison:
+        blk["comparison"] = comparison
     m["sharp"] = blk
     if blk["best"] and FLAG not in m.setdefault("flags", []):
         m["flags"].append(FLAG)

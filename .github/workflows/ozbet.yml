@@ -81,9 +81,6 @@ jobs:
         if: github.event_name == 'schedule' && github.event.schedule != '0 3 * * 1' || github.event_name == 'workflow_dispatch'
         working-directory: pipeline
         env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-          FOOTBALL_DATA_ORG_KEY: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
           FLASHSCORE_FSIGN: ${{ vars.FLASHSCORE_FSIGN }}
           RUN_DATE: ${{ github.event.inputs.date }}
         run: |
@@ -100,6 +97,14 @@ jobs:
               done
             fi
           fi
+
+      - name: Ücretsiz MBS 1 laboratuvarı
+        if: (github.event_name == 'schedule' && github.event.schedule != '0 3 * * 1') || (github.event_name == 'workflow_dispatch' && !github.event.inputs.date)
+        working-directory: pipeline
+        run: |
+          python -m ozbet.lab
+          python -m ozbet.context_run
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 python -m ozbet.pro
 
       - name: Backtest
         if: github.event.schedule == '0 3 * * 1' || github.event.inputs.backtest == 'true'

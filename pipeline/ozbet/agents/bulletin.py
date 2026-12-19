@@ -59,6 +59,10 @@ def league_for(raw: str) -> str | None:
 
 
 def same_match(a: Fixture, b: Fixture) -> bool:
+    if a.league_id and b.league_id and a.league_id != b.league_id:
+        return False
+    if a.code and b.code and a.code != b.code and a.source == b.source:
+        return False
     if abs(a.kickoff - b.kickoff) > timedelta(hours=3):
         return False
     return similar(a.home, b.home) and similar(a.away, b.away)
@@ -70,11 +74,24 @@ def merge(primary: list[Fixture], *others: list[Fixture]) -> list[Fixture]:
     out = list(primary)
     for lst in others:
         for f in lst:
-            hit = next((m for m in out if same_match(m, f)), None)
+            candidates = [m for m in out if same_match(m, f)]
+            if len(candidates) > 1:
+                for candidate in candidates:
+                    candidate.extra["identity_conflict"] = True
+                continue
+            hit = candidates[0] if candidates else None
             if hit is None:
                 if f.league_id:
                     out.append(f)
                 continue
+            if hit.kickoff != f.kickoff and (hit.mbs==1 or f.mbs==1):
+                hit.extra["identity_conflict"] = True
+                continue
+            if hit.result and f.result and hit.result.get("ft") != f.result.get("ft"):
+                hit.extra["score_conflict"] = True
+                continue
+            if hit.mbs and f.mbs and hit.mbs != f.mbs:
+                hit.extra["identity_conflict"] = True
             hit.league_id = hit.league_id or f.league_id
             added = [k for k in f.odds if k not in hit.odds]
             for k in added:

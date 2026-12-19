@@ -1,3 +1,4 @@
+import { useClock } from '../lib/clock';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { statusSources, useDay, useIndex, useStatus } from '../lib/data';
@@ -71,6 +72,8 @@ export default function Home() {
         </button>
       </div>
 
+      {shownDate && <Link to={'/pro/'+shownDate} className="panel flex items-center justify-between mt-3 px-4 py-3 text-accent font-semibold">REV12 · Maç laboratuvarı <span aria-hidden="true">→</span></Link>}
+      {shownDate && <Link to={'/lab/'+shownDate} className="panel flex items-center justify-between mt-3 px-4 py-3 text-accent font-semibold">MBS 1 · Simülasyon laboratuvarı <span aria-hidden="true">→</span></Link>}
       {day.state === 'loading' && <div className="mt-4"><Loading /></div>}
       {day.state === 'empty' && <div className="mt-4"><Empty /></div>}
       {day.state === 'ready' && <DayView day={day.data} />}
@@ -107,7 +110,7 @@ function DayView({ day }: { day: DayFile }) {
   const [view, setViewState] = useState<View>(loadView);
   const setView = (v: View) => { setViewState(v); writeLS(VIEW_KEY, v); };
   const upd = (n: Filters) => { setF(n); writeLS(FILTER_KEY, n); };
-  const now = Date.now();
+  const now = useClock();
 
   const allMatches = useMemo(() => (Array.isArray(day.matches) ? day.matches : []), [day]);
   const nAnalyzed = useMemo(() => allMatches.filter(isAnalyzed).length, [allMatches]);

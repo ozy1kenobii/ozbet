@@ -15,6 +15,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from . import config, health, validate
+from .agents import singles
 from .markets import all_labels, all_probs
 from .markets import categories as market_categories
 from .model import market_lambda
@@ -267,6 +268,8 @@ def main(argv=None):
         if elo_table:
             break
 
+    # Çelişkileri, eğitim için yapılan tekilleştirmeden önce gör.
+    score_index = singles.history_index(hist) if today == now.date() else {}
     hist = {lid: validate.clean_history(rows, vrep) for lid, rows in hist.items()}
     try:
         odds_pool = odds_analysis.Pool(hist)
@@ -329,8 +332,8 @@ def main(argv=None):
         hist_results.update(got)
     ahead = today > now.date()   # ileri tarihli bülten: karne/sağlık/son gün dosyasına dokunma
     try:
-        if not ahead:
-            _grade_past(data, today, hist_results)
+        if today == now.date():
+            _grade_past(data, today, hist_results, score_index, now)
     except Exception as e:  # noqa: BLE001
         log.warning("Karne puanlama hatası: %s", e)
     rows = scorecard.load_history(data)
@@ -362,6 +365,9 @@ def main(argv=None):
                 "kickoff": f.kickoff.isoformat(), "home": {"name": f.home}, "away": {"name": f.away},
                 "status": f.status, "result": f.result, "flags": [], "provenance": {},
             }
+            for flag in ("score_conflict", "identity_conflict"):
+                if f.extra.get(flag):
+                    m[flag] = True
             m["provenance"]["fixture"] = {"source": f.source, "t": f.fetched_at}
             # oranlar + oran geçmişi
             if f.odds:
@@ -370,7 +376,8 @@ def main(argv=None):
                 m["provenance"]["odds"] = {"source": ", ".join(srcs), "t": f.fetched_at}
                 h = snaps.setdefault(mid, [])
                 snap = {"t": now_iso(), **{k: m["odds"][k] for k in ("1", "X", "2", "O2.5", "U2.5") if k in m["odds"]}}
-                if not h or any(h[-1].get(k) != v for k, v in snap.items() if k != "t"):
+                if (not f.result and f.status == "scheduled" and datetime.fromisoformat(snap["t"]) < f.kickoff
+                        and (not h or any(h[-1].get(k) != v for k, v in snap.items() if k != "t"))):
                     h.append(snap)
                 m["odds_history"] = h
             else:
@@ -433,7 +440,9 @@ def main(argv=None):
             if elo:
                 m["elo"] = {k: elo[k] for k in ("home", "away", "source", "date")}
             if f.extra.get("referee"):
+                from .model.scenario12 import referee_history
                 m["referee"] = f.extra["referee"]
+                m["ref_fouls"] = referee_history(hist.get(f.league_id, []), m["referee"], today)
                 if f.extra.get("referee_source"):
                     m["provenance"]["referee"] = {"source": f.extra["referee_source"], "t": f.fetched_at}
             # model
@@ -503,6 +512,15 @@ def main(argv=None):
             log.warning("Maç %s - %s işlenemedi: %s", f.home, f.away, e)
             bad_matches.append(f"{f.home} - {f.away}: {type(e).__name__}")
 
+    # Maç başladıysa önceki tahmini, notu ve fiyatı koru. Yeni belgeden yalnız durum ve sonuç.
+    observed = datetime.now(config.TZ)
+    for i, m in enumerate(matches):
+        old = prev.get(m["id"])
+        if old and (m.get("result") or m["status"] != "scheduled" or
+                    min(datetime.fromisoformat(x["kickoff"]) for x in (m, old)) <= observed):
+            matches[i] = singles.freeze_started(old, m)
+        elif not old and (m["status"] != "scheduled" or datetime.fromisoformat(m["kickoff"]) <= observed):
+            m.update(pick=None, pick_note="Pas · İlk kayıt maç öncesine ait değil", forecast=None, comment=None)
     try:
         board.items["sharp_edge"] = sharp_edge.status(matches)
     except Exception as e:  # noqa: BLE001
@@ -510,7 +528,7 @@ def main(argv=None):
     # iddaa oran arşivi: yalnız bu çalıştırmada kaynaktan gelen maçlar (açılış bir kez, kapanış ko öncesi)
     arch_info = None
     try:
-        arch_info = _update_iddaa_archive(data, today, now, matches, hist, hist_results)
+        arch_info = _update_iddaa_archive(data, today, observed, matches, hist, hist_results)
     except Exception as e:  # noqa: BLE001
         log.warning("iddaa arşivi güncellenemedi: %s", e)
     # Önceki çalıştırmada olup bu sefer kaynaktan düşen maçları koru (kaynak geçici çöktüyse)
@@ -533,13 +551,22 @@ def main(argv=None):
                 except Exception as e:  # noqa: BLE001
                     log.info("Taşınan maç yeniden değerlendirilemedi %s: %s", mid, e)
                     pm["pick"] = None
-            if not pm.get("forecast"):
+            if not started and not pm.get("forecast"):
                 try:
                     pm["forecast"] = forecast.build(pm)
                 except Exception as e:  # noqa: BLE001
                     log.info("Taşınan maç tahmini %s: %s", mid, e)
             matches.append(pm)
+    singles.flag_duplicates(matches)
     matches = validate.dedupe_matches(matches, vrep)
+    for m in matches:
+        if m.get("identity_conflict") or m.get("score_conflict"):
+            m.update(pick=None, pick_note="Pas · Maç kimliği veya skor çelişkili", comment=None)
+    if not args.offline and today >= now.date():
+        book = singles.read_book(data, today)
+        updated = singles.capture(matches, book, datetime.now(config.TZ))
+        if updated != book:
+            _write(data / "singles" / f"{today}.json", updated)
     matches.sort(key=lambda m: (m["league_priority"], m["kickoff"], m["home"]["name"]))
     quality = _quality(prio, models, matches, unknown_leagues=sorted(
         {f.league_name_raw for f in today_fx if not f.league_id and f.league_name_raw}), cross=cross,
@@ -585,6 +612,8 @@ def main(argv=None):
     if ahead:
         log.info("İleri tarih (%s): yalnız gün dosyası ve indeks yazıldı", today)
         return
+    if today == now.date():
+        _write(data / "singles.json", singles.report(data, today))
     _write(data / "scorecard.json", card)
     try:
         hsum = health.update(data / "health.json", now_iso(), doc["run_label"], board.as_list(), quality)
@@ -601,7 +630,7 @@ def main(argv=None):
 
 def _update_iddaa_archive(data: Path, today: date, now: datetime, matches: list[dict], hist: dict,
                           hist_results: dict) -> dict:
-    """Arşive birleştir, son 7 günün sonuçlarını doldur, manifesti yaz; sonuçlu satır ≥30 ise iddaa eşleşmesi."""
+    """Arşive birleştir, son 45 günün sonuçlarını doldur, manifesti yaz; sonuçlu satır ≥30 ise iddaa eşleşmesi."""
     iddaa_archive.update(data, matches, {}, now)
     by_src: dict[str, dict[str, list[dict]]] = {}
     for lid, rows in hist.items():
@@ -667,32 +696,42 @@ def _quality(prio, models, matches, unknown_leagues, cross, validation) -> dict:
     }
 
 
-def _grade_past(data: Path, today: date, results_by_key: dict):
-    """Son 10 günün dosyalarını puanlar ve history/ altına yazar."""
-    for k in range(1, 11):
+def _grade_past(data: Path, today: date, results_by_key: dict, score_index, now):
+    """Tek maçları 45 gün, eski karneyi 10 gün izle. Güncellenmeyen arşivi yeniden yazma."""
+    for k in range(1, 46):
         d = today - timedelta(days=k)
         p = data / f"{d.isoformat()}.json"
         doc = _read(p)
         if not doc:
             continue
         res = {}
+        changed = False
         for m in doc.get("matches", []):
-            if m.get("result"):
+            if m.get("mbs") == 1:
+                before = (m.get("result"), m.get("score_conflict"))
+                singles.reconcile(m, score_index, now)
+                changed |= before != (m.get("result"), m.get("score_conflict"))
+                continue
+            if k > 10 or m.get("result"):
                 continue
             r = registry.lookup_result(results_by_key, m["kickoff"], m["home"]["name"], m["away"]["name"])
             if r:
                 res[m["id"]] = r
+        if k > 10 and not changed:
+            continue
         graded = scorecard.grade_day(doc, res)
-        _write(p, doc)
-        if graded:
+        if changed or res:
+            _write(p, doc)
+        if graded or changed:
             _write(data / "history" / f"{d.isoformat()}.json", {"date": d.isoformat(), "rows": graded})
 
 
 def _offline_get(orig):
     def get(url, **kw):
-        kw["ttl"] = 10 ** 9
-        kw["check_robots"] = False
-        return orig(url, **kw)
+        hit = orig.__self__.cached(url, params=kw.get("params"), max_age=10**9, validate=kw.get("validate"))
+        if not hit:
+            raise FileNotFoundError("Çevrimdışı modda önbellek kaydı yok")
+        return hit[0]
     return get
 
 

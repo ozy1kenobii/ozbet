@@ -101,10 +101,20 @@ def test_full_run(tmp_path, monkeypatch):
     from ozbet import run
     from ozbet.sources import football_data, registry
 
+    # Gerçek sistem saatini geçmiş bir test fikstürüyle karşılaştırma.
+    class Clock(dt.datetime):
+        current = dt.datetime(2026, 11, 5, 10, tzinfo=config.TZ)
+
+        @classmethod
+        def now(cls, tz=None):
+            return cls.current.astimezone(tz) if tz else cls.current.replace(tzinfo=None)
+
+    monkeypatch.setattr(run, "datetime", Clock)
+    monkeypatch.setattr(run, "now_iso", lambda: Clock.current.isoformat())
     tr = synth_history(TR_TEAMS, 1)
     monkeypatch.setattr(football_data, "history", lambda c, code, s: tr if code == "T1" else [])
     monkeypatch.setattr(football_data, "fixtures", lambda c, d: [])
-    nes = registry.Src("nesine", "Nesine", fixtures=lambda c, d: nesine.parse(NESINE_DOC, d, "t"))
+    nes = registry.Src("nesine", "Nesine", fixtures=lambda c, d: nesine.parse(NESINE_DOC, d, Clock.current.isoformat()))
 
     def boom(*a, **k):
         raise ConnectionError("engellendi")
@@ -159,6 +169,7 @@ def test_full_run(tmp_path, monkeypatch):
     tr.append({**tr[0], "date": TODAY, "home": "Galatasaray", "away": "Fenerbahce", "hg": 2, "ag": 1})
     NESINE_DOC_BACKUP = json.loads(json.dumps(NESINE_DOC))
     NESINE_DOC["sg"]["EA"] = []
+    Clock.current += dt.timedelta(days=1)
     run.main(["--date", "2026-11-06", "--no-llm"])
     hist = json.loads((tmp_path / "history" / "2026-11-05.json").read_text())
     assert any(r["score"] == "2-1" for r in hist["rows"])

@@ -33,6 +33,9 @@ def grade_day(day_doc: dict, results: dict[str, dict]) -> list[dict]:
     """results: match_id → {"ft":[h,a], "ht":[h,a]}. Gün dokümanındaki maçlara sonucu yazar ve puanlanmış satırları döndürür."""
     graded = []
     for m in day_doc.get("matches", []):
+        if m.get("identity_conflict") or m.get("score_conflict") or m.get("status") in {
+                "void", "postponed", "cancelled", "canceled", "abandoned"}:
+            continue
         res = m.get("result") or results.get(m["id"])
         if res and res.get("ft"):
             m["result"] = res

@@ -173,6 +173,8 @@ function Detail({ m, date, cats, table }: { m: Match; date: string; cats?: Marke
       </div>
 
       {/* ÖZET */}
+      {m.mbs===1 && <Link className="btn btn-ghost w-full text-accent" to={'/pro/'+date+'/'+encodeURIComponent(m.id)}>REV12 ile incele →</Link>}
+      {m.mbs===1 && <Link className="btn btn-ghost w-full text-accent" to={'/lab/'+date+'/'+encodeURIComponent(m.id)}>Simülasyon ve veri kontrolü →</Link>}
       <section id="ozet" className="scroll-mt-32" aria-label="Özet">
         <ForecastPanel m={m} />
         <PickBox m={m} />

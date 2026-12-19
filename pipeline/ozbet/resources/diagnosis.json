@@ -1,0 +1,88 @@
+{
+  "all": {
+    "n": 265,
+    "observed": 84,
+    "expected": 67.25,
+    "top": 0
+  },
+  "groups": {
+    "BEL1": {
+      "n": 7,
+      "observed": 3,
+      "expected": 1.81,
+      "top": 0
+    },
+    "ENG1": {
+      "n": 23,
+      "observed": 10,
+      "expected": 5.92,
+      "top": 0
+    },
+    "ENG2": {
+      "n": 39,
+      "observed": 14,
+      "expected": 10.27,
+      "top": 0
+    },
+    "ESP1": {
+      "n": 28,
+      "observed": 9,
+      "expected": 6.74,
+      "top": 0
+    },
+    "ESP2": {
+      "n": 23,
+      "observed": 8,
+      "expected": 6.32,
+      "top": 0
+    },
+    "FRA1": {
+      "n": 19,
+      "observed": 4,
+      "expected": 4.7,
+      "top": 0
+    },
+    "GER1": {
+      "n": 12,
+      "observed": 4,
+      "expected": 2.92,
+      "top": 0
+    },
+    "GER2": {
+      "n": 12,
+      "observed": 3,
+      "expected": 3.15,
+      "top": 0
+    },
+    "ITA1": {
+      "n": 23,
+      "observed": 6,
+      "expected": 5.47,
+      "top": 0
+    },
+    "ITA2": {
+      "n": 24,
+      "observed": 9,
+      "expected": 6.79,
+      "top": 0
+    },
+    "NED1": {
+      "n": 15,
+      "observed": 3,
+      "expected": 3.33,
+      "top": 0
+    },
+    "POR1": {
+      "n": 13,
+      "observed": 5,
+      "expected": 3.25,
+      "top": 0
+    },
+    "TR1": {
+      "n": 27,
+      "observed": 6,
+      "expected": 6.58,
+      "top": 0
+    }
+  }
+}

@@ -182,10 +182,11 @@ ELO_DEFAULT_TOTAL = 2.6    # lig modeli olmayan iki takım için varsayılan top
 # Birikimli sonuç arşivi (data/archive/results-{LIG}.json): tek başına modele girmesi için gereken en az maç
 ARCHIVE_MIN_MATCHES = 60
 
-LLM_API_KEY = os.environ.get("LLM_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
+# Ücretsiz çalışma. Depoda eskiden kalmış anahtarlar otomatik kullanılmaz.
+LLM_API_KEY = None
 LLM_MODEL = os.environ.get("LLM_MODEL", "claude-haiku-4-5")
-API_FOOTBALL_KEY = os.environ.get("API_FOOTBALL_KEY")
-FOOTBALL_DATA_ORG_KEY = os.environ.get("FOOTBALL_DATA_ORG_KEY")
+API_FOOTBALL_KEY = None
+FOOTBALL_DATA_ORG_KEY = None
 
 
 def season_codes(today) -> list[str]:

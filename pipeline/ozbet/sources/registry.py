@@ -83,8 +83,7 @@ if not SOCCERSTATS_ON:
                   _SOCCERSTATS_OFF + " 1. Lig geçmişi TFF'den geliyor.")]
 if not config.API_FOOTBALL_KEY:
     DISABLED.append(("api_football", "API-Football (yedek, anahtar gerekir)",
-                     "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel yedek). GitHub → Settings → Secrets and "
-                     "variables → Actions altında bu adla secret eklenirse açılır."))
+                     "Ücretsiz modda API_FOOTBALL_KEY kullanılmaz."))
 ELO_SOURCES = [Src("clubelo", "ClubElo (kulüp Elo puanları, lig-arası düzeltme)", elo=clubelo.ratings)]
 # football-data.co.uk'ta geçmişi olmayan ve soccerstats sonuç sayfasından okunan ligler (yalnız kaynak açıksa)
 SOCCERSTATS_HISTORY = {"TR2": "turkey2"} if SOCCERSTATS_ON else {}
@@ -134,7 +133,7 @@ def extra_history(client, board, today, data_dir=None) -> dict:
     else:
         got = None
         board.skip("api_football_history", "API-Football geçmiş (1. Lig vb., anahtar gerekir)",
-                   "Kapalı: API_FOOTBALL_KEY tanımlı değil (opsiyonel; GitHub Actions secret'ı eklenirse açılır).")
+                   "Ücretsiz modda API_FOOTBALL_KEY kullanılmaz.")
     for lid, rows in (got or {}).items():
         cands.setdefault(lid, []).append(("api-football", rows))
     return {lid: max(lst, key=lambda x: len(x[1]))[1] for lid, lst in cands.items()}

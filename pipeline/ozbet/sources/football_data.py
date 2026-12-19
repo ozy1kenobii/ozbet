@@ -57,7 +57,8 @@ def _odds_from_row(r, closing: bool = False) -> dict[str, float]:
 
 # fixtures.csv bahisçi önekleri: 1X2 kolonları {önek}H/D/A; 2.5 Alt/Üst ve Asya handikapı için Pinnacle öneki
 # "PS" değil "P"dir (P>2.5, PAHH). Dosyadan dosyaya kolonlar değişir (2026-27'de PS* yok) → hepsi opsiyonel.
-BOOKS = {"PS": "P", "BFE": "BFE", "Avg": "Avg", "Max": "Max", "B365": "B365"}
+BOOKS = {"PS": "P", "BFE": "BFE", "Avg": "Avg", "Max": "Max", "B365": "B365",
+         "BW": "BW", "WH": "WH", "VC": "VC", "UNB": "UNB", "LB": "LB"}
 
 
 def _odd(r, col) -> float | None:
@@ -119,6 +120,7 @@ def history(client: PoliteClient, fd_code: str, seasons: list[str]) -> list[dict
                 "hs": _num(r.get("HS")), "as": _num(r.get("AS")),
                 "hst": _num(r.get("HST")), "ast": _num(r.get("AST")),
                 "hc": _num(r.get("HC")), "ac": _num(r.get("AC")),
+                "hf": _num(r.get("HF")), "af": _num(r.get("AF")),
                 "hy": _num(r.get("HY")), "ay": _num(r.get("AY")),
                 "referee": (str(r.get("Referee")).strip() if isinstance(r.get("Referee"), str) else None),
                 "hr": _num(r.get("HR")), "ar": _num(r.get("AR")),

@@ -5,6 +5,8 @@ import { useTheme } from './lib/theme';
 import { useOnline } from './lib/data';
 import { useCoupon } from './lib/coupon';
 
+const Pro = lazy(() => import('./pages/Pro'));
+const Lab = lazy(() => import('./pages/Lab'));
 const Home = lazy(() => import('./pages/Home'));
 const MatchDetail = lazy(() => import('./pages/MatchDetail'));
 const Coupon = lazy(() => import('./pages/Coupon'));
@@ -81,6 +83,8 @@ export default function App() {
             <Route path="/gun/:date" element={<Home />} />
             <Route path="/mac/:date/:id" element={<MatchDetail />} />
             <Route path="/kupon" element={<Coupon />} />
+            <Route path="/pro/:date/:id?" element={<Pro />} />
+            <Route path="/lab/:date/:id?" element={<Lab />} />
             <Route path="/karne" element={<Scorecard />} />
             <Route path="/kaynaklar" element={<Sources />} />
             <Route path="/rehber" element={<Rehber />} />

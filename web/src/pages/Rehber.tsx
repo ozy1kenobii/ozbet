@@ -100,7 +100,7 @@ export default function Rehber() {
           <p><b>Dixon-Coles modeli:</b> her takımın hücum ve savunma gücü geçmiş maçlardan tahmin edilir; düşük skorlu sonuçlar için düzeltme uygulanır.</p>
           <p><b>Şut tabanlı güç (%40):</b> takım gücünün %40’ı attığı/yediği şutlardan, %60’ı gollerden gelir. Şutlar golden daha az şansa bağlıdır.</p>
           <p><b>10.000 simülasyon:</b> her maç 10.000 kez simüle edilir; bütün marketlerin olasılıkları bu simülasyonlardan çıkar.</p>
-          <p><b>Piyasa harmanı (%25 model):</b> yayımlanan olasılık %25 model, %75 marjsız piyasa olasılığıdır. Backtest, bu karışımın tek başına modelden daha isabetli olduğunu gösterdi.</p>
+          <p><b>Maç sonucu modeli</b> · Tam oran ve lig modeli varsa piyasa olasılığına logit ölçeğinde %15 model katkısı uygulanır. Yukarı yönlü farklar sınırlanır ve üç sonuç yeniden dengelenir. Araştırma simülasyonu bu tahmini değiştirmez.</p>
           <p><b>Backtest sonucu:</b> {s && s.model_brier != null && s.market_brier != null
             ? <>{s.n.toLocaleString('tr-TR')} maçta model Brier {num(s.model_brier, 3)}, piyasa {num(s.market_brier, 3)} (düşük olan daha iyi).{s.roi_value_bets != null && <> “Değerli” bahislerin getirisi %{num(s.roi_value_bets * 100, 1)}.</>}</>
             : 'geçmiş sezonlarda model ile piyasa kapanış oranları karşılaştırıldı.'}</p>

@@ -1,0 +1,677 @@
+{
+ "train": 63087,
+ "warm": 3422,
+ "archive": 78265,
+ "extra": 2704,
+ "errors": {},
+ "weights": {
+  "Lig": 0.001315,
+  "Elo": 0.094482,
+  "Bayes": 0.096997,
+  "Ev / deplasman": 0.012682,
+  "İki değişkenli": 0.098135,
+  "Dixon-Coles": 0.099748,
+  "Rakip gücü": 0.025186,
+  "Beraberlik": 0.094018,
+  "Lojistik": 0.163611,
+  "XGBoost": 0.155709,
+  "CatBoost": 0.158116
+ },
+ "results": {
+  "Lig": {
+   "n": 11756,
+   "hit": 5104,
+   "brier": 0.650801,
+   "loss": 1.075414,
+   "draw": 0.26364,
+   "actual": 0.26123,
+   "drawTop": 0
+  },
+  "Elo": {
+   "n": 11756,
+   "hit": 5753,
+   "brier": 0.614752,
+   "loss": 1.025438,
+   "draw": 0.25391,
+   "actual": 0.26123,
+   "drawTop": 1
+  },
+  "Bayes": {
+   "n": 11756,
+   "hit": 5730,
+   "brier": 0.614251,
+   "loss": 1.024474,
+   "draw": 0.24728,
+   "actual": 0.26123,
+   "drawTop": 17
+  },
+  "Ev / deplasman": {
+   "n": 11756,
+   "hit": 5532,
+   "brier": 0.630823,
+   "loss": 1.047819,
+   "draw": 0.24201,
+   "actual": 0.26123,
+   "drawTop": 6
+  },
+  "İki değişkenli": {
+   "n": 11756,
+   "hit": 5721,
+   "brier": 0.614225,
+   "loss": 1.024293,
+   "draw": 0.26121,
+   "actual": 0.26123,
+   "drawTop": 128
+  },
+  "Dixon-Coles": {
+   "n": 11756,
+   "hit": 5733,
+   "brier": 0.614042,
+   "loss": 1.023947,
+   "draw": 0.26427,
+   "actual": 0.26123,
+   "drawTop": 80
+  },
+  "Rakip gücü": {
+   "n": 11756,
+   "hit": 5571,
+   "brier": 0.626814,
+   "loss": 1.043591,
+   "draw": 0.23371,
+   "actual": 0.26123,
+   "drawTop": 11
+  },
+  "Beraberlik": {
+   "n": 11756,
+   "hit": 5733,
+   "brier": 0.614554,
+   "loss": 1.02487,
+   "draw": 0.25511,
+   "actual": 0.26123,
+   "drawTop": 16
+  },
+  "Lojistik": {
+   "n": 11756,
+   "hit": 5835,
+   "brier": 0.609789,
+   "loss": 1.017835,
+   "draw": 0.26125,
+   "actual": 0.26123,
+   "drawTop": 9
+  },
+  "XGBoost": {
+   "n": 11756,
+   "hit": 5811,
+   "brier": 0.61012,
+   "loss": 1.018288,
+   "draw": 0.26253,
+   "actual": 0.26123,
+   "drawTop": 16
+  },
+  "CatBoost": {
+   "n": 11756,
+   "hit": 5809,
+   "brier": 0.610136,
+   "loss": 1.018181,
+   "draw": 0.26141,
+   "actual": 0.26123,
+   "drawTop": 0
+  },
+  "Birleşik": {
+   "n": 11756,
+   "hit": 5815,
+   "brier": 0.610144,
+   "loss": 1.018299,
+   "draw": 0.25831,
+   "actual": 0.26123,
+   "drawTop": 1
+  }
+ },
+ "groups": {
+  "league": {
+   "AUT1": {
+    "n": 389,
+    "hit": 184,
+    "brier": 0.62721,
+    "loss": 1.042864,
+    "draw": 0.25794,
+    "actual": 0.25707,
+    "drawTop": 0
+   },
+   "AUT2": {
+    "n": 336,
+    "hit": 162,
+    "brier": 0.6273,
+    "loss": 1.042676,
+    "draw": 0.25125,
+    "actual": 0.24107,
+    "drawTop": 0
+   },
+   "BEL1": {
+    "n": 417,
+    "hit": 207,
+    "brier": 0.612485,
+    "loss": 1.021805,
+    "draw": 0.25622,
+    "actual": 0.28297,
+    "drawTop": 0
+   },
+   "ENG1": {
+    "n": 760,
+    "hit": 386,
+    "brier": 0.604223,
+    "loss": 1.009145,
+    "draw": 0.23935,
+    "actual": 0.25921,
+    "drawTop": 0
+   },
+   "ENG2": {
+    "n": 1114,
+    "hit": 517,
+    "brier": 0.632941,
+    "loss": 1.04924,
+    "draw": 0.27239,
+    "actual": 0.27379,
+    "drawTop": 0
+   },
+   "ENG3": {
+    "n": 823,
+    "hit": 417,
+    "brier": 0.615871,
+    "loss": 1.025994,
+    "draw": 0.2657,
+    "actual": 0.22722,
+    "drawTop": 0
+   },
+   "ENG4": {
+    "n": 828,
+    "hit": 366,
+    "brier": 0.642694,
+    "loss": 1.064522,
+    "draw": 0.27665,
+    "actual": 0.28019,
+    "drawTop": 0
+   },
+   "ESP1": {
+    "n": 760,
+    "hit": 402,
+    "brier": 0.581451,
+    "loss": 0.979845,
+    "draw": 0.25347,
+    "actual": 0.25,
+    "drawTop": 0
+   },
+   "ESP2": {
+    "n": 584,
+    "hit": 260,
+    "brier": 0.633074,
+    "loss": 1.05125,
+    "draw": 0.28334,
+    "actual": 0.28425,
+    "drawTop": 0
+   },
+   "FRA1": {
+    "n": 611,
+    "hit": 326,
+    "brier": 0.58846,
+    "loss": 0.987635,
+    "draw": 0.23762,
+    "actual": 0.22259,
+    "drawTop": 0
+   },
+   "FRA2": {
+    "n": 422,
+    "hit": 203,
+    "brier": 0.632703,
+    "loss": 1.051283,
+    "draw": 0.28115,
+    "actual": 0.25118,
+    "drawTop": 0
+   },
+   "GER1": {
+    "n": 612,
+    "hit": 316,
+    "brier": 0.59806,
+    "loss": 1.003094,
+    "draw": 0.23174,
+    "actual": 0.24837,
+    "drawTop": 0
+   },
+   "GER2": {
+    "n": 405,
+    "hit": 179,
+    "brier": 0.642032,
+    "loss": 1.063379,
+    "draw": 0.24845,
+    "actual": 0.25926,
+    "drawTop": 0
+   },
+   "GRE1": {
+    "n": 298,
+    "hit": 149,
+    "brier": 0.60661,
+    "loss": 1.014237,
+    "draw": 0.27418,
+    "actual": 0.22483,
+    "drawTop": 0
+   },
+   "ITA1": {
+    "n": 750,
+    "hit": 388,
+    "brier": 0.592517,
+    "loss": 0.990971,
+    "draw": 0.2627,
+    "actual": 0.276,
+    "drawTop": 0
+   },
+   "ITA2": {
+    "n": 696,
+    "hit": 311,
+    "brier": 0.638057,
+    "loss": 1.05759,
+    "draw": 0.2905,
+    "actual": 0.32759,
+    "drawTop": 1
+   },
+   "NED1": {
+    "n": 611,
+    "hit": 318,
+    "brier": 0.583131,
+    "loss": 0.980248,
+    "draw": 0.2281,
+    "actual": 0.25696,
+    "drawTop": 0
+   },
+   "POR1": {
+    "n": 612,
+    "hit": 338,
+    "brier": 0.557077,
+    "loss": 0.940949,
+    "draw": 0.24127,
+    "actual": 0.26144,
+    "drawTop": 0
+   },
+   "SCO1": {
+    "n": 291,
+    "hit": 152,
+    "brier": 0.598126,
+    "loss": 1.002632,
+    "draw": 0.24081,
+    "actual": 0.24055,
+    "drawTop": 0
+   },
+   "TR1": {
+    "n": 437,
+    "hit": 234,
+    "brier": 0.582696,
+    "loss": 0.981754,
+    "draw": 0.25066,
+    "actual": 0.24485,
+    "drawTop": 0
+   }
+  },
+  "season": {
+   "2024/25": {
+    "n": 7016,
+    "hit": 3475,
+    "brier": 0.610687,
+    "loss": 1.018913,
+    "draw": 0.25872,
+    "actual": 0.25998,
+    "drawTop": 0
+   },
+   "2025/26": {
+    "n": 4740,
+    "hit": 2340,
+    "brier": 0.60934,
+    "loss": 1.017392,
+    "draw": 0.25769,
+    "actual": 0.26308,
+    "drawTop": 1
+   }
+  }
+ },
+ "drawBins": [
+  {
+   "lo": 0.0,
+   "n": 16,
+   "mean": 0.0944,
+   "actual": 0.0625
+  },
+  {
+   "lo": 0.1,
+   "n": 901,
+   "mean": 0.1707,
+   "actual": 0.1521
+  },
+  {
+   "lo": 0.2,
+   "n": 9913,
+   "mean": 0.2618,
+   "actual": 0.2693
+  },
+  {
+   "lo": 0.3,
+   "n": 926,
+   "mean": 0.3092,
+   "actual": 0.284
+  }
+ ],
+ "failureBins": [
+  {
+   "lo": 0.1,
+   "n": 87,
+   "mean": 0.1703,
+   "actual": 0.1954
+  },
+  {
+   "lo": 0.2,
+   "n": 430,
+   "mean": 0.2598,
+   "actual": 0.1791
+  },
+  {
+   "lo": 0.3,
+   "n": 1122,
+   "mean": 0.3576,
+   "actual": 0.3387
+  },
+  {
+   "lo": 0.4,
+   "n": 2492,
+   "mean": 0.4577,
+   "actual": 0.4466
+  },
+  {
+   "lo": 0.5,
+   "n": 5060,
+   "mean": 0.5544,
+   "actual": 0.5492
+  },
+  {
+   "lo": 0.6,
+   "n": 2565,
+   "mean": 0.6217,
+   "actual": 0.614
+  }
+ ],
+ "misses": {
+  "1 → X": 2190,
+  "1 → 2": 2003,
+  "X → 1": 0,
+  "X → 2": 1,
+  "2 → 1": 866,
+  "2 → X": 881
+ },
+ "delta": [
+  -0.04437,
+  -0.03709
+ ],
+ "version": "12.0",
+ "created": "2026-12-19T16:24:57+03:00",
+ "days": {
+  "2026-12-19": 49,
+  "2026-12-20": 28
+ },
+ "health": [
+  {
+   "file": "xg.csv",
+   "source": "XG Mind",
+   "n": 14773,
+   "last": "2026-11-18"
+  },
+  {
+   "file": "ucl.json",
+   "source": "OpenLigaDB",
+   "n": 108,
+   "last": "2026-12-09"
+  },
+  {
+   "file": "uel2026.json",
+   "source": "OpenLigaDB",
+   "n": 107,
+   "last": "2026-12-10"
+  },
+  {
+   "file": "uecl2026.json",
+   "source": "OpenLigaDB",
+   "n": 108,
+   "last": "2026-12-17"
+  },
+  {
+   "file": "dfb.json",
+   "source": "OpenLigaDB",
+   "n": 56,
+   "last": "2026-12-02"
+  },
+  {
+   "file": "bl1.json",
+   "source": "OpenLigaDB",
+   "n": 118,
+   "last": "2026-12-18"
+  },
+  {
+   "file": "bl2.json",
+   "source": "OpenLigaDB",
+   "n": 137,
+   "last": "2026-12-18"
+  },
+  {
+   "file": "2025tr.1.json",
+   "source": "OpenFootball",
+   "n": 99,
+   "last": "2025-11-03"
+  },
+  {
+   "file": "2026en.1.json",
+   "source": "OpenFootball",
+   "n": 50,
+   "last": "2026-09-20"
+  },
+  {
+   "file": "2025en.1.json",
+   "source": "OpenFootball",
+   "n": 380,
+   "last": "2026-05-24"
+  },
+  {
+   "file": "2026en.2.json",
+   "source": "OpenFootball",
+   "n": 95,
+   "last": "2026-09-20"
+  },
+  {
+   "file": "2025en.2.json",
+   "source": "OpenFootball",
+   "n": 557,
+   "last": "2026-05-23"
+  },
+  {
+   "file": "2026de.1.json",
+   "source": "OpenFootball",
+   "n": 36,
+   "last": "2026-09-20"
+  },
+  {
+   "file": "2025de.1.json",
+   "source": "OpenFootball",
+   "n": 306,
+   "last": "2026-05-16"
+  },
+  {
+   "file": "2026fr.1.json",
+   "source": "OpenFootball",
+   "n": 45,
+   "last": "2026-09-20"
+  },
+  {
+   "file": "2025fr.1.json",
+   "source": "OpenFootball",
+   "n": 305,
+   "last": "2026-05-17"
+  },
+  {
+   "file": "2026es.1.json",
+   "source": "OpenFootball",
+   "n": 69,
+   "last": "2026-09-20"
+  },
+  {
+   "file": "2025es.1.json",
+   "source": "OpenFootball",
+   "n": 380,
+   "last": "2026-05-24"
+  },
+  {
+   "file": "2026it.1.json",
+   "source": "OpenFootball",
+   "n": 50,
+   "last": "2026-09-20"
+  },
+  {
+   "file": "2025it.1.json",
+   "source": "OpenFootball",
+   "n": 380,
+   "last": "2026-05-24"
+  }
+ ],
+ "events": 881,
+ "excluded": 419,
+ "locked": 0,
+ "forward": {
+  "n": 0,
+  "unscored": 0
+ },
+ "previous": {
+  "all": {
+   "n": 265,
+   "observed": 84,
+   "expected": 67.25,
+   "top": 0
+  },
+  "groups": {
+   "BEL1": {
+    "n": 7,
+    "observed": 3,
+    "expected": 1.81,
+    "top": 0
+   },
+   "ENG1": {
+    "n": 23,
+    "observed": 10,
+    "expected": 5.92,
+    "top": 0
+   },
+   "ENG2": {
+    "n": 39,
+    "observed": 14,
+    "expected": 10.27,
+    "top": 0
+   },
+   "ESP1": {
+    "n": 28,
+    "observed": 9,
+    "expected": 6.74,
+    "top": 0
+   },
+   "ESP2": {
+    "n": 23,
+    "observed": 8,
+    "expected": 6.32,
+    "top": 0
+   },
+   "FRA1": {
+    "n": 19,
+    "observed": 4,
+    "expected": 4.7,
+    "top": 0
+   },
+   "GER1": {
+    "n": 12,
+    "observed": 4,
+    "expected": 2.92,
+    "top": 0
+   },
+   "GER2": {
+    "n": 12,
+    "observed": 3,
+    "expected": 3.15,
+    "top": 0
+   },
+   "ITA1": {
+    "n": 23,
+    "observed": 6,
+    "expected": 5.47,
+    "top": 0
+   },
+   "ITA2": {
+    "n": 24,
+    "observed": 9,
+    "expected": 6.79,
+    "top": 0
+   },
+   "NED1": {
+    "n": 15,
+    "observed": 3,
+    "expected": 3.33,
+    "top": 0
+   },
+   "POR1": {
+    "n": 13,
+    "observed": 5,
+    "expected": 3.25,
+    "top": 0
+   },
+   "TR1": {
+    "n": 27,
+    "observed": 6,
+    "expected": 6.58,
+    "top": 0
+   }
+  }
+ },
+ "replay": {
+  "excluded": [
+   "20261211-aj-auxerre-toulouse",
+   "20261212-borussia-mgladbach-eintracht-frankfurt",
+   "20261212-blackburn-rovers-derby"
+  ],
+  "metrics": {
+   "Piyasa": {
+    "n": 262,
+    "hit": 125,
+    "brier": 0.62041,
+    "loss": 1.031218,
+    "draw": 0.23085,
+    "actual": 0.31298,
+    "drawTop": 0,
+    "net": -59.26
+   },
+   "REV05": {
+    "n": 262,
+    "hit": 125,
+    "brier": 0.617292,
+    "loss": 1.026595,
+    "draw": 0.25359,
+    "actual": 0.31298,
+    "drawTop": 0,
+    "net": -57.84
+   },
+   "REV12": {
+    "n": 262,
+    "hit": 118,
+    "brier": 0.630628,
+    "loss": 1.047669,
+    "draw": 0.26147,
+    "actual": 0.31298,
+    "drawTop": 0,
+    "net": -60.64
+   }
+  },
+  "interval": [
+   -0.0216,
+   0.03893
+  ],
+  "days": 16
+ }
+}

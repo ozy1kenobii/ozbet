@@ -183,3 +183,11 @@ def test_status_row():
     se.attach(m, _iddaa(fx, {**DULL, "2": 4.0}), [fx])
     st = se.status([m, {"id": "b"}])
     assert st.status == "ok" and st.items == 1 and "pinnacle 1" in st.note
+
+
+@pytest.mark.parametrize("league,ok", [("EN1", True), ("ENG1", True), ("ENG2", False), ("TR1", False)])
+def test_reference_respects_competition(league, ok):
+    fx = _fx()
+    f = _iddaa(fx, DULL)
+    f.league_id = league
+    assert (se.attach(_match(), f, [fx]) is not None) == ok

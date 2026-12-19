@@ -1,0 +1,44 @@
+{
+ "excluded": [
+  "20261211-aj-auxerre-toulouse",
+  "20261212-borussia-mgladbach-eintracht-frankfurt",
+  "20261212-blackburn-rovers-derby"
+ ],
+ "metrics": {
+  "Piyasa": {
+   "n": 262,
+   "hit": 125,
+   "brier": 0.62041,
+   "loss": 1.031218,
+   "draw": 0.23085,
+   "actual": 0.31298,
+   "drawTop": 0,
+   "net": -59.26
+  },
+  "REV05": {
+   "n": 262,
+   "hit": 125,
+   "brier": 0.617292,
+   "loss": 1.026595,
+   "draw": 0.25359,
+   "actual": 0.31298,
+   "drawTop": 0,
+   "net": -57.84
+  },
+  "REV12": {
+   "n": 262,
+   "hit": 118,
+   "brier": 0.630628,
+   "loss": 1.047669,
+   "draw": 0.26147,
+   "actual": 0.31298,
+   "drawTop": 0,
+   "net": -60.64
+  }
+ },
+ "interval": [
+  -0.0216,
+  0.03893
+ ],
+ "days": 16
+}

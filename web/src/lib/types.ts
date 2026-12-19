@@ -147,6 +147,7 @@ export interface Pick {
 
 /** Uluslararası keskin piyasa (Pinnacle/Betfair) kıyası — hipotez, garanti değil */
 export interface Sharp {
+  comparison?: Record<string, Record<string, number>>;
   source: 'pinnacle' | 'betfair' | 'avg' | string;
   fair: Record<string, number>;
   edge: Record<string, number>;
@@ -286,6 +287,9 @@ export interface ForecastCard extends ForecastAgg {
 }
 
 export interface Match {
+  identity_conflict?: boolean;
+  score_conflict?: boolean;
+  ms_lock?: { at: string; latest: string; version: string; outcome: string; p: number; odds: number; decision: string };
   id: string;
   code: string | null;
   mbs: number | null;

@@ -6,7 +6,7 @@ Satır: id, code, d (gün), ko (başlama ISO), lg, lgn, h, a, hk, ak (team_key),
        ts_o, ts_c, n_snap (ko öncesi oranlı görülme sayısı), ft [h,a]|null, ht [h,a]|null, rsrc, rts
 Kurallar: açılış bir kez yazılır; kapanış yalnız ko'dan önceki çalıştırmalarda güncellenir.
 Manifest: data/iddaa_archive/index.json  {"months": {"YYYY-MM": {"rows": N, "resulted": M}}, "rows", "resulted", "updated"}
-Sonuç doldurma: son 7 gündeki ft'si boş, başlamış satırlar registry.lookup_result ile (football-data/TFF/arşiv).
+Sonuç doldurma: son 45 gündeki ft'si boş, başlamış satırlar registry.lookup_result ile (football-data/TFF/arşiv).
 """
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from pathlib import Path
 from ..teams import team_key
 
 DIR = "iddaa_archive"
-FILL_DAYS = 7
+FILL_DAYS = 45
 
 
 def _path(data: Path, month: str) -> Path:
@@ -52,7 +52,7 @@ def merge_row(rows: dict[str, dict], m: dict, odds: dict | None, now: datetime) 
              "lg": m.get("league"), "lgn": m.get("league_name"), "h": h, "a": a, "hk": team_key(h), "ak": team_key(a),
              "o": {}, "c": {}, "ts_o": None, "ts_c": None, "n_snap": 0, "ft": None, "ht": None, "rsrc": None, "rts": None}
         rows[m["id"]] = r
-    if odds:
+    if odds and now < ko and m.get("status", "scheduled") == "scheduled" and not m.get("result"):
         clean = {k: round(float(v), 2) for k, v in odds.items() if isinstance(v, (int, float)) and v > 1}
         if clean and not r["o"]:
             r["o"], r["ts_o"] = clean, ts                      # açılış: bir kez
