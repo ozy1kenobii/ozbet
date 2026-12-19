@@ -1,3 +1,6 @@
+import { context18 } from './history18';
+import { combinations, select, type Config } from './combo';
+import { design, predict } from './calibrate';
 import type { DayFile, Match, MarketKey } from '../lib/types';
 import { marketWins, MARKET_LABELS } from '../lib/markets';
 
@@ -13,6 +16,12 @@ export type Leg = {
   price: number;
   model: number;
   fair: number;
+  league?: string;
+  grade?: string;
+  teams?: string[];
+  margin?: number;
+  rev15?: boolean;
+  archive18?: number;
   p: number;
   at: string;
 };
@@ -46,6 +55,10 @@ export function reason(m: Match, now: number) {
   if (!m.code || m.identity_conflict || m.score_conflict) return 'Eşleşme belirsiz';
   if (m.mbs !== 1) return 'Tekli oynanamaz';
   if (!clean(m)) return 'Bağımsız model yetersiz';
+  for (const key of ['fixture', 'model']) {
+    const item = m.provenance?.[key];
+    if (item && !(Date.parse(item.t) <= now)) return 'Geçersiz veri zamanı';
+  }
   const age = now - Date.parse(stamp(m));
   if (
     !m.odds ||
@@ -70,21 +83,28 @@ export function unique(ms: Match[]) {
     return true;
   });
 }
-export function candidates(m: Match, now: number): Leg[] {
+export function candidates(m: Match, now: number, rev15: boolean | '18' = false): Leg[] {
   if (reason(m, now)) return [];
   const legs: Leg[] = [];
+  const extra = rev15 === '18' ? context18(m, now) : null;
   for (const [group, keys] of Object.entries(groups)) {
     const prices = keys.map((k) => m.odds?.[k] ?? 0);
     if (prices.some((x) => !Number.isFinite(x) || x <= 1)) continue;
     const sum = prices.reduce((a, x) => a + 1 / x, 0);
     if (sum < 0.99 || sum > 1.5) continue;
+    const des =
+      rev15 === true && m.model?.probs ? design(m, keys, Math.min(now, Date.parse(m.kickoff) - 1)) : null;
+    const calibrated = des ? predict(des) : null;
     keys.forEach((market, i) => {
       const price = prices[i],
         model = m.model?.probs?.[market],
         fair = 1 / price / sum;
-      if (!model || !Number.isFinite(model) || model >= 1 || Math.abs(model - fair) > 0.2) return;
-      const p = (model + fair) / 2;
-      if (p < 0.3) return;
+      if (!model || model < 0 || !Number.isFinite(model) || model >= 1 || Math.abs(model - fair) > 0.2)
+        return;
+      const base = (model + fair) / 2;
+      const raw = extra?.p[market];
+      const p = raw == null ? (calibrated?.[i] ?? base) : base * 0.75 + raw * 0.25;
+      if (base < 0.3) return;
       const family = group.includes('gol') && group !== 'Karşılıklı gol' ? 'Toplam gol' : group;
       legs.push({
         id: m.id,
@@ -95,6 +115,12 @@ export function candidates(m: Match, now: number): Leg[] {
         label: shortTitle(market),
         family,
         price,
+        league: m.league,
+        grade: m.model?.data_quality,
+        teams: [folded(m.home.name), folded(m.away.name)],
+        margin: sum - 1,
+        rev15: !!calibrated,
+        archive18: raw,
         model,
         fair,
         p,
@@ -115,6 +141,8 @@ export function generate(
   mode: Mode,
   min: number,
   rules = { max: 100, gap: 1, lead: 0, different: false, exclude: [] as string[], cut: 0 },
+  rev15: boolean | 'agree' | '18' = false,
+  config?: Config,
 ) {
   const matches = unique(day.matches);
   const skipped: Record<string, number> = {};
@@ -132,25 +160,46 @@ export function generate(
       skipped[key] = (skipped[key] || 0) + 1;
       continue;
     }
-    const list = candidates(m, now).filter(
-      (l) =>
-        Math.abs(l.fair - l.model) <= rules.gap &&
-        l.p >= rules.cut &&
-        (mode !== 'gol' || l.family !== 'Maç sonucu'),
-    );
+    const ranked = (useNew: boolean | '18') =>
+      candidates(m, now, useNew).filter(
+        (l) =>
+          Math.abs(l.fair - l.model) <= rules.gap &&
+          l.p >= rules.cut &&
+          (mode !== 'gol' || l.family !== 'Maç sonucu'),
+      );
+    const list = ranked(rev15 === '18' ? '18' : rev15 === true);
+    if (rev15 === 'agree' && mode === 'tek') {
+      const best = (legs: Leg[]) =>
+        legs.filter((l) => l.price >= min && l.price <= rules.max).sort((a, b) => b.p - a.p)[0];
+      const x = best(list),
+        y = best(ranked(true));
+      if (!y?.rev15 || x?.market !== y.market) {
+        const k = 'Ortak seçim yok';
+        skipped[k] = (skipped[k] || 0) + 1;
+        continue;
+      }
+    }
     if (list.length) pool.push(list);
     else skipped['Geçerli pazar yok'] = (skipped['Geçerli pazar yok'] || 0) + 1;
   }
   function make(legs: Leg[], price: number): Slip {
     legs.sort((a, b) => Date.parse(a.start) - Date.parse(b.start) || a.id.localeCompare(b.id));
     return {
-      id: day.date + '|' + legs.map((l) => l.id + '#' + l.market + '@' + l.price).join('|'),
+      id:
+        (rev15 === '18' ? 'v18|' : rev15 === 'agree' ? 'ortak|' : rev15 ? 'v15|' : '') +
+        day.date +
+        '|' +
+        legs.map((l) => l.id + '#' + l.market + '@' + l.price).join('|'),
       day: day.date,
       mode,
       legs,
       price,
       p: legs.reduce((t, l) => t * l.p, 1),
     };
+  }
+  if (config && mode !== 'tek') {
+    const rows = combinations(pool, Math.max(3, min), rules.max, rules.different, now, config.size);
+    return { slips: select(rows, config, make), skipped, eligible: pool.length, pairs: rows.length };
   }
   const pairs: Slip[] = [];
   if (mode === 'tek') {
@@ -209,6 +258,10 @@ export function settle(s: Stored, matches?: Match[]): Result {
       continue;
     }
     const ft = m.result?.ft;
+    if (!['scheduled', 'live', 'finished'].includes(m.status) || (m.status === 'finished' && !ft)) {
+      review = true;
+      continue;
+    }
     if (m.status !== 'finished' || !ft) {
       pending = true;
       continue;

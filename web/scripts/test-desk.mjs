@@ -105,6 +105,7 @@ if (fs.existsSync('dist/data/desk/' + date + '.json') && fs.existsSync(source + 
   const read = (dir) => JSON.parse(fs.readFileSync(dir + '/' + date + '.json', 'utf-8'));
   const whole = read(source),
     small = read('dist/data/desk');
+  for(const version of [true,'agree'])check(generate(whole,now,'tek',1,undefined,version),generate(small,now,'tek',1,undefined,version));
   for (const mode of ['tek', 'gol', 'karma'])
     check(run(whole, now, mode, mode === 'tek' ? 1 : 4), run(small, now, mode, mode === 'tek' ? 1 : 4));
 }
@@ -121,4 +122,24 @@ check(points([2,2]),'0,33 300,33');
 check(calendar(match(1),now).includes('DTSTART:20261219T193000Z'),true);
 check(calendar(match(1),now).includes('TRIGGER:-PT15M'),true);
 check(csv([['=A1']]).includes("'=A1"),true);
-console.log(n+' checks passed');
+const multi=(cfg={},day=data,rules=config,min=3,mode='karma')=>generate(day,now,mode,min,rules,false,{count:6,reuse:2,trial:0,size:0,...cfg}).slips
+const few={date,matches:data.matches.slice(0,5)}
+for(const size of [3,4]){
+ const rows=multi({size})
+ check(rows.length>0,true)
+ check(rows.every(s=>s.legs.length===size&&s.price>=3&&new Set(s.legs.map(l=>l.id)).size===size),true)
+ check(rows.every(s=>new Set(s.legs.map(l=>l.family)).size>=2),true)
+ check(rows.every(s=>Math.abs(s.legs.reduce((v,l)=>v*l.price,1)-s.price)<1e-8),true)
+ check(rows.every(s=>rows.every(t=>s===t||s.legs.filter(l=>t.legs.some(x=>x.id===l.id)).length<=1)),true)
+ const all=rows.flatMap(s=>s.legs)
+ check(all.every(l=>all.filter(x=>x.id===l.id).length<=2&&all.every(x=>x.id!==l.id||x.market===l.market)),true)
+}
+check(multi({count:1},few).length,1)
+check(multi({reuse:1},few).length,1)
+check(multi({},few,{...config,different:true}).length,0)
+check(multi({},few,{...config,max:2.99},1).length,0)
+check(multi({},{date,matches:few.matches.slice(0,2)}).length,0)
+check(multi({trial:56},few).length,0)
+check(multi({},few,config,3,'gol').length,0)
+check(multi({},few,config,1,'tek')[0].legs.length,1)
+console.log(n+' checks passed')

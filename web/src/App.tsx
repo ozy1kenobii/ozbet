@@ -24,6 +24,7 @@ import { useCoupon } from './lib/coupon';
 import { timeTR } from './desk/engine';
 import { useClock } from './lib/clock';
 
+const Lab17 = lazy(() => import('./desk/Lab17'));
 const Board = lazy(() => import('./desk/Board'));
 const Pro = lazy(() => import('./pages/Pro'));
 const Lab = lazy(() => import('./pages/Lab'));
@@ -49,7 +50,7 @@ export default function App() {
   const [more, show] = useState(false);
   const today = timeTR(useClock());
   const date = pathname.match(/^\/(?:gun|masa|hazir|mac|pro|lab|takip)\/(\d{4}-\d{2}-\d{2})/)?.[1] || today;
-  const desk = pathname === '/' || /^\/(gun|masa|hazir|takip)(\/|$)/.test(pathname);
+  const desk = pathname === '/' || /^\/(gun|masa|hazir|takip|model17)(\/|$)/.test(pathname);
   useEffect(() => {
     show(false);
     window.scrollTo(0, 0);
@@ -164,6 +165,7 @@ export default function App() {
       <main className={desk ? 'frame desk' : 'legacy frame'} tabIndex={-1} id="icerik">
         <Suspense fallback={<Loading />}>
           <Routes>
+            <Route path="/model17" element={<Lab17 />} />
             <Route path="/" element={<Board mode="home" />} />
             <Route path="/gun/:date" element={<Board mode="home" />} />
             <Route path="/masa/:date?" element={<Board mode="studio"/>}/>

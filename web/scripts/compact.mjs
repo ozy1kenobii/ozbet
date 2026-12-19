@@ -32,7 +32,7 @@ if (existsSync(source)) {
       odds: take(m.odds, ['1', 'X', '2', 'O1.5', 'U1.5', 'O2.5', 'U2.5', 'O3.5', 'U3.5', 'BTTS_Y', 'BTTS_N']),
       stats:
         m.stats?.home && m.stats?.away
-          ? { home: { form: m.stats.home.form || [] }, away: { form: m.stats.away.form || [] } }
+          ? { home: m.stats.home, away: m.stats.away }
           : null,
       model: take(m.model, [
         'probs',
@@ -46,7 +46,7 @@ if (existsSync(source)) {
       market: take(m.market, ['implied']) && {
         implied: take(m.market.implied, Object.keys(m.model?.probs ?? {})),
       },
-      provenance: take(m.provenance, ['odds']),
+      provenance: take(m.provenance, ['odds','stats','model','fixture']),
     }));
     writeFileSync(resolve(folder, file), JSON.stringify({ date: d.date, generated_at: d.generated_at, matches }));
   }

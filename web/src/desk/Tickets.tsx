@@ -1,3 +1,5 @@
+import { standard, trials } from './combo';
+import study from './study16.json';
 import { csv, download, points, report } from './metrics';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -32,7 +34,7 @@ function CopyButton({ s }: { s: Slip }) {
     const txt = [
       'OZBET · ' + fmtShortDate(s.day),
       ...s.legs.map((l) => fmtTime(l.start) + ' ' + l.fixture + ' · ' + l.label + ' @ ' + priceText(l.price)),
-      'Toplam ' + priceText(s.price) + ' · Model tahmini ' + pct(s.p, 1) + ' · Sanal kupon',
+      'Toplam ' + priceText(s.price) + ' · Bağımsızlık varsayımıyla tahmin ' + pct(s.p, 1) + ' · Sanal kupon',
     ].join('\n');
     try {
       await navigator.clipboard.writeText(txt);
@@ -44,7 +46,12 @@ function CopyButton({ s }: { s: Slip }) {
     setTimeout(() => set(''), 1800);
   };
   return (
-    <button className="symbol" title={ok || 'Kuponu kopyala'} aria-label={ok || 'Kuponu kopyala'} onClick={copy}>
+    <button
+      className="symbol"
+      title={ok || 'Kuponu kopyala'}
+      aria-label={ok || 'Kuponu kopyala'}
+      onClick={copy}
+    >
       {ok ? <Check /> : <Copy />}
     </button>
   );
@@ -65,6 +72,16 @@ function TicketCard({
   const marked = archive.saved.some((x) => x.id === s.id),
     edge = s.p - 1 / s.price;
   const weak = s.legs.reduce((a, b) => (a.p <= b.p ? a : b));
+  const uncertain = s.legs.reduce((a, b) => (Math.abs(a.p - 0.5) <= Math.abs(b.p - 0.5) ? a : b));
+  const lower = Math.max(0, 1 - s.legs.reduce((sum, x) => sum + 1 - x.p, 0));
+  const conflicts = s.legs.reduce(
+    (n, l, i) => n + s.legs.slice(i + 1).filter((other) => l.league && l.league === other.league).length,
+    0,
+  );
+  const concurrent = s.legs.reduce(
+    (n, l, i) => n + s.legs.slice(i + 1).filter((other) => l.start === other.start).length,
+    0,
+  );
   return (
     <article className={'paper' + (mini ? ' mini' : '')} aria-label={'Kupon ' + position}>
       <div className="spaced ticketTitle">
@@ -103,7 +120,7 @@ function TicketCard({
           <strong>{priceText(s.price)}</strong>
         </div>
         <div>
-          <small>Tahmin</small>
+          <small>{s.legs.length > 1 ? 'Bağımsızsa' : 'Tahmin'}</small>
           <strong>{pct(s.p, 1)}</strong>
         </div>
         <div>
@@ -113,7 +130,12 @@ function TicketCard({
       </div>
       <div className={'signal ' + (edge >= 0 ? 'neutral' : '')}>
         <Info size={15} />
-        {edge < 0 ? 'Tahmin başa baş eşiğinin altında.' : 'Tahmin eşiği karşılıyor. Sonuç belirsiz.'}
+        {edge < 0 ? 'Eşiğin altında' : 'Eşik karşılandı'} · Teorik net{' '}
+        {((s.price * s.p - 1) * 100).toLocaleString('tr-TR', {
+          maximumFractionDigits: 1,
+          signDisplay: 'exceptZero',
+        })}
+        %
       </div>
       {mini ? (
         <Link className="primary full" to={'/hazir/' + s.day}>
@@ -125,6 +147,31 @@ function TicketCard({
             <summary>
               Neden bu seçimler? <ChevronDown size={16} />
             </summary>
+            {s.legs.length > 1 && (
+              <>
+                <p>
+                  <b>Bağımlılık kontrolü</b> · Aynı ligden {conflicts} çift, aynı saatte {concurrent} çift.
+                  Bunlar ortak risk işaretleridir. Gerçek korelasyon ölçülemedi.
+                </p>
+                <p>
+                  Bağımsızlık olmadan matematiksel ortak olasılık sınırları {pct(lower, 1)} – {pct(weak.p, 1)}
+                  . Hesap tekil tahminlerin doğru olduğu varsayımına dayanır. Bu aralık güven aralığı
+                  değildir.
+                </p>
+                <p>
+                  En belirsiz seçim · {uncertain.fixture} · {uncertain.label} ({pct(uncertain.p, 1)} ile
+                  %50’ye en yakın).
+                </p>
+                {s.legs.length >= 3 && (
+                  <p>
+                    5 Kasım – 18 Aralık 2026 arşivi · {s.legs.length} maçlı, en az 3,00 oranlı REV16 dengeli
+                    karma planında {s.legs.length === 3 ? '104 kuponun 24’ü' : '3 kuponun hiçbiri'}{' '}
+                    {s.legs.length === 3 ? 'tuttu.' : 'tutmadı. Örneklem çok küçük.'} Paylaşılan maçlar
+                    sonuçları etkiler.
+                  </p>
+                )}
+              </>
+            )}
             {s.legs.map((l) => (
               <div key={l.id}>
                 <b>
@@ -134,7 +181,14 @@ function TicketCard({
                   Model {pct(l.model, 1)} · Marjsız piyasa {pct(l.fair, 1)}
                 </p>
                 <p>
-                  İkisinin ortalaması {pct(l.p, 1)} · Oran saati {fmtShortDate(l.at)} {fmtTime(l.at)}
+                  Veri {l.grade === 'high' ? 'yüksek' : l.grade === 'medium' ? 'orta' : 'bilinmiyor'} · Model
+                  ve piyasa farkı {pct(Math.abs(l.model - l.fair), 1)} ·{' '}
+                  {l.archive18 != null
+                    ? 'REV18 · Arşiv ' + pct(l.archive18, 1) + ' · Birleşik'
+                    : l.rev15
+                      ? 'REV15 tahmini'
+                      : 'REV14 ortalaması'}{' '}
+                  {pct(l.p, 1)} · Oran saati {fmtShortDate(l.at)} {fmtTime(l.at)}
                 </p>
               </div>
             ))}
@@ -152,7 +206,11 @@ function TicketCard({
             {history ? (
               <>
                 <small>Kaydedildi · {fmtTime(new Date(history.saved).toISOString())}</small>
-                <button className="symbol ml-auto" aria-label="Kaydı kaldır" onClick={() => archive.toggle(s)}>
+                <button
+                  className="symbol ml-auto"
+                  aria-label="Kaydı kaldır"
+                  onClick={() => archive.toggle(s)}
+                >
                   <Trash2 />
                 </button>
               </>
@@ -180,7 +238,7 @@ function Nothing({ message }: { message: string }) {
 }
 export function Spotlight({ data, now, archive }: Inputs) {
   const [index, set] = useState(0);
-  const a = useMemo(() => generate(data, now, 'karma', 4), [data, now]);
+  const a = useMemo(() => generate(data, now, 'karma', 3, undefined, false, standard), [data, now]);
   const n = a.slips.length,
     i = index % n || 0;
   return (
@@ -205,7 +263,7 @@ export function Spotlight({ data, now, archive }: Inputs) {
         <TicketCard key={a.slips[i].id} s={a.slips[i]} position={i + 1} archive={archive} mini />
       ) : (
         <div className="sheet">
-          <Nothing message="Bu bültende 4,00 oran sınırını geçen güncel karma kupon bulunamadı." />
+          <Nothing message="Bu bültende 3,00 ve üstü güncel karma kupon bulunamadı." />
           <Link to={'/hazir/' + data.date} className="primary full">
             Diğer seçenekler <ArrowRight size={16} />
           </Link>
@@ -215,19 +273,32 @@ export function Spotlight({ data, now, archive }: Inputs) {
   );
 }
 export function Tickets({ data, now, archive }: Inputs) {
+  const [cfg, configure] = useState(standard);
+  const [dn, dh, dnet, tn, th, tnet, n, h, net, streak] = study[cfg.trial];
+  const units = (v: number) =>
+    v.toLocaleString('tr-TR', { maximumFractionDigits: 2, signDisplay: 'exceptZero' });
+  const [version, change] = useState('14');
   const [type, set] = useState<Mode>('karma'),
-    [floor, choose] = useState(4);
+    [floor, choose] = useState(3);
   const defaults = { max: 100, gap: 1, lead: 0, different: false, cut: 0 };
   const [opts, tune] = useState(defaults),
     [skip, avoid] = useState(false),
     [sort, order] = useState('Olasılık');
   const a = useMemo(
     () =>
-      generate(data, now, type, floor, {
-        ...opts,
-        exclude: skip ? archive.saved.flatMap((s) => s.legs.map((l) => l.id)) : [],
-      }),
-    [data, now, type, floor, opts, skip, archive.saved],
+      generate(
+        data,
+        now,
+        type,
+        floor,
+        {
+          ...opts,
+          exclude: skip ? archive.saved.flatMap((s) => s.legs.map((l) => l.id)) : [],
+        },
+        version === '18' ? '18' : version === 'agree' ? 'agree' : version === '15',
+        cfg,
+      ),
+    [data, now, type, floor, opts, skip, archive.saved, version, cfg],
   );
   const sorted = [...a.slips].sort((x, y) =>
     sort === 'İlk maç'
@@ -251,7 +322,9 @@ export function Tickets({ data, now, archive }: Inputs) {
               aria-pressed={k === type}
               onClick={() => {
                 set(k);
-                choose(k === 'tek' ? 1 : 4);
+                configure({ ...cfg, trial: 0 });
+                if (version === 'agree') change('14');
+                choose(k === 'tek' ? 1 : 3);
               }}
             >
               {trMode[k]}
@@ -262,7 +335,7 @@ export function Tickets({ data, now, archive }: Inputs) {
           <SlidersHorizontal size={16} />
           En az oran
           <select value={floor} onChange={(e) => choose(+e.target.value)}>
-            {(type === 'tek' ? [1, 1.3, 1.5, 1.75, 2, 2.5] : [1, 1.5, 2, 2.5, 3, 4, 5, 6]).map((t) => (
+            {(type === 'tek' ? [1, 1.3, 1.5, 1.75, 2, 2.5] : [3, 3.5, 4, 5, 6, 8]).map((t) => (
               <option key={t} value={t}>
                 {t === 1 ? 'Sınır yok' : priceText(t)}
               </option>
@@ -270,6 +343,164 @@ export function Tickets({ data, now, archive }: Inputs) {
           </select>
         </label>
       </section>
+      {type !== 'tek' && (
+        <section className="sheet c16">
+          <div className="spaced">
+            <strong>Kupon planı</strong>
+            <span className="tag">Sanal deneme</span>
+          </div>
+          <div className="c16grid">
+            <label>
+              Maç sayısı
+              <select value={cfg.size} onChange={(e) => configure({ ...cfg, size: +e.target.value })}>
+                <option value="0">3 veya 4</option>
+                <option value="3">3 maç</option>
+                <option value="4">4 maç</option>
+              </select>
+            </label>
+            <label>
+              En çok kupon
+              <select value={cfg.count} onChange={(e) => configure({ ...cfg, count: +e.target.value })}>
+                {[1, 2, 4, 6, 8, 10].map((x) => (
+                  <option key={x}>{x}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Maç tekrarı
+              <select value={cfg.reuse} onChange={(e) => configure({ ...cfg, reuse: +e.target.value })}>
+                <option value="1">Tekrarsız</option>
+                <option value="2">En çok 2</option>
+                <option value="3">En çok 3</option>
+              </select>
+            </label>
+            <label>
+              Deney kuralı
+              <select
+                value={cfg.trial}
+                onChange={(e) => configure({ ...cfg, trial: +e.target.value, size: 0 })}
+              >
+                {trials.map(([name], i) => (
+                  <option key={i} value={i}>
+                    {i + 1} · {name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+          <label style={{ fontSize: 14 }}>
+            <input
+              type="checkbox"
+              checked={!!cfg.guarded}
+              onChange={(e) => configure({ ...cfg, guarded: e.target.checked })}
+            />{' '}
+            REV17 · Ayrı ligler ve takımlar, model farkı en çok 15 puan
+          </label>
+          <div className="warn16">
+            <b>PAS · Kârlılık doğrulanmadı</b>
+            <div>
+              {a.pairs.toLocaleString('tr-TR')} aday tarandı.{' '}
+              {a.slips.length
+                ? 'Aşağıdaki kuponlar sanal takip içindir. Ortak maçlar birden fazla kuponu etkileyebilir.'
+                : 'Bu kuralla kupon çıkmadı.'}
+            </div>
+          </div>
+          <details>
+            <summary>
+              REV16 arşivi · {n ? h + ' / ' + n + ' isabet' : 'Kupon yok'} · {units(net)} birim
+            </summary>
+            <p>
+              Seçili deney kuralı · REV17 filtresi kapalı, standart karma plan, REV14 olasılıkları, en az 3,00
+              oran. Ekrandaki ek filtreler bu geçmiş testi değiştirmez.
+            </p>
+            <div className="c16grid">
+              <span>
+                5 Kas – 7 Ara
+                <b>
+                  {dh} / {dn} · {units(dnet)} br.
+                </b>
+              </span>
+              <span>
+                8 – 18 Ara
+                <b>
+                  {th} / {tn} · {units(tnet)} br.
+                </b>
+              </span>
+              <span>
+                Toplam getiri<b>{n ? units((100 * net) / n) + '%' : '—'}</b>
+              </span>
+              <span>
+                En uzun kayıp serisi<b>{n ? streak : '—'}</b>
+              </span>
+            </div>
+            <p>
+              2026 · Her kupon bir birim. 60 kural aynı arşivde denendi. Az sayıdaki sonuç ve ortak maçlar
+              yanıltıcı olabilir. Geçmiş performans kazanç garantisi vermez.
+            </p>
+          </details>
+          <details>
+            <summary>REV17 · Oran eşiği isabeti nasıl etkiledi?</summary>
+            <p>
+              5 Kasım – 18 Aralık 2026 · Ayrı lig ve takım filtresi açık, dengeli karma plan. Her satırda aynı
+              arşiv yeniden tarandı. Eşikler farklı kuponlar üretti.
+            </p>
+            {[
+              [1, 25, 84],
+              [2, 20, 88],
+              [3, 16, 78],
+              [4, 15, 78],
+            ].map(([limit, hits, count]) => (
+              <div key={limit} style={{ marginBlock: 10 }}>
+                <div className="spaced">
+                  <span>{limit === 1 ? 'Eşik yok' : priceText(limit) + ' ve üstü'}</span>
+                  <b>
+                    {hits}/{count} · {pct(hits / count, 1)}
+                  </b>
+                </div>
+                <div style={{ background: 'var(--soft)', height: 6, borderRadius: 4 }}>
+                  <div
+                    style={{
+                      width: (100 * hits) / count + '%',
+                      background: '#198569',
+                      height: '100%',
+                      borderRadius: 4,
+                    }}
+                  />
+                </div>
+              </div>
+            ))}
+            <p>
+              3,00 eşiğinde isabet 9,25 puan düştü. REV17 filtresiyle net −27,69 birim, getiri −%35,50. REV16
+              dengeli planı −%29,81. Filtre deneysel ve başlangıçta kapalı.
+            </p>
+          </details>
+        </section>
+      )}
+      <details className="sheet why model15">
+        <summary>
+          Model karşılaştırması · {version === 'agree' ? 'Ortak seçim' : 'REV' + version}{' '}
+          <ChevronDown size={17} />
+        </summary>
+        <label>
+          Tahmin motoru{' '}
+          <select aria-label="Tahmin motoru" value={version} onChange={(e) => change(e.target.value)}>
+            <option value="14">REV14 · Varsayılan</option>
+            <option value="18">REV18 · Arşiv deneyi</option>
+            <option value="15">REV15 · Deneysel</option>
+            {type === 'tek' && <option value="agree">Ortak seçim</option>}
+          </select>
+        </label>
+        <p>
+          8–18 Aralık 2026 · Maç başına en yüksek tahmin, 141 maç. REV14 112 doğru (%79,43), REV15 107 doğru
+          (%75,89). İki yöntem de birer birimlik denemede toplam zarar yazdı.
+        </p>
+        <p>
+          REV18 uygun eşleşmelerde %75 standart tahmin ve %25 arşiv hesabı kullanır. Diğer maçlar standart
+          kalır. REV15 aynı adayları form, gol ve oran verileriyle yeniden sıralar. Hesaplanamayan pazarlarda
+          REV14 kullanılır. Tek maçta ortak seçim, iki yöntemin aynı tercihte buluşmasını arar. Bu filtre
+          testten sonra eklendi.
+        </p>
+      </details>
       <details className="sheet tune">
         <summary>Kupon kuralları {custom ? ' · Filtre etkin' : ''}</summary>
         <div className="studioBar">
@@ -325,9 +556,10 @@ export function Tickets({ data, now, archive }: Inputs) {
             className="inklink"
             onClick={() => {
               tune(defaults);
+              configure(standard);
               avoid(false);
               order('Olasılık');
-              choose(type === 'tek' ? 1 : 4);
+              choose(type === 'tek' ? 1 : 3);
             }}
           >
             Kuralları sıfırla
@@ -336,7 +568,9 @@ export function Tickets({ data, now, archive }: Inputs) {
         {opts.max < floor && <p role="alert">Üst sınır en az {priceText(floor)} olmalı.</p>}
       </details>
       {sorted.some((s) => s.legs.some((l) => repeats.has(l.id))) && (
-        <p className="signal">Listede kayıtlı kuponlarınla ortak maç var. Kupon kurallarından çıkarabilirsin.</p>
+        <p className="signal">
+          Listede kayıtlı kuponlarınla ortak maç var. Kupon kurallarından çıkarabilirsin.
+        </p>
       )}
       <div className="spaced hint">
         <span>
@@ -356,7 +590,7 @@ export function Tickets({ data, now, archive }: Inputs) {
           <Nothing
             message={
               a.eligible
-                ? 'Seçtiğin oran sınırı ve kupon türü için yeterli farklı maç yok.'
+                ? 'Mevcut kuralları karşılayan seçim bulunamadı.'
                 : 'Güncel oranı ve yeterli takım verisi olan, başlamamış MBS 1 maçı yok.'
             }
           />
@@ -371,13 +605,14 @@ export function Tickets({ data, now, archive }: Inputs) {
           doğrulanmadı. Oranlar son veri paketinden alınır ve değişebilir.
         </p>
         <p>
-          Takım modeline ve marjı temizlenmiş piyasa olasılığına eşit ağırlık verilir. Aradaki fark 20 puanı
-          aşarsa veya ortalama %30’un altındaysa seçim elenir. Bu eşikler deneysel.
+          REV14’te takım modeline ve marjı temizlenmiş piyasa olasılığına eşit ağırlık verilir. Aradaki fark
+          20 puanı aşarsa veya ortalama %30’un altındaysa seçim elenir. Bu eşikler deneysel.
         </p>
         <p>
-          Karma kupon iki ayrı maç ve farklı tahmin türleri içerir. Gol sekmesinde toplam gol ile karşılıklı gol
-          eşleşir. Maçlar bağımsız kabul edilir. Tahminler çarpılır ve yüksekten düşüğe sıralanır. Bir maç aynı
-          listede yalnız bir kez kullanılır. En fazla dört kupon gösterilir.
+          Karma kupon 3 veya 4 ayrı maç ve en az iki tahmin türü içerir. Gol sekmesinde toplam gol ile
+          karşılıklı gol eşleşir. Maçlar bağımsız kabul edilir. Tahminler çarpılır. Kısa liste en çok 10 maç
+          ve maç başına 4 pazar seçimi içerir. İki kupon en fazla bir maçı paylaşır. Dengeli kural olasılığı,
+          teorik getiriyi ve model farkını birlikte tartar.
         </p>
         <p>
           Başa baş eşiği 1 ÷ toplam oran. Modelin geçmişte bu eşiği aştığı doğrulanmadı. Oran kaydı altı saati
@@ -395,7 +630,9 @@ export function Tickets({ data, now, archive }: Inputs) {
   );
 }
 export function History({ archive, data }: { archive: Archive; data: DayFile }) {
-  const rows = archive.saved.filter((s) => s.day === data.date).map((s) => ({ s, r: settle(s, data.matches) }));
+  const rows = archive.saved
+    .filter((s) => s.day === data.date)
+    .map((s) => ({ s, r: settle(s, data.matches) }));
   const [status, chooseStatus] = useState('Tümü'),
     [kind, chooseKind] = useState('Tümü');
   const filtered = rows.filter(
@@ -505,8 +742,8 @@ export function History({ archive, data }: { archive: Archive; data: DayFile }) 
                   </div>
                 </div>
                 <p className="meta">
-                  Brier skoru tahmin hatasının karesinin ortalamasıdır. Sıfıra yaklaştıkça hata azalır. Az sayıda
-                  sonuçla uzun vadeli başarı ölçülemez.
+                  Brier skoru tahmin hatasının karesinin ortalamasıdır. Sıfıra yaklaştıkça hata azalır. Az
+                  sayıda sonuçla uzun vadeli başarı ölçülemez.
                 </p>
               </>
             ) : (

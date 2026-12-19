@@ -1,0 +1,86 @@
+.l17 {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+  padding-bottom: 75px;
+}
+.intro17 {
+  background: linear-gradient(115deg, #0b222f, #114941);
+  color: white;
+  border-radius: 22px;
+  padding: clamp(16px, 4vw, 40px);
+}
+.intro17 a,
+.intro17 small {
+  color: #a5f8cb;
+}
+.intro17 h1 {
+  color: white;
+  font-size: clamp(24px, 4vw, 38px);
+  letter-spacing: -0.04em;
+  margin: 14px 0 0;
+}
+.l17 p {
+  font-size: 14px;
+  margin: 9px 0;
+}
+.k17 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 19px 0;
+  font-size: 13px;
+}
+.k17 > div {
+  border-top: 1px solid #ffffff42;
+  padding-top: 12px;
+}
+.k17 strong {
+  display: block;
+  font-size: clamp(24px, 4vw, 38px);
+  letter-spacing: -0.04em;
+}
+.switch17 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.switch17 button,
+.box17 input,
+.box17 select {
+  background: var(--white);
+  color: var(--fg);
+  border-radius: 12px;
+  border: 1px solid var(--stroke);
+  padding: 9px 12px;
+  max-width: 100%;
+  min-height: 44px;
+  font-size: 14px;
+}
+.switch17 [aria-pressed='true'] {
+  background: var(--fill);
+  color: var(--fi);
+}
+.box17 {
+  padding: clamp(14px, 3vw, 30px);
+  min-width: 0;
+}
+.box17 details,
+.bar17 {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--stroke);
+  font-size: 14px;
+}
+.box17 summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.bar17 i {
+  display: block;
+  background: var(--green);
+  height: 7px;
+  border-radius: 5px;
+  margin: 6px 0;
+}

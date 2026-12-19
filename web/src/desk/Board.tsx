@@ -1,3 +1,5 @@
+import { record17 } from './record17';
+import { Pulse } from './Insights17';
 import { Studio } from './Studio';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
@@ -35,7 +37,9 @@ export interface BoardProps {
 function Hero({ matches, peek, now }: { matches: Match[]; peek: (m: Match) => void; now: number }) {
   const [idx, set] = useState(0);
   const [x, touch] = useState<number | null>(null);
-  const pool = matches.filter((m) => openMatch(m, now) && clean(m) && !m.identity_conflict && !m.score_conflict);
+  const pool = matches.filter(
+    (m) => openMatch(m, now) && clean(m) && !m.identity_conflict && !m.score_conflict,
+  );
   const slides = (pool.length ? pool : matches.filter((m) => openMatch(m, now))).slice(0, 4);
   const n = slides.length,
     i = idx % n || 0,
@@ -183,7 +187,8 @@ export default function Board({ mode }: { mode: Page }) {
   const pos = dates.indexOf(day);
   const go = (d: string) =>
     nav(
-      (mode === 'studio' ? '/masa/' : mode === 'home' ? '/gun/' : mode === 'saved' ? '/takip/' : '/hazir/') + d,
+      (mode === 'studio' ? '/masa/' : mode === 'home' ? '/gun/' : mode === 'saved' ? '/takip/' : '/hazir/') +
+        d,
     );
   const data =
     file.state === 'ready' && file.data.date === day && Array.isArray(file.data.matches) ? file.data : null;
@@ -197,6 +202,9 @@ export default function Board({ mode }: { mode: Page }) {
       ),
     [data],
   );
+  useEffect(() => {
+    if (data) record17(data, now);
+  }, [data, now]);
   const chosen = ms.find((m) => m.id === selection?.id);
   const props = data ? { data, now, favorites, star, peek } : null;
   const list = ms.filter((m) => favorites.includes(m.id));
@@ -287,6 +295,7 @@ export default function Board({ mode }: { mode: Page }) {
       ) : (
         <>
           {mode === 'studio' && <Studio {...props} matches={ms} key={day} />}
+          {mode === 'home' && <Pulse ms={ms} now={now} />}
           {mode === 'home' && (
             <div className="gridMain">
               <div className="heroSpace">

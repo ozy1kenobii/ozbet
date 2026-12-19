@@ -1,3 +1,4 @@
+import { Insight, uncertainty } from './Insights17';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -36,7 +37,12 @@ const flags: Record<string, string> = {
 function Favor({ m, favorites, star }: { m: Match } & Pick<BoardProps, 'favorites' | 'star'>) {
   const set = favorites.includes(m.id);
   return (
-    <button className="symbol fav" onClick={() => star(m)} aria-label={title(m) + ' takibi'} aria-pressed={set}>
+    <button
+      className="symbol fav"
+      onClick={() => star(m)}
+      aria-label={title(m) + ' takibi'}
+      aria-pressed={set}
+    >
       <Star fill={set ? 'currentColor' : 'none'} />
     </button>
   );
@@ -47,7 +53,8 @@ function Odds({ m, market, day, now }: { m: Match; market: MarketKey; day: strin
     active = has(m.id, market);
   const age = now - Date.parse(stamp(m));
   const stale = !Number.isFinite(age) || age < 0 || age > freshLimit;
-  const invalid = stale || !openMatch(m, now) || !price || price <= 1 || m.identity_conflict || m.score_conflict;
+  const invalid =
+    stale || !openMatch(m, now) || !price || price <= 1 || m.identity_conflict || m.score_conflict;
   const label = shortTitle(market);
   return (
     <button
@@ -82,6 +89,7 @@ export function MatchList({
     [timer, soon] = useState(false);
   const [market, switchTo] = useState('Maç sonucu'),
     [limit, more] = useState(24);
+  const [quality, qualitySet] = useState('');
   const [shut, toggle] = useState<string[]>([]);
   const keys = groups[market];
   const leagues = useMemo(
@@ -90,6 +98,10 @@ export function MatchList({
   );
   const all = matches.filter(
     (m) =>
+      (!quality ||
+        (quality === 'high'
+          ? clean(m) && m.model?.data_quality === 'high'
+          : (uncertainty(m) ?? 0) >= 0.95)) &&
       (!only || m.mbs === 1) &&
       (!stat || clean(m)) &&
       (!timer || (openMatch(m, now) && Date.parse(m.kickoff) - now <= 7200000)) &&
@@ -103,9 +115,10 @@ export function MatchList({
     if (!grouped.has(key)) grouped.set(key, []);
     grouped.get(key)!.push(m);
   }
-  const count = Number(only) + Number(stat) + Number(timer) + Number(!!league);
+  const count = Number(!!quality) + Number(only) + Number(stat) + Number(timer) + Number(!!league);
   function reset() {
     set('');
+    qualitySet('');
     setOnly(false);
     serious(false);
     soon(false);
@@ -159,7 +172,12 @@ export function MatchList({
             <option key={k}>{k}</option>
           ))}
         </select>
-        <button aria-label="Filtreler" className="secondary" aria-expanded={extra} onClick={() => expand(!extra)}>
+        <button
+          aria-label="Filtreler"
+          className="secondary"
+          aria-expanded={extra}
+          onClick={() => expand(!extra)}
+        >
           <SlidersHorizontal size={17} />
           <span>Filtrele</span>
           {count > 0 && <b>{count}</b>}
@@ -172,6 +190,15 @@ export function MatchList({
             {leagues.map((l) => (
               <option key={l}>{l}</option>
             ))}
+          </select>
+          <select
+            aria-label="Veri ve belirsizlik"
+            value={quality}
+            onChange={(e) => qualitySet(e.target.value)}
+          >
+            <option value="">Tüm modeller</option>
+            <option value="high">Yüksek kalite</option>
+            <option value="entropy">Belirsizlik ≥ 95</option>
           </select>
           <label>
             <input type="checkbox" checked={only} onChange={() => setOnly(!only)} />
@@ -346,7 +373,10 @@ export function Preview({ match: m, close, ...ctx }: BoardProps & { match: Match
               {(['1', 'X', '2'] as MarketKey[]).map((k, i) => (
                 <div
                   key={k}
-                  style={{ width: (pb[k] ?? 0) * 100 + '%', background: ['#0c8863', '#aab6bd', '#575fb0'][i] }}
+                  style={{
+                    width: (pb[k] ?? 0) * 100 + '%',
+                    background: ['#0c8863', '#aab6bd', '#575fb0'][i],
+                  }}
                 />
               ))}
             </div>
@@ -387,23 +417,7 @@ export function Preview({ match: m, close, ...ctx }: BoardProps & { match: Match
           {stamp(m) ? 'Oran kaydı ' + fmtDateTime(stamp(m)) + ' TSİ' : 'Oran saati bilinmiyor'} ·{' '}
           {m.code || 'Kod yok'}
         </small>
-        {m.stats && (
-          <div className="form">
-            <h3>Son maçlar</h3>
-            {[m.stats.home, m.stats.away].map((team, i) => (
-              <div className="spaced" key={i}>
-                <b>{[m.home.name, m.away.name][i]}</b>
-                <div className="inlineFlex">
-                  {team.form.slice(0, 5).map((v, j) => (
-                    <span className={'form' + v} key={j}>
-                      {{ W: 'G', L: 'M', D: 'B' }[v]}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
+        <Insight key={m.id} m={m} />
         <Link className="primary full" to={route(data.date, m.id)}>
           Tüm analiz ve kadrolar <ArrowRight size={16} />
         </Link>
