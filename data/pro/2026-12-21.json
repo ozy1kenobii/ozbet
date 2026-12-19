@@ -17,7 +17,7 @@
    ],
    "league": "TR1",
    "code": "3397017",
-   "created": "2026-12-19T19:39:21+03:00",
+   "created": "2026-12-19T22:24:53+03:00",
    "oddsAt": "2026-12-19T19:28:42+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
@@ -123,7 +123,9 @@
     0.253698
    ],
    "drawGap": 0.063999,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "HALİL UMUT MELER",
@@ -368,7 +370,7 @@
    ],
    "league": "ENG1",
    "code": "3397016",
-   "created": "2026-12-19T19:39:21+03:00",
+   "created": "2026-12-19T22:24:53+03:00",
    "oddsAt": "2026-12-19T19:28:42+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
@@ -474,7 +476,9 @@
     0.457322
    ],
    "drawGap": 0.020826,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "J Brooks",
@@ -761,7 +765,7 @@
    ],
    "league": "ESP1",
    "code": "3392288",
-   "created": "2026-12-19T19:39:21+03:00",
+   "created": "2026-12-19T22:24:53+03:00",
    "oddsAt": "2026-12-19T19:28:42+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
@@ -867,7 +871,9 @@
     0.399553
    ],
    "drawGap": 0.007598,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -1109,7 +1115,7 @@
    ],
    "league": "POR1",
    "code": "3392028",
-   "created": "2026-12-19T19:39:21+03:00",
+   "created": "2026-12-19T22:24:53+03:00",
    "oddsAt": "2026-12-19T19:28:42+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
@@ -1215,7 +1221,9 @@
     0.656374
    ],
    "drawGap": 0.045257,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
