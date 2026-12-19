@@ -2443,6 +2443,25 @@
    }
   },
   {
+   "id": "20261212-liverpool-leeds-utd",
+   "date": "2026-12-12",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Liverpool - Leeds Utd",
+   "score": "0-0",
+   "fc": {
+    "o": "1",
+    "p": 0.497,
+    "c": "orta",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": false,
+    "ou_p": 0.5897,
+    "btts_hit": false,
+    "btts_p": 0.6097
+   }
+  },
+  {
    "id": "20261212-liverpool-leeds",
    "date": "2026-12-12",
    "league": "ENG1",
@@ -29894,6 +29913,44 @@
     "ou_p": 0.6445,
     "btts_hit": false,
     "btts_p": 0.5758
+   }
+  },
+  {
+   "id": "20261212-ayr-united-livingston",
+   "date": "2026-12-12",
+   "league": "SCO2",
+   "league_name": "Championship",
+   "match": "Ayr United - Livingston",
+   "score": "2-0",
+   "fc": {
+    "o": "2",
+    "p": 0.5171,
+    "c": "orta",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5042,
+    "btts_hit": false,
+    "btts_p": 0.5245
+   }
+  },
+  {
+   "id": "20261212-ayr-utd-livingston",
+   "date": "2026-12-12",
+   "league": "SCO2",
+   "league_name": "Championship",
+   "match": "Ayr Utd - Livingston",
+   "score": "2-0",
+   "fc": {
+    "o": "2",
+    "p": 0.5199,
+    "c": "orta",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": false,
+    "ou_p": 0.512,
+    "btts_hit": false,
+    "btts_p": 0.5351
    }
   },
   {

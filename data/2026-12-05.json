@@ -18546,8 +18546,17 @@
    "away": {
     "name": "Hull City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     2
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Piyasa modeli",
     "Maç başladı/bitti – son bülten verisi"
@@ -18568,6 +18577,10 @@
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
      "t": "2026-12-05T17:51:49+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {
@@ -95486,8 +95499,17 @@
    "away": {
     "name": "QPR"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Piyasa modeli",
     "Maç başladı/bitti – son bülten verisi"
@@ -95508,6 +95530,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-05T17:50:39+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {

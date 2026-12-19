@@ -4627,8 +4627,17 @@
    "away": {
     "name": "Tottenham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Piyasa modeli"
    ],
@@ -4652,6 +4661,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-14T11:51:12+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {

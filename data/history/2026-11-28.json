@@ -1661,6 +1661,25 @@
    }
   },
   {
+   "id": "20261128-leeds-utd-coventry",
+   "date": "2026-11-28",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Leeds Utd - Coventry",
+   "score": "3-0",
+   "fc": {
+    "o": "1",
+    "p": 0.6967,
+    "c": "yüksek",
+    "hit": true,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5559,
+    "btts_hit": true,
+    "btts_p": 0.5294
+   }
+  },
+  {
    "id": "20261128-manchester-united-brentford",
    "date": "2026-11-28",
    "league": "ENG1",
@@ -14007,6 +14026,25 @@
     "ou_p": 0.5396,
     "btts_hit": true,
     "btts_p": 0.567
+   }
+  },
+  {
+   "id": "20261128-west-ham-stoke-city",
+   "date": "2026-11-28",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "match": "West Ham - Stoke City",
+   "score": "1-0",
+   "fc": {
+    "o": "1",
+    "p": 0.6142,
+    "c": "yüksek",
+    "hit": true,
+    "score_hit": false,
+    "ou_hit": false,
+    "ou_p": 0.5417,
+    "btts_hit": false,
+    "btts_p": 0.5174
    }
   },
   {

@@ -241,6 +241,10 @@
    "state": "candidate"
   },
   {
+   "id": "20261209-lincoln-city-stoke-city",
+   "state": "candidate"
+  },
+  {
    "id": "20261208-viking-feyenoord",
    "state": "candidate"
   },
@@ -281,6 +285,10 @@
    "state": "candidate"
   },
   {
+   "id": "20261202-hull-city-nottingham-f",
+   "state": "candidate"
+  },
+  {
    "id": "20261202-leverkusen-rb-leipzig",
    "state": "candidate"
   },
@@ -318,6 +326,10 @@
   },
   {
    "id": "20261130-internacional-bragantino",
+   "state": "candidate"
+  },
+  {
+   "id": "20261129-st-truidense-krc-genk",
    "state": "candidate"
   },
   {
@@ -534,9 +546,9 @@
   }
  ],
  "counts": {
-  "excluded": 6,
-  "missing": 190,
-  "candidate": 132,
+  "excluded": 1,
+  "missing": 178,
+  "candidate": 135,
   "time": 1
  },
  "forward": {
@@ -698,7 +710,8 @@
  ],
  "days": {
   "2026-12-19": 49,
-  "2026-12-20": 28
+  "2026-12-20": 28,
+  "2026-12-21": 4
  },
  "research": {
   "version": "context-v1",

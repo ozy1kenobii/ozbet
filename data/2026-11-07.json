@@ -21017,8 +21017,17 @@
    "away": {
     "name": "Tottenham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Piyasa modeli",
     "Maç başladı/bitti – son bülten verisi"
@@ -21039,6 +21048,10 @@
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
      "t": "2026-11-07T14:19:49+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {
@@ -22774,8 +22787,17 @@
    "away": {
     "name": "Hull City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Veri yetersiz",
     "Maç başladı/bitti – son bülten verisi"
@@ -22792,6 +22814,10 @@
     "news": {
      "source": "RSS/Atom haber akışları",
      "t": "2026-11-07T14:17:53+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {
@@ -64691,8 +64717,17 @@
    "away": {
     "name": "Stoke City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Piyasa modeli",
     "Maç başladı/bitti – son bülten verisi"
@@ -64713,6 +64748,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-11-07T14:18:42+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {

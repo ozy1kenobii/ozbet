@@ -3359,6 +3359,25 @@
    }
   },
   {
+   "id": "20261121-chelsea-leeds-utd",
+   "date": "2026-11-21",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Chelsea - Leeds Utd",
+   "score": "1-4",
+   "fc": {
+    "o": "1",
+    "p": 0.4928,
+    "c": "orta",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5115,
+    "btts_hit": true,
+    "btts_p": 0.5448
+   }
+  },
+  {
    "id": "20261121-chelsea-leeds",
    "date": "2026-11-21",
    "league": "ENG1",
@@ -16747,6 +16766,25 @@
    }
   },
   {
+   "id": "20261121-stoke-city-birmingham",
+   "date": "2026-11-21",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "match": "Stoke City - Birmingham",
+   "score": "1-0",
+   "fc": {
+    "o": "2",
+    "p": 0.3725,
+    "c": "düşük",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5583,
+    "btts_hit": false,
+    "btts_p": 0.5108
+   }
+  },
+  {
    "id": "20261121-west-ham-preston",
    "date": "2026-11-21",
    "league": "ENG2",
@@ -26780,6 +26818,25 @@
     "ou_p": 0.5788,
     "btts_hit": true,
     "btts_p": 0.6034
+   }
+  },
+  {
+   "id": "20261121-krc-genk-raal-la-louviere",
+   "date": "2026-11-21",
+   "league": "BEL1",
+   "league_name": "Pro League",
+   "match": "KRC Genk - RAAL La Louviere",
+   "score": "3-0",
+   "fc": {
+    "o": "1",
+    "p": 0.7213,
+    "c": "yüksek",
+    "hit": true,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.6261,
+    "btts_hit": false,
+    "btts_p": 0.5233
    }
   },
   {

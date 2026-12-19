@@ -1937,6 +1937,22 @@
    "won": false
   },
   {
+   "id": "20261107-leeds-utd-tottenham",
+   "date": "2026-11-07",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Leeds Utd - Tottenham",
+   "score": "1-0"
+  },
+  {
+   "id": "20261107-arsenal-hull-city",
+   "date": "2026-11-07",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Arsenal - Hull City",
+   "score": "1-0"
+  },
+  {
    "id": "20261107-fulham-newcastle",
    "date": "2026-11-07",
    "league": "ENG1",
@@ -9277,6 +9293,14 @@
    "stars": 3,
    "is_value": false,
    "won": false
+  },
+  {
+   "id": "20261107-portsmouth-stoke-city",
+   "date": "2026-11-07",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "match": "Portsmouth - Stoke City",
+   "score": "1-2"
   },
   {
    "id": "20261107-wrexham-wolverhampton",

@@ -484,6 +484,25 @@
    }
   },
   {
+   "id": "20261214-hull-city-tottenham",
+   "date": "2026-12-14",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Hull City - Tottenham",
+   "score": "2-0",
+   "fc": {
+    "o": "2",
+    "p": 0.5291,
+    "c": "orta",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5052,
+    "btts_hit": false,
+    "btts_p": 0.5215
+   }
+  },
+  {
    "id": "20261214-espanyol-celta-vigo",
    "date": "2026-12-14",
    "league": "ESP1",

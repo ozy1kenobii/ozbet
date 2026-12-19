@@ -2304,6 +2304,25 @@
    }
   },
   {
+   "id": "20261129-crystal-palace-hull-city",
+   "date": "2026-11-29",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Crystal Palace - Hull City",
+   "score": "2-3",
+   "fc": {
+    "o": "1",
+    "p": 0.5171,
+    "c": "orta",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5538,
+    "btts_hit": true,
+    "btts_p": 0.5727
+   }
+  },
+  {
    "id": "20261129-fulham-bournemouth",
    "date": "2026-11-29",
    "league": "ENG1",

@@ -2896,6 +2896,25 @@
    }
   },
   {
+   "id": "20261205-bournemouth-hull-city",
+   "date": "2026-12-05",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Bournemouth - Hull City",
+   "score": "0-2",
+   "fc": {
+    "o": "1",
+    "p": 0.7642,
+    "c": "yüksek",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": false,
+    "ou_p": 0.57,
+    "btts_hit": true,
+    "btts_p": 0.567
+   }
+  },
+  {
    "id": "20261205-leeds-ipswich-town",
    "date": "2026-12-05",
    "league": "ENG1",
@@ -13752,6 +13771,25 @@
     "ou_p": 0.5127,
     "btts_hit": true,
     "btts_p": 0.5336
+   }
+  },
+  {
+   "id": "20261205-stoke-city-qpr",
+   "date": "2026-12-05",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "match": "Stoke City - QPR",
+   "score": "1-0",
+   "fc": {
+    "o": "1",
+    "p": 0.3642,
+    "c": "düşük",
+    "hit": true,
+    "score_hit": false,
+    "ou_hit": true,
+    "ou_p": 0.5428,
+    "btts_hit": false,
+    "btts_p": 0.5282
    }
   },
   {

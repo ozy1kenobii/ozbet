@@ -2556,6 +2556,25 @@
    }
   },
   {
+   "id": "20261122-hull-city-brighton",
+   "date": "2026-11-22",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Hull City - Brighton",
+   "score": "2-0",
+   "fc": {
+    "o": "2",
+    "p": 0.6952,
+    "c": "yüksek",
+    "hit": false,
+    "score_hit": false,
+    "ou_hit": false,
+    "ou_p": 0.5892,
+    "btts_hit": false,
+    "btts_p": 0.5101
+   }
+  },
+  {
    "id": "20261122-liverpool-manchester-united",
    "date": "2026-11-22",
    "league": "ENG1",

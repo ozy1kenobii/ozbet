@@ -16981,8 +16981,17 @@
    "away": {
     "name": "Coventry"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     0
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Piyasa modeli",
     "Maç başladı/bitti – son bülten verisi"
@@ -17003,6 +17012,10 @@
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
      "t": "2026-11-28T17:39:38+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {
@@ -85452,8 +85465,17 @@
    "away": {
     "name": "Stoke City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Piyasa modeli",
     "Maç başladı/bitti – son bülten verisi"
@@ -85474,6 +85496,10 @@
     "model": {
      "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
      "t": "2026-11-28T17:39:38+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-19T19:06:46+03:00"
     }
    },
    "odds": {

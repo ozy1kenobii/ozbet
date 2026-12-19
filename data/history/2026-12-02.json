@@ -945,6 +945,25 @@
    }
   },
   {
+   "id": "20261202-manchester-city-leeds-utd",
+   "date": "2026-12-02",
+   "league": "ENG1",
+   "league_name": "Premier Lig",
+   "match": "Man. City - Leeds Utd",
+   "score": "2-0",
+   "fc": {
+    "o": "1",
+    "p": 0.6224,
+    "c": "yüksek",
+    "hit": true,
+    "score_hit": false,
+    "ou_hit": false,
+    "ou_p": 0.601,
+    "btts_hit": false,
+    "btts_p": 0.5638
+   }
+  },
+  {
    "id": "20261202-manchester-city-leeds",
    "date": "2026-12-02",
    "league": "ENG1",

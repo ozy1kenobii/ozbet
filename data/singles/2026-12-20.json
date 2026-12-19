@@ -1,0 +1,3252 @@
+{
+ "schema": 1,
+ "rows": [
+  {
+   "id": "20261220-westerlo-kaa-gent",
+   "key": [
+    "2026-12-20",
+    "BEL1",
+    "westerlo",
+    "kaa-gent"
+   ],
+   "code": "3391593",
+   "kickoff": "2026-12-20T21:15:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3236,
+    "X": 0.2532,
+    "2": 0.4232
+   },
+   "odds": {
+    "1": 2.56,
+    "X": 3.16,
+    "2": 2.02
+   },
+   "market": {
+    "1": 0.3236,
+    "X": 0.2532,
+    "2": 0.4232
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.145136,
+   "break_even": 0.49505,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:31+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-standard-liege-anderlecht",
+   "key": [
+    "2026-12-20",
+    "BEL1",
+    "standard-liege",
+    "anderlecht"
+   ],
+   "code": "3391594",
+   "kickoff": "2026-12-20T15:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2952,
+    "X": 0.2551,
+    "2": 0.4497
+   },
+   "odds": {
+    "1": 2.83,
+    "X": 3.17,
+    "2": 1.88
+   },
+   "market": {
+    "1": 0.2885,
+    "X": 0.2526,
+    "2": 0.4589
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.154564,
+   "break_even": 0.531915,
+   "comparison": {
+    "BFE": {
+     "1": 0.2855,
+     "X": 0.2575,
+     "2": 0.457
+    },
+    "B365": {
+     "1": 0.2915,
+     "X": 0.2556,
+     "2": 0.4529
+    },
+    "BW": {
+     "1": 0.291,
+     "X": 0.2569,
+     "2": 0.4521
+    }
+   },
+   "reference": {
+    "1": 0.2855,
+    "X": 0.2575,
+    "2": 0.457
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:31+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-u-s-gilloise-brugge",
+   "key": [
+    "2026-12-20",
+    "BEL1",
+    "u-s-gilloise",
+    "brugge"
+   ],
+   "code": "3391599",
+   "kickoff": "2026-12-20T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4527,
+    "X": 0.2398,
+    "2": 0.3075
+   },
+   "odds": {
+    "1": 1.94,
+    "X": 3.34,
+    "2": 2.59
+   },
+   "market": {
+    "1": 0.443,
+    "X": 0.2374,
+    "2": 0.3196
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.121762,
+   "break_even": 0.515464,
+   "comparison": {
+    "BFE": {
+     "1": 0.4287,
+     "X": 0.2477,
+     "2": 0.3237
+    },
+    "B365": {
+     "1": 0.4329,
+     "X": 0.2496,
+     "2": 0.3175
+    },
+    "BW": {
+     "1": 0.4322,
+     "X": 0.2437,
+     "2": 0.3241
+    }
+   },
+   "reference": {
+    "1": 0.4287,
+    "X": 0.2477,
+    "2": 0.3237
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:31+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-st-truidense-kortrijk",
+   "key": [
+    "2026-12-20",
+    "BEL1",
+    "st-truidense",
+    "kortrijk"
+   ],
+   "code": "3391600",
+   "kickoff": "2026-12-20T18:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7142,
+    "X": 0.1637,
+    "2": 0.1222
+   },
+   "odds": {
+    "1": 1.24,
+    "X": 4.54,
+    "2": 5.63
+   },
+   "market": {
+    "1": 0.7196,
+    "X": 0.1598,
+    "2": 0.1206
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.114392,
+   "break_even": 0.806452,
+   "comparison": {
+    "BFE": {
+     "1": 0.6978,
+     "X": 0.1704,
+     "2": 0.1318
+    },
+    "B365": {
+     "1": 0.6873,
+     "X": 0.1839,
+     "2": 0.1288
+    },
+    "BW": {
+     "1": 0.6746,
+     "X": 0.1824,
+     "2": 0.1431
+    }
+   },
+   "reference": {
+    "1": 0.6978,
+    "X": 0.1704,
+    "2": 0.1318
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:31+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-darmstadt-98-greuther-furth",
+   "key": [
+    "2026-12-20",
+    "GER2",
+    "darmstadt-98",
+    "greuther-furth"
+   ],
+   "code": "3391685",
+   "kickoff": "2026-12-20T15:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4329,
+    "X": 0.2549,
+    "2": 0.3122
+   },
+   "odds": {
+    "1": 2.03,
+    "X": 3.14,
+    "2": 2.56
+   },
+   "market": {
+    "1": 0.421,
+    "X": 0.2552,
+    "2": 0.3237
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.121213,
+   "break_even": 0.492611,
+   "comparison": {
+    "BFE": {
+     "1": 0.4189,
+     "X": 0.2664,
+     "2": 0.3147
+    },
+    "B365": {
+     "1": 0.4227,
+     "X": 0.2498,
+     "2": 0.3274
+    },
+    "BW": {
+     "1": 0.4138,
+     "X": 0.2669,
+     "2": 0.3194
+    }
+   },
+   "reference": {
+    "1": 0.4189,
+    "X": 0.2664,
+    "2": 0.3147
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:31+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-hannover-96-kaiserslautern",
+   "key": [
+    "2026-12-20",
+    "GER2",
+    "hannover-96",
+    "kaiserslautern"
+   ],
+   "code": "3391687",
+   "kickoff": "2026-12-20T15:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4418,
+    "X": 0.2482,
+    "2": 0.31
+   },
+   "odds": {
+    "1": 1.96,
+    "X": 3.23,
+    "2": 2.62
+   },
+   "market": {
+    "1": 0.4379,
+    "X": 0.2469,
+    "2": 0.3153
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.134072,
+   "break_even": 0.510204,
+   "comparison": {
+    "BFE": {
+     "1": 0.4348,
+     "X": 0.2462,
+     "2": 0.319
+    },
+    "B365": {
+     "1": 0.4349,
+     "X": 0.2592,
+     "2": 0.3058
+    },
+    "BW": {
+     "1": 0.4442,
+     "X": 0.2521,
+     "2": 0.3037
+    }
+   },
+   "reference": {
+    "1": 0.4348,
+    "X": 0.2462,
+    "2": 0.319
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:31+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-heidenheim-braunschweig",
+   "key": [
+    "2026-12-20",
+    "GER2",
+    "heidenheim",
+    "braunschweig"
+   ],
+   "code": "3391688",
+   "kickoff": "2026-12-20T15:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5299,
+    "X": 0.2245,
+    "2": 0.2456
+   },
+   "odds": {
+    "1": 1.63,
+    "X": 3.55,
+    "2": 3.28
+   },
+   "market": {
+    "1": 0.537,
+    "X": 0.2206,
+    "2": 0.2425
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.136263,
+   "break_even": 0.613497,
+   "comparison": {
+    "BFE": {
+     "1": 0.532,
+     "X": 0.2265,
+     "2": 0.2415
+    },
+    "B365": {
+     "1": 0.5366,
+     "X": 0.2284,
+     "2": 0.235
+    },
+    "BW": {
+     "1": 0.5225,
+     "X": 0.2306,
+     "2": 0.247
+    }
+   },
+   "reference": {
+    "1": 0.532,
+    "X": 0.2265,
+    "2": 0.2415
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-freiburg-stuttgart",
+   "key": [
+    "2026-12-20",
+    "GER1",
+    "freiburg",
+    "stuttgart"
+   ],
+   "code": "3391694",
+   "kickoff": "2026-12-20T17:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.479,
+    "X": 0.2438,
+    "2": 0.2772
+   },
+   "odds": {
+    "1": 1.78,
+    "X": 3.28,
+    "2": 3.0
+   },
+   "market": {
+    "1": 0.4876,
+    "X": 0.2427,
+    "2": 0.2697
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.14738,
+   "break_even": 0.561798,
+   "comparison": {
+    "BFE": {
+     "1": 0.5059,
+     "X": 0.2424,
+     "2": 0.2517
+    },
+    "B365": {
+     "1": 0.5022,
+     "X": 0.2454,
+     "2": 0.2524
+    },
+    "BW": {
+     "1": 0.4956,
+     "X": 0.2378,
+     "2": 0.2666
+    }
+   },
+   "reference": {
+    "1": 0.5059,
+    "X": 0.2424,
+    "2": 0.2517
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-union-berlin-hoffenheim",
+   "key": [
+    "2026-12-20",
+    "GER1",
+    "union-berlin",
+    "hoffenheim"
+   ],
+   "code": "3391697",
+   "kickoff": "2026-12-20T19:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.245,
+    "X": 0.2194,
+    "2": 0.5356
+   },
+   "odds": {
+    "1": 3.39,
+    "X": 3.65,
+    "2": 1.59
+   },
+   "market": {
+    "1": 0.2337,
+    "X": 0.2138,
+    "2": 0.5525
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.148396,
+   "break_even": 0.628931,
+   "comparison": {
+    "BFE": {
+     "1": 0.2466,
+     "X": 0.2141,
+     "2": 0.5393
+    },
+    "B365": {
+     "1": 0.2338,
+     "X": 0.215,
+     "2": 0.5511
+    },
+    "BW": {
+     "1": 0.2454,
+     "X": 0.2208,
+     "2": 0.5338
+    }
+   },
+   "reference": {
+    "1": 0.2466,
+    "X": 0.2141,
+    "2": 0.5393
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-schalke-04-borussia-mgladbach",
+   "key": [
+    "2026-12-20",
+    "GER1",
+    "schalke-04",
+    "borussia-mgladbach"
+   ],
+   "code": "3391698",
+   "kickoff": "2026-12-20T21:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.429,
+    "X": 0.2462,
+    "2": 0.3248
+   },
+   "odds": {
+    "1": 1.94,
+    "X": 3.28,
+    "2": 2.63
+   },
+   "market": {
+    "1": 0.4432,
+    "X": 0.2427,
+    "2": 0.3141
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.16774,
+   "break_even": 0.515464,
+   "comparison": {
+    "BFE": {
+     "1": 0.4413,
+     "X": 0.2521,
+     "2": 0.3066
+    },
+    "B365": {
+     "1": 0.4455,
+     "X": 0.2497,
+     "2": 0.3048
+    },
+    "BW": {
+     "1": 0.4524,
+     "X": 0.2463,
+     "2": 0.3013
+    }
+   },
+   "reference": {
+    "1": 0.4413,
+    "X": 0.2521,
+    "2": 0.3066
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-nec-nijmegen-ado-den-haag",
+   "key": [
+    "2026-12-20",
+    "NED1",
+    "nec-nijmegen",
+    "ado-den-haag"
+   ],
+   "code": "3391758",
+   "kickoff": "2026-12-20T14:15:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6882,
+    "X": 0.1711,
+    "2": 0.1407
+   },
+   "odds": {
+    "1": 1.28,
+    "X": 4.4,
+    "2": 5.15
+   },
+   "market": {
+    "1": 0.6962,
+    "X": 0.1672,
+    "2": 0.1366
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.119104,
+   "break_even": 0.78125,
+   "comparison": {
+    "BFE": {
+     "1": 0.6662,
+     "X": 0.1823,
+     "2": 0.1515
+    },
+    "B365": {
+     "1": 0.6663,
+     "X": 0.1833,
+     "2": 0.1505
+    },
+    "BW": {
+     "1": 0.646,
+     "X": 0.19,
+     "2": 0.164
+    }
+   },
+   "reference": {
+    "1": 0.6662,
+    "X": 0.1823,
+    "2": 0.1515
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-feyenoord-twente",
+   "key": [
+    "2026-12-20",
+    "NED1",
+    "feyenoord",
+    "twente"
+   ],
+   "code": "3391761",
+   "kickoff": "2026-12-20T16:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4517,
+    "X": 0.229,
+    "2": 0.3193
+   },
+   "odds": {
+    "1": 1.88,
+    "X": 3.47,
+    "2": 2.62
+   },
+   "market": {
+    "1": 0.4585,
+    "X": 0.2265,
+    "2": 0.3151
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.150804,
+   "break_even": 0.531915,
+   "comparison": {
+    "BFE": {
+     "1": 0.4352,
+     "X": 0.2437,
+     "2": 0.3211
+    },
+    "B365": {
+     "1": 0.4476,
+     "X": 0.235,
+     "2": 0.3174
+    },
+    "BW": {
+     "1": 0.4433,
+     "X": 0.2377,
+     "2": 0.319
+    }
+   },
+   "reference": {
+    "1": 0.4352,
+    "X": 0.2437,
+    "2": 0.3211
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-cambuur-groningen",
+   "key": [
+    "2026-12-20",
+    "NED1",
+    "cambuur",
+    "groningen"
+   ],
+   "code": "3391762",
+   "kickoff": "2026-12-20T16:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3778,
+    "X": 0.2352,
+    "2": 0.387
+   },
+   "odds": {
+    "1": 2.26,
+    "X": 3.35,
+    "2": 2.17
+   },
+   "market": {
+    "1": 0.3731,
+    "X": 0.2363,
+    "2": 0.3906
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.16021,
+   "break_even": 0.460829,
+   "comparison": {
+    "BFE": {
+     "1": 0.3689,
+     "X": 0.2442,
+     "2": 0.3868
+    },
+    "B365": {
+     "1": 0.3683,
+     "X": 0.2483,
+     "2": 0.3835
+    },
+    "BW": {
+     "1": 0.3777,
+     "X": 0.2365,
+     "2": 0.3858
+    }
+   },
+   "reference": {
+    "1": 0.3689,
+    "X": 0.2442,
+    "2": 0.3868
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-go-ahead-eagles-ajax",
+   "key": [
+    "2026-12-20",
+    "NED1",
+    "go-ahead-eagles",
+    "ajax"
+   ],
+   "code": "3391763",
+   "kickoff": "2026-12-20T18:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.1964,
+    "X": 0.1944,
+    "2": 0.6092
+   },
+   "odds": {
+    "1": 4.0,
+    "X": 4.01,
+    "2": 1.42
+   },
+   "market": {
+    "1": 0.1891,
+    "X": 0.1885,
+    "2": 0.6223
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.134936,
+   "break_even": 0.704225,
+   "comparison": {
+    "BFE": {
+     "1": 0.2067,
+     "X": 0.1977,
+     "2": 0.5956
+    },
+    "B365": {
+     "1": 0.1956,
+     "X": 0.2071,
+     "2": 0.5973
+    },
+    "BW": {
+     "1": 0.2003,
+     "X": 0.2051,
+     "2": 0.5947
+    }
+   },
+   "reference": {
+    "1": 0.2067,
+    "X": 0.1977,
+    "2": 0.5956
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-catanzaro-arezzo",
+   "key": [
+    "2026-12-20",
+    "ITA2",
+    "catanzaro",
+    "arezzo"
+   ],
+   "code": "3391910",
+   "kickoff": "2026-12-20T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5628,
+    "X": 0.2521,
+    "2": 0.1851
+   },
+   "odds": {
+    "1": 1.58,
+    "X": 3.14,
+    "2": 4.02
+   },
+   "market": {
+    "1": 0.5555,
+    "X": 0.2551,
+    "2": 0.1894
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.110776,
+   "break_even": 0.632911,
+   "comparison": {
+    "BFE": {
+     "1": 0.5464,
+     "X": 0.2614,
+     "2": 0.1922
+    },
+    "B365": {
+     "1": 0.5575,
+     "X": 0.2579,
+     "2": 0.1845
+    },
+    "BW": {
+     "1": 0.5332,
+     "X": 0.2621,
+     "2": 0.2048
+    }
+   },
+   "reference": {
+    "1": 0.5464,
+    "X": 0.2614,
+    "2": 0.1922
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:32+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-us-palermo-v-entella",
+   "key": [
+    "2026-12-20",
+    "ITA2",
+    "us-palermo",
+    "v-entella"
+   ],
+   "code": "3391915",
+   "kickoff": "2026-12-20T19:15:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6945,
+    "X": 0.1896,
+    "2": 0.1159
+   },
+   "odds": {
+    "1": 1.27,
+    "X": 4.1,
+    "2": 5.99
+   },
+   "market": {
+    "1": 0.7038,
+    "X": 0.1837,
+    "2": 0.1125
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.117985,
+   "break_even": 0.787402,
+   "comparison": {
+    "BFE": {
+     "1": 0.6651,
+     "X": 0.2063,
+     "2": 0.1286
+    },
+    "B365": {
+     "1": 0.6556,
+     "X": 0.2244,
+     "2": 0.12
+    },
+    "BW": {
+     "1": 0.6552,
+     "X": 0.2054,
+     "2": 0.1395
+    }
+   },
+   "reference": {
+    "1": 0.6651,
+    "X": 0.2063,
+    "2": 0.1286
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-atalanta-napoli",
+   "key": [
+    "2026-12-20",
+    "ITA1",
+    "atalanta",
+    "napoli"
+   ],
+   "code": "3391918",
+   "kickoff": "2026-12-20T22:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.382,
+    "X": 0.2414,
+    "2": 0.3766
+   },
+   "odds": {
+    "1": 2.18,
+    "X": 3.34,
+    "2": 2.26
+   },
+   "market": {
+    "1": 0.389,
+    "X": 0.2375,
+    "2": 0.3735
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.16724,
+   "break_even": 0.458716,
+   "comparison": {
+    "BFE": {
+     "1": 0.3848,
+     "X": 0.2475,
+     "2": 0.3676
+    },
+    "B365": {
+     "1": 0.3746,
+     "X": 0.2507,
+     "2": 0.3746
+    },
+    "BW": {
+     "1": 0.3782,
+     "X": 0.2435,
+     "2": 0.3782
+    }
+   },
+   "reference": {
+    "1": 0.3848,
+    "X": 0.2475,
+    "2": 0.3676
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-torino-cagliari",
+   "key": [
+    "2026-12-20",
+    "ITA1",
+    "torino",
+    "cagliari"
+   ],
+   "code": "3391920",
+   "kickoff": "2026-12-20T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4884,
+    "X": 0.2802,
+    "2": 0.2314
+   },
+   "odds": {
+    "1": 1.76,
+    "X": 2.88,
+    "2": 3.51
+   },
+   "market": {
+    "1": 0.4936,
+    "X": 0.2827,
+    "2": 0.2237
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.140416,
+   "break_even": 0.568182,
+   "comparison": {
+    "BFE": {
+     "1": 0.4813,
+     "X": 0.2949,
+     "2": 0.2238
+    },
+    "B365": {
+     "1": 0.4809,
+     "X": 0.291,
+     "2": 0.2281
+    },
+    "BW": {
+     "1": 0.4764,
+     "X": 0.287,
+     "2": 0.2366
+    }
+   },
+   "reference": {
+    "1": 0.4813,
+    "X": 0.2949,
+    "2": 0.2238
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-genoa-udinese",
+   "key": [
+    "2026-12-20",
+    "ITA1",
+    "genoa",
+    "udinese"
+   ],
+   "code": "3391921",
+   "kickoff": "2026-12-20T20:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4209,
+    "X": 0.2981,
+    "2": 0.281
+   },
+   "odds": {
+    "1": 2.03,
+    "X": 2.7,
+    "2": 2.96
+   },
+   "market": {
+    "1": 0.4213,
+    "X": 0.3048,
+    "2": 0.2739
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.145573,
+   "break_even": 0.492611,
+   "comparison": {
+    "BFE": {
+     "1": 0.4201,
+     "X": 0.3092,
+     "2": 0.2707
+    },
+    "B365": {
+     "1": 0.4195,
+     "X": 0.3085,
+     "2": 0.272
+    },
+    "BW": {
+     "1": 0.4196,
+     "X": 0.2998,
+     "2": 0.2806
+    }
+   },
+   "reference": {
+    "1": 0.4201,
+    "X": 0.3092,
+    "2": 0.2707
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-venezia-monza",
+   "key": [
+    "2026-12-20",
+    "ITA1",
+    "venezia",
+    "monza"
+   ],
+   "code": "3391922",
+   "kickoff": "2026-12-20T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4115,
+    "X": 0.2723,
+    "2": 0.3162
+   },
+   "odds": {
+    "1": 2.03,
+    "X": 2.95,
+    "2": 2.69
+   },
+   "market": {
+    "1": 0.4205,
+    "X": 0.2742,
+    "2": 0.3053
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.164655,
+   "break_even": 0.492611,
+   "comparison": {
+    "BFE": {
+     "1": 0.4072,
+     "X": 0.2875,
+     "2": 0.3053
+    },
+    "B365": {
+     "1": 0.4262,
+     "X": 0.2778,
+     "2": 0.296
+    },
+    "BW": {
+     "1": 0.4257,
+     "X": 0.269,
+     "2": 0.3054
+    }
+   },
+   "reference": {
+    "1": 0.4072,
+    "X": 0.2875,
+    "2": 0.3053
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-fiorentina-bologna",
+   "key": [
+    "2026-12-20",
+    "ITA1",
+    "fiorentina",
+    "bologna"
+   ],
+   "code": "3391923",
+   "kickoff": "2026-12-20T14:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4333,
+    "X": 0.2758,
+    "2": 0.2909
+   },
+   "odds": {
+    "1": 1.92,
+    "X": 2.94,
+    "2": 2.93
+   },
+   "market": {
+    "1": 0.4478,
+    "X": 0.2756,
+    "2": 0.2767
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.168064,
+   "break_even": 0.520833,
+   "comparison": {
+    "BFE": {
+     "1": 0.4233,
+     "X": 0.2905,
+     "2": 0.2862
+    },
+    "B365": {
+     "1": 0.4248,
+     "X": 0.2853,
+     "2": 0.2899
+    },
+    "BW": {
+     "1": 0.4262,
+     "X": 0.2778,
+     "2": 0.296
+    }
+   },
+   "reference": {
+    "1": 0.4233,
+    "X": 0.2905,
+    "2": 0.2862
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-estrela-maritimo",
+   "key": [
+    "2026-12-20",
+    "POR1",
+    "estrela",
+    "maritimo"
+   ],
+   "code": "3392021",
+   "kickoff": "2026-12-20T21:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.491,
+    "X": 0.2594,
+    "2": 0.2496
+   },
+   "odds": {
+    "1": 1.78,
+    "X": 3.06,
+    "2": 3.22
+   },
+   "market": {
+    "1": 0.4879,
+    "X": 0.2637,
+    "2": 0.2483
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.12602,
+   "break_even": 0.561798,
+   "comparison": {
+    "BFE": {
+     "1": 0.4732,
+     "X": 0.2832,
+     "2": 0.2436
+    },
+    "B365": {
+     "1": 0.4956,
+     "X": 0.2598,
+     "2": 0.2446
+    },
+    "BW": {
+     "1": 0.4735,
+     "X": 0.2712,
+     "2": 0.2552
+    }
+   },
+   "reference": {
+    "1": 0.4732,
+    "X": 0.2832,
+    "2": 0.2436
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-santa-clara-v-guimaraes",
+   "key": [
+    "2026-12-20",
+    "POR1",
+    "santa-clara",
+    "v-guimaraes"
+   ],
+   "code": "3392026",
+   "kickoff": "2026-12-20T23:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3968,
+    "X": 0.2846,
+    "2": 0.3187
+   },
+   "odds": {
+    "1": 2.15,
+    "X": 2.86,
+    "2": 2.59
+   },
+   "market": {
+    "1": 0.3951,
+    "X": 0.2851,
+    "2": 0.3198
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.14688,
+   "break_even": 0.465116,
+   "comparison": {
+    "BFE": {
+     "1": 0.3898,
+     "X": 0.2951,
+     "2": 0.3151
+    },
+    "B365": {
+     "1": 0.3986,
+     "X": 0.2784,
+     "2": 0.323
+    },
+    "BW": {
+     "1": 0.3943,
+     "X": 0.287,
+     "2": 0.3187
+    }
+   },
+   "reference": {
+    "1": 0.3898,
+    "X": 0.2951,
+    "2": 0.3151
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-n-madeira-moreirense",
+   "key": [
+    "2026-12-20",
+    "POR1",
+    "n-madeira",
+    "moreirense"
+   ],
+   "code": "3392027",
+   "kickoff": "2026-12-20T18:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3855,
+    "X": 0.3027,
+    "2": 0.3119
+   },
+   "odds": {
+    "1": 2.2,
+    "X": 2.72,
+    "2": 2.65
+   },
+   "market": {
+    "1": 0.3855,
+    "X": 0.3027,
+    "2": 0.3119
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.1519,
+   "break_even": 0.454545,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-albacete-mallorca",
+   "key": [
+    "2026-12-20",
+    "ESP2",
+    "albacete",
+    "mallorca"
+   ],
+   "code": "3392157",
+   "kickoff": "2026-12-20T16:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3708,
+    "X": 0.2854,
+    "2": 0.3439
+   },
+   "odds": {
+    "1": 2.24,
+    "X": 2.88,
+    "2": 2.46
+   },
+   "market": {
+    "1": 0.3775,
+    "X": 0.2831,
+    "2": 0.3394
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.169408,
+   "break_even": 0.446429,
+   "comparison": {
+    "BFE": {
+     "1": 0.3766,
+     "X": 0.2945,
+     "2": 0.3289
+    },
+    "B365": {
+     "1": 0.3884,
+     "X": 0.2816,
+     "2": 0.33
+    },
+    "BW": {
+     "1": 0.3823,
+     "X": 0.2806,
+     "2": 0.3371
+    }
+   },
+   "reference": {
+    "1": 0.3766,
+    "X": 0.2945,
+    "2": 0.3289
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-s-gijon-leganes",
+   "key": [
+    "2026-12-20",
+    "ESP2",
+    "s-gijon",
+    "leganes"
+   ],
+   "code": "3392160",
+   "kickoff": "2026-12-20T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5015,
+    "X": 0.2731,
+    "2": 0.2254
+   },
+   "odds": {
+    "1": 1.75,
+    "X": 2.93,
+    "2": 3.47
+   },
+   "market": {
+    "1": 0.4965,
+    "X": 0.2769,
+    "2": 0.2266
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.122375,
+   "break_even": 0.571429,
+   "comparison": {
+    "BFE": {
+     "1": 0.4906,
+     "X": 0.2775,
+     "2": 0.232
+    },
+    "B365": {
+     "1": 0.4967,
+     "X": 0.2776,
+     "2": 0.2257
+    },
+    "BW": {
+     "1": 0.4799,
+     "X": 0.2746,
+     "2": 0.2455
+    }
+   },
+   "reference": {
+    "1": 0.4906,
+    "X": 0.2775,
+    "2": 0.232
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-tenerife-real-oviedo",
+   "key": [
+    "2026-12-20",
+    "ESP2",
+    "tenerife",
+    "real-oviedo"
+   ],
+   "code": "3392163",
+   "kickoff": "2026-12-20T18:15:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3575,
+    "X": 0.2999,
+    "2": 0.3426
+   },
+   "odds": {
+    "1": 2.35,
+    "X": 2.74,
+    "2": 2.44
+   },
+   "market": {
+    "1": 0.3575,
+    "X": 0.2999,
+    "2": 0.3426
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.159875,
+   "break_even": 0.425532,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:33+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-castellon-granada",
+   "key": [
+    "2026-12-20",
+    "ESP2",
+    "castellon",
+    "granada"
+   ],
+   "code": "3392166",
+   "kickoff": "2026-12-20T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7051,
+    "X": 0.1814,
+    "2": 0.1136
+   },
+   "odds": {
+    "1": 1.24,
+    "X": 4.26,
+    "2": 6.16
+   },
+   "market": {
+    "1": 0.7199,
+    "X": 0.1733,
+    "2": 0.1068
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.125676,
+   "break_even": 0.806452,
+   "comparison": {
+    "BFE": {
+     "1": 0.6934,
+     "X": 0.1888,
+     "2": 0.1178
+    },
+    "B365": {
+     "1": 0.6879,
+     "X": 0.1995,
+     "2": 0.1126
+    },
+    "BW": {
+     "1": 0.676,
+     "X": 0.1899,
+     "2": 0.1341
+    }
+   },
+   "reference": {
+    "1": 0.6934,
+    "X": 0.1888,
+    "2": 0.1178
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-andorra-cadiz",
+   "key": [
+    "2026-12-20",
+    "ESP2",
+    "andorra",
+    "cadiz"
+   ],
+   "code": "3392167",
+   "kickoff": "2026-12-20T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6053,
+    "X": 0.2248,
+    "2": 0.1699
+   },
+   "odds": {
+    "1": 1.44,
+    "X": 3.51,
+    "2": 4.49
+   },
+   "market": {
+    "1": 0.6135,
+    "X": 0.2224,
+    "2": 0.1641
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.128368,
+   "break_even": 0.694444,
+   "comparison": {
+    "B365": {
+     "1": 0.6028,
+     "X": 0.24,
+     "2": 0.1572
+    },
+    "BW": {
+     "1": 0.5832,
+     "X": 0.2368,
+     "2": 0.18
+    }
+   },
+   "reference": {
+    "1": 0.5859,
+    "X": 0.2362,
+    "2": 0.1779
+   },
+   "reference_source": "avg",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (avg) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-getafe-levante",
+   "key": [
+    "2026-12-20",
+    "ESP1",
+    "getafe",
+    "levante"
+   ],
+   "code": "3392280",
+   "kickoff": "2026-12-20T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3924,
+    "X": 0.2945,
+    "2": 0.3131
+   },
+   "odds": {
+    "1": 2.15,
+    "X": 2.78,
+    "2": 2.65
+   },
+   "market": {
+    "1": 0.3947,
+    "X": 0.2943,
+    "2": 0.3111
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.15634,
+   "break_even": 0.465116,
+   "comparison": {
+    "BFE": {
+     "1": 0.3926,
+     "X": 0.3037,
+     "2": 0.3037
+    },
+    "B365": {
+     "1": 0.3986,
+     "X": 0.3057,
+     "2": 0.2957
+    },
+    "BW": {
+     "1": 0.3965,
+     "X": 0.2891,
+     "2": 0.3144
+    }
+   },
+   "reference": {
+    "1": 0.3926,
+    "X": 0.3037,
+    "2": 0.3037
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-dep-la-coruna-real-madrid",
+   "key": [
+    "2026-12-20",
+    "ESP1",
+    "dep-la-coruna",
+    "real-madrid"
+   ],
+   "code": "3392282",
+   "kickoff": "2026-12-20T23:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.0519,
+    "X": 0.1017,
+    "2": 0.8464
+   },
+   "odds": {
+    "1": 10.15,
+    "X": 6.5,
+    "2": 1.05
+   },
+   "market": {
+    "1": 0.0476,
+    "X": 0.0937,
+    "2": 0.8587
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.11128,
+   "break_even": 0.952381,
+   "comparison": {
+    "BFE": {
+     "1": 0.0746,
+     "X": 0.1292,
+     "2": 0.7962
+    },
+    "B365": {
+     "1": 0.0767,
+     "X": 0.1276,
+     "2": 0.7958
+    },
+    "BW": {
+     "1": 0.0888,
+     "X": 0.1336,
+     "2": 0.7775
+    }
+   },
+   "reference": {
+    "1": 0.0746,
+    "X": 0.1292,
+    "2": 0.7962
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-celta-vigo-atletico-madrid",
+   "key": [
+    "2026-12-20",
+    "ESP1",
+    "celta-vigo",
+    "atletico-madrid"
+   ],
+   "code": "3392286",
+   "kickoff": "2026-12-20T18:15:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2687,
+    "X": 0.2684,
+    "2": 0.463
+   },
+   "odds": {
+    "1": 3.06,
+    "X": 3.01,
+    "2": 1.84
+   },
+   "market": {
+    "1": 0.2628,
+    "X": 0.2679,
+    "2": 0.4693
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.14808,
+   "break_even": 0.543478,
+   "comparison": {
+    "BFE": {
+     "1": 0.2305,
+     "X": 0.2719,
+     "2": 0.4976
+    },
+    "B365": {
+     "1": 0.2248,
+     "X": 0.2582,
+     "2": 0.517
+    },
+    "BW": {
+     "1": 0.2251,
+     "X": 0.2662,
+     "2": 0.5087
+    }
+   },
+   "reference": {
+    "1": 0.2305,
+    "X": 0.2719,
+    "2": 0.4976
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-alaves-elche",
+   "key": [
+    "2026-12-20",
+    "ESP1",
+    "alaves",
+    "elche"
+   ],
+   "code": "3392287",
+   "kickoff": "2026-12-20T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5484,
+    "X": 0.247,
+    "2": 0.2047
+   },
+   "odds": {
+    "1": 1.57,
+    "X": 3.26,
+    "2": 3.89
+   },
+   "market": {
+    "1": 0.5591,
+    "X": 0.2439,
+    "2": 0.197
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.139012,
+   "break_even": 0.636943,
+   "comparison": {
+    "BFE": {
+     "1": 0.5409,
+     "X": 0.2552,
+     "2": 0.204
+    },
+    "B365": {
+     "1": 0.5371,
+     "X": 0.2552,
+     "2": 0.2077
+    },
+    "BW": {
+     "1": 0.539,
+     "X": 0.2481,
+     "2": 0.2129
+    }
+   },
+   "reference": {
+    "1": 0.5409,
+    "X": 0.2552,
+    "2": 0.204
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-rayo-vallecano-malaga",
+   "key": [
+    "2026-12-20",
+    "ESP1",
+    "rayo-vallecano",
+    "malaga"
+   ],
+   "code": "3392289",
+   "kickoff": "2026-12-20T16:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.647,
+    "X": 0.203,
+    "2": 0.15
+   },
+   "odds": {
+    "1": 1.39,
+    "X": 3.76,
+    "2": 4.67
+   },
+   "market": {
+    "1": 0.6384,
+    "X": 0.2051,
+    "2": 0.1566
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.10067,
+   "break_even": 0.719424,
+   "comparison": {
+    "BFE": {
+     "1": 0.6148,
+     "X": 0.2203,
+     "2": 0.1649
+    },
+    "B365": {
+     "1": 0.6149,
+     "X": 0.227,
+     "2": 0.1581
+    },
+    "BW": {
+     "1": 0.6036,
+     "X": 0.2217,
+     "2": 0.1748
+    }
+   },
+   "reference": {
+    "1": 0.6148,
+    "X": 0.2203,
+    "2": 0.1649
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-sunderland-crystal-palace",
+   "key": [
+    "2026-12-20",
+    "ENG1",
+    "sunderland",
+    "crystal-palace"
+   ],
+   "code": "3392601",
+   "kickoff": "2026-12-20T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4056,
+    "X": 0.2808,
+    "2": 0.3136
+   },
+   "odds": {
+    "1": 2.1,
+    "X": 2.92,
+    "2": 2.62
+   },
+   "market": {
+    "1": 0.4058,
+    "X": 0.2785,
+    "2": 0.3157
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.14824,
+   "break_even": 0.47619,
+   "comparison": {
+    "BFE": {
+     "1": 0.4089,
+     "X": 0.289,
+     "2": 0.3021
+    },
+    "B365": {
+     "1": 0.417,
+     "X": 0.2868,
+     "2": 0.2962
+    },
+    "BW": {
+     "1": 0.4166,
+     "X": 0.2777,
+     "2": 0.3058
+    }
+   },
+   "reference": {
+    "1": 0.4089,
+    "X": 0.289,
+    "2": 0.3021
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-brighton-ipswich-town",
+   "key": [
+    "2026-12-20",
+    "ENG1",
+    "brighton",
+    "ipswich-town"
+   ],
+   "code": "3392602",
+   "kickoff": "2026-12-20T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7857,
+    "X": 0.1396,
+    "2": 0.0747
+   },
+   "odds": {
+    "1": 1.13,
+    "X": 5.16,
+    "2": 8.08
+   },
+   "market": {
+    "1": 0.7952,
+    "X": 0.1335,
+    "2": 0.0712
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.112159,
+   "break_even": 0.884956,
+   "comparison": {
+    "BFE": {
+     "1": 0.7375,
+     "X": 0.1645,
+     "2": 0.098
+    },
+    "B365": {
+     "1": 0.7428,
+     "X": 0.1562,
+     "2": 0.101
+    },
+    "BW": {
+     "1": 0.7282,
+     "X": 0.1657,
+     "2": 0.1061
+    }
+   },
+   "reference": {
+    "1": 0.7375,
+    "X": 0.1645,
+    "2": 0.098
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-nottingham-f-everton",
+   "key": [
+    "2026-12-20",
+    "ENG1",
+    "nottingham-f",
+    "everton"
+   ],
+   "code": "3392603",
+   "kickoff": "2026-12-20T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4519,
+    "X": 0.279,
+    "2": 0.269
+   },
+   "odds": {
+    "1": 1.89,
+    "X": 2.93,
+    "2": 3.03
+   },
+   "market": {
+    "1": 0.4563,
+    "X": 0.2772,
+    "2": 0.2665
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.145909,
+   "break_even": 0.529101,
+   "comparison": {
+    "BFE": {
+     "1": 0.4466,
+     "X": 0.2865,
+     "2": 0.2669
+    },
+    "B365": {
+     "1": 0.4457,
+     "X": 0.2857,
+     "2": 0.2686
+    },
+    "BW": {
+     "1": 0.4458,
+     "X": 0.2771,
+     "2": 0.2771
+    }
+   },
+   "reference": {
+    "1": 0.4466,
+    "X": 0.2865,
+    "2": 0.2669
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-arsenal-manchester-united",
+   "key": [
+    "2026-12-20",
+    "ENG1",
+    "arsenal",
+    "manchester-united"
+   ],
+   "code": "3392608",
+   "kickoff": "2026-12-20T19:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7222,
+    "X": 0.1612,
+    "2": 0.1166
+   },
+   "odds": {
+    "1": 1.22,
+    "X": 4.72,
+    "2": 6.01
+   },
+   "market": {
+    "1": 0.7348,
+    "X": 0.1535,
+    "2": 0.1117
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.118916,
+   "break_even": 0.819672,
+   "comparison": {
+    "BFE": {
+     "1": 0.7007,
+     "X": 0.17,
+     "2": 0.1293
+    },
+    "B365": {
+     "1": 0.6991,
+     "X": 0.1642,
+     "2": 0.1367
+    },
+    "BW": {
+     "1": 0.6971,
+     "X": 0.1749,
+     "2": 0.128
+    }
+   },
+   "reference": {
+    "1": 0.7007,
+    "X": 0.17,
+    "2": 0.1293
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-istanbulspor-sivasspor",
+   "key": [
+    "2026-12-20",
+    "TR2",
+    "istanbulspor",
+    "sivasspor"
+   ],
+   "code": "3392707",
+   "kickoff": "2026-12-20T13:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4082,
+    "X": 0.2656,
+    "2": 0.3262
+   },
+   "odds": {
+    "1": 2.02,
+    "X": 2.91,
+    "2": 2.45
+   },
+   "market": {
+    "1": 0.4082,
+    "X": 0.2656,
+    "2": 0.3262
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.175436,
+   "break_even": 0.49505,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-igdir-vanspor",
+   "key": [
+    "2026-12-20",
+    "TR2",
+    "igdir",
+    "vanspor"
+   ],
+   "code": "3392709",
+   "kickoff": "2026-12-20T16:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.596,
+    "X": 0.232,
+    "2": 0.1719
+   },
+   "odds": {
+    "1": 1.44,
+    "X": 3.23,
+    "2": 4.09
+   },
+   "market": {
+    "1": 0.596,
+    "X": 0.232,
+    "2": 0.1719
+   },
+   "basis": "piyasa",
+   "confidence": "orta",
+   "ev": -0.14176,
+   "break_even": 0.694444,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-muglaspor-a-keciorengucu",
+   "key": [
+    "2026-12-20",
+    "TR2",
+    "muglaspor",
+    "a-keciorengucu"
+   ],
+   "code": "3392716",
+   "kickoff": "2026-12-20T19:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2842,
+    "X": 0.259,
+    "2": 0.4568
+   },
+   "odds": {
+    "1": 2.75,
+    "X": 2.97,
+    "2": 1.83
+   },
+   "market": {
+    "1": 0.2842,
+    "X": 0.259,
+    "2": 0.4568
+   },
+   "basis": "piyasa",
+   "confidence": "orta",
+   "ev": -0.164056,
+   "break_even": 0.546448,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-genclerbirligi-corum",
+   "key": [
+    "2026-12-20",
+    "TR1",
+    "genclerbirligi",
+    "corum"
+   ],
+   "code": "3392717",
+   "kickoff": "2026-12-20T13:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3501,
+    "X": 0.2708,
+    "2": 0.3791
+   },
+   "odds": {
+    "1": 2.41,
+    "X": 2.98,
+    "2": 2.22
+   },
+   "market": {
+    "1": 0.3472,
+    "X": 0.2717,
+    "2": 0.3811
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.158398,
+   "break_even": 0.45045,
+   "comparison": {
+    "BFE": {
+     "1": 0.3494,
+     "X": 0.2825,
+     "2": 0.3681
+    },
+    "B365": {
+     "1": 0.3598,
+     "X": 0.2728,
+     "2": 0.3675
+    },
+    "BW": {
+     "1": 0.3502,
+     "X": 0.2774,
+     "2": 0.3724
+    }
+   },
+   "reference": {
+    "1": 0.3494,
+    "X": 0.2825,
+    "2": 0.3681
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-samsunspor-gaziantep",
+   "key": [
+    "2026-12-20",
+    "TR1",
+    "samsunspor",
+    "gaziantep"
+   ],
+   "code": "3392718",
+   "kickoff": "2026-12-20T16:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4909,
+    "X": 0.2501,
+    "2": 0.259
+   },
+   "odds": {
+    "1": 1.78,
+    "X": 3.22,
+    "2": 3.06
+   },
+   "market": {
+    "1": 0.4879,
+    "X": 0.2483,
+    "2": 0.2637
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.126198,
+   "break_even": 0.561798,
+   "comparison": {
+    "BFE": {
+     "1": 0.473,
+     "X": 0.2561,
+     "2": 0.2709
+    },
+    "B365": {
+     "1": 0.4869,
+     "X": 0.2525,
+     "2": 0.2606
+    },
+    "BW": {
+     "1": 0.4703,
+     "X": 0.2525,
+     "2": 0.2772
+    }
+   },
+   "reference": {
+    "1": 0.473,
+    "X": 0.2561,
+    "2": 0.2709
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-besiktas-caykur-rizespor",
+   "key": [
+    "2026-12-20",
+    "TR1",
+    "besiktas",
+    "caykur-rizespor"
+   ],
+   "code": "3392721",
+   "kickoff": "2026-12-20T19:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.726,
+    "X": 0.1555,
+    "2": 0.1184
+   },
+   "odds": {
+    "1": 1.21,
+    "X": 4.84,
+    "2": 5.95
+   },
+   "market": {
+    "1": 0.74,
+    "X": 0.1476,
+    "2": 0.1124
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.12154,
+   "break_even": 0.826446,
+   "comparison": {
+    "BFE": {
+     "1": 0.6931,
+     "X": 0.1706,
+     "2": 0.1362
+    },
+    "B365": {
+     "1": 0.6964,
+     "X": 0.1792,
+     "2": 0.1244
+    },
+    "BW": {
+     "1": 0.6871,
+     "X": 0.1714,
+     "2": 0.1415
+    }
+   },
+   "reference": {
+    "1": 0.6931,
+    "X": 0.1706,
+    "2": 0.1362
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-19T19:18:46+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261220-river-plate-belgrano",
+   "key": [
+    "2026-12-20",
+    "arjantin prof. lig şampiyonlar kupası",
+    "river-plate",
+    "belgrano"
+   ],
+   "code": "3473812",
+   "kickoff": "2026-12-20T01:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5388,
+    "X": 0.2802,
+    "2": 0.1811
+   },
+   "odds": {
+    "1": 1.58,
+    "X": 2.78,
+    "2": 3.95
+   },
+   "market": {
+    "1": 0.5388,
+    "X": 0.2802,
+    "2": 0.1811
+   },
+   "basis": "piyasa",
+   "confidence": "orta",
+   "ev": -0.148696,
+   "break_even": 0.632911,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-19T19:28:39+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-19T19:26:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-19T19:18:45+03:00"
+    }
+   }
+  }
+ ]
+}
