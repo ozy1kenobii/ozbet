@@ -1524,7 +1524,9 @@
     0.229736
    ],
    "drawGap": -0.011304,
-   "reasons": [],
+   "reasons": [
+    "Maç öncesi kayıt süresi kapalı"
+   ],
    "info": {
     "official": {
      "name": "",
