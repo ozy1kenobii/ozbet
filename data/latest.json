@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
  "date": "2026-12-20",
- "generated_at": "2026-12-20T22:39:18+03:00",
+ "generated_at": "2026-12-20T23:51:19+03:00",
  "run_label": "18:30",
  "sources": [
   {
    "id": "nesine_results",
    "name": "Nesine (sonuçlar)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:27:33+03:00",
+   "fetched_at": "2026-12-20T23:41:35+03:00",
    "note": "Devre dışı: robots.txt sonuç sayfalarına otomatik erişimi yasaklıyor.",
    "items": 0
   },
@@ -16,7 +16,7 @@
    "id": "flashscore",
    "name": "Flashscore (fikstür, sonuç, eksik oyuncu)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:27:33+03:00",
+   "fetched_at": "2026-12-20T23:41:35+03:00",
    "note": "Devre dışı: kullanım şartları otomatik istek ve veri çıkarmayı yasaklıyor (md. 2.9-2.10).",
    "items": 0
   },
@@ -24,7 +24,7 @@
    "id": "forebet",
    "name": "Forebet (matematiksel tahmin)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:27:33+03:00",
+   "fetched_at": "2026-12-20T23:41:35+03:00",
    "note": "Devre dışı: site Cloudflare bot doğrulamasıyla korunuyor (her istekte HTTP 403) ve veri çekilmeyecek kaynaklar listesinde; koruma aşılmaz.",
    "items": 0
   },
@@ -32,7 +32,7 @@
    "id": "soccerstats",
    "name": "SoccerStats (lig istatistik eğilimi)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:27:33+03:00",
+   "fetched_at": "2026-12-20T23:41:35+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır.",
    "items": 0
   },
@@ -40,7 +40,7 @@
    "id": "soccerstats_tr2",
    "name": "SoccerStats sonuçlar (1. Lig geçmişi)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:27:33+03:00",
+   "fetched_at": "2026-12-20T23:41:35+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır. 1. Lig geçmişi TFF'den geliyor.",
    "items": 0
   },
@@ -48,7 +48,7 @@
    "id": "api_football",
    "name": "API-Football (yedek, anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:27:33+03:00",
+   "fetched_at": "2026-12-20T23:41:35+03:00",
    "note": "Ücretsiz modda API_FOOTBALL_KEY kullanılmaz.",
    "items": 0
   },
@@ -56,23 +56,23 @@
    "id": "nesine",
    "name": "Nesine iddaa bülteni (kod, MBS, oran)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:27:34+03:00",
+   "fetched_at": "2026-12-20T23:41:37+03:00",
    "note": null,
-   "items": 76
+   "items": 201
   },
   {
    "id": "iddaa",
    "name": "iddaa.com resmi bülten (oran, MBS)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:27:35+03:00",
+   "fetched_at": "2026-12-20T23:41:41+03:00",
    "note": null,
-   "items": 66
+   "items": 58
   },
   {
    "id": "football_data_fixtures",
    "name": "football-data.co.uk fixtures.csv (oran yedeği)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:27:36+03:00",
+   "fetched_at": "2026-12-20T23:41:41+03:00",
    "note": null,
    "items": 52
   },
@@ -80,7 +80,7 @@
    "id": "football_data_history",
    "name": "football-data.co.uk (geçmiş sonuçlar + oranlar)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:28:27+03:00",
+   "fetched_at": "2026-12-20T23:41:44+03:00",
    "note": null,
    "items": 17149
   },
@@ -88,7 +88,7 @@
    "id": "understat",
    "name": "Understat (xG, 5 büyük lig)",
    "status": "missing",
-   "fetched_at": "2026-12-20T22:28:27+03:00",
+   "fetched_at": "2026-12-20T23:41:44+03:00",
    "note": "Maintenance: understat bakımda (site 'We will come back soon' sayfası döndürüyor)",
    "items": 0
   },
@@ -96,7 +96,7 @@
    "id": "tff_tr2",
    "name": "TFF sonuçlar (1. Lig güncel sezon; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:28:52+03:00",
+   "fetched_at": "2026-12-20T23:41:56+03:00",
    "note": null,
    "items": 187
   },
@@ -104,7 +104,7 @@
    "id": "archive_history",
    "name": "Birikimli sonuç arşivi (modele giren ligler)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:28:52+03:00",
+   "fetched_at": "2026-12-20T23:41:56+03:00",
    "note": "Henüz eşik altında: BEL1 10/60, ESP1 10/60, GER1 9/60, GER2 9/60, GRE1 7/60, ITA1 12/60, ITA2 10/60, NED1 9/60, POR1 9/60, SCO1 3/60, TR1 9/60",
    "items": 0
   },
@@ -112,7 +112,7 @@
    "id": "api_football_history",
    "name": "API-Football geçmiş (1. Lig vb., anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-20T22:28:52+03:00",
+   "fetched_at": "2026-12-20T23:41:56+03:00",
    "note": "Ücretsiz modda API_FOOTBALL_KEY kullanılmaz.",
    "items": 0
   },
@@ -120,15 +120,15 @@
    "id": "tff_referees",
    "name": "TFF hakem atamaları (Süper Lig; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:32:29+03:00",
-   "note": "64 maç hakemi okundu; 50 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
-   "items": 64
+   "fetched_at": "2026-12-20T23:45:23+03:00",
+   "note": "104 maç hakemi okundu; 85 geçmiş satıra, 1 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
+   "items": 104
   },
   {
    "id": "clubelo",
    "name": "ClubElo (kulüp Elo puanları, lig-arası düzeltme)",
    "status": "missing",
-   "fetched_at": "2026-12-20T22:35:58+03:00",
+   "fetched_at": "2026-12-20T23:48:53+03:00",
    "note": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-20 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0",
    "items": 0
   },
@@ -136,23 +136,23 @@
    "id": "transfermarkt",
    "name": "Transfermarkt (sakatlık listesi)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:36:03+03:00",
+   "fetched_at": "2026-12-20T23:48:57+03:00",
    "note": null,
-   "items": 55
+   "items": 88
   },
   {
    "id": "news_rss",
    "name": "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:36:13+03:00",
-   "note": "10 akış okundu; okunamayan: espn_soccer(Blocked), guardian_football(Blocked)",
-   "items": 4
+   "fetched_at": "2026-12-20T23:49:00+03:00",
+   "note": "12 akış okundu; okunamayan: espn_soccer(Blocked), guardian_football(Blocked)",
+   "items": 31
   },
   {
    "id": "sportytrader",
    "name": "SportyTrader (uzman tahmini)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:36:33+03:00",
+   "fetched_at": "2026-12-20T23:49:02+03:00",
    "note": null,
    "items": 18
   },
@@ -160,7 +160,7 @@
    "id": "freesupertips",
    "name": "FreeSuperTips (ipucu)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:36:59+03:00",
+   "fetched_at": "2026-12-20T23:49:02+03:00",
    "note": null,
    "items": 11
   },
@@ -168,17 +168,17 @@
    "id": "sharp_edge",
    "name": "Keskin piyasa farkı (iddaa × Pinnacle/Betfair adil olasılık; hipotez, kanıtlanmış kazanç değil)",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:37:16+03:00",
-   "note": "5 maç kıyaslandı (betfair 5); 0 maçta fark eşiği aşıldı. Referans oranlar fixtures.csv'nin son güncellemesine aittir (anlık değil).",
-   "items": 5
+   "fetched_at": "2026-12-20T23:49:22+03:00",
+   "note": "24 maç kıyaslandı (avg 1, betfair 23); 0 maçta fark eşiği aşıldı. Referans oranlar fixtures.csv'nin son güncellemesine aittir (anlık değil).",
+   "items": 24
   },
   {
    "id": "pipeline",
    "name": "OZBET işleme",
    "status": "ok",
-   "fetched_at": "2026-12-20T22:39:18+03:00",
-   "note": "Eşlenemeyen lig adları (ilk 15): Afrika (CAF) Konfederasyon Kupası, Almanya 3. Lig, Arjantin Primera B, Yükselme Playofflar, Belçika 2. Lig, İlk Etap, Bolivya Prof. Ligi, Düşme Playoff, Fas Premier Ligi, Fransa Kupası, Jamaika Premier Lig, Portekiz 2. Lig, İspanya Kupası, Kadınlar, İspanya Primera RFEF",
-   "items": 377
+   "fetched_at": "2026-12-20T23:51:19+03:00",
+   "note": "Eşlenemeyen lig adları (ilk 15): Afrika (CAF) Konfederasyon Kupası, Afrika (CAF) Şampiyonlar Ligi, Almanya 3. Lig, Almanya Kadınlar Bundesliga, Arjantin Primera B, Yükselme Playofflar, Arnavutluk Süper Ligi, Bahreyn Kral Kupası, Belçika 2. Lig, İlk Etap, Bolivya Prof. Ligi, Düşme Playoff, Etiyopya Premier Lig, Fas Botola 2, Fas Premier Ligi, Fransa Kupası, Gana Premier Lig, Hollanda Eredivisie Kadınlar",
+   "items": 378
   }
  ],
  "leagues": [
@@ -33505,7 +33505,7 @@
    "result": null,
    "flags": [
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
-    "Önceki çalıştırmadan (kaynak güncellenemedi)"
+    "Maç başladı/bitti – son bülten verisi"
    ],
    "provenance": {
     "fixture": {
@@ -35517,7 +35517,8 @@
    "status": "live",
    "result": null,
    "flags": [
-    "Piyasa modeli"
+    "Piyasa modeli",
+    "Maç başladı/bitti – son bülten verisi"
    ],
    "provenance": {
     "fixture": {
@@ -465040,7 +465041,7 @@
    "comment_source": "kural",
    "odds_analysis_iddaa": {
     "status": "dusuk_guven",
-    "n": 53,
+    "n": 57,
     "scope": "tüm ligler",
     "match_point": {
      "1": 0.335,
@@ -465054,102 +465055,102 @@
     "markets": [
      {
       "market": "1",
-      "observed": 0.283,
+      "observed": 0.3158,
       "ci": [
-       0.1797,
-       0.4157
+       0.21,
+       0.4448
       ],
-      "market_p": 0.3325,
+      "market_p": 0.3316,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.2453,
+      "observed": 0.2281,
       "ci": [
-       0.1493,
-       0.3757
+       0.1384,
+       0.3521
       ],
-      "market_p": 0.2622,
+      "market_p": 0.2632,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.4717,
+      "observed": 0.4561,
       "ci": [
-       0.3438,
-       0.6034
+       0.3337,
+       0.5841
       ],
-      "market_p": 0.4053,
+      "market_p": 0.4052,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.5849,
+      "observed": 0.5965,
       "ci": [
-       0.4509,
-       0.7074
+       0.467,
+       0.7138
       ],
-      "market_p": 0.5524,
+      "market_p": 0.5479,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.4151,
+      "observed": 0.4035,
       "ci": [
-       0.2926,
-       0.5491
+       0.2862,
+       0.533
       ],
-      "market_p": 0.4476,
+      "market_p": 0.4521,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.0566,
-     0.1698,
-     0.1887,
-     0.1887,
-     0.1887,
-     0.2075
+     0.0526,
+     0.1754,
+     0.1754,
+     0.193,
+     0.1754,
+     0.2281
     ],
     "scores": [
      [
-      0.0566,
-      0.1321,
-      0.0566,
+      0.0526,
+      0.1404,
+      0.0526,
       0.0,
       0.0
      ],
      [
-      0.0377,
-      0.0755,
-      0.0943,
-      0.0189,
-      0.0377
+      0.0351,
+      0.0702,
+      0.0877,
+      0.0175,
+      0.0351
      ],
      [
-      0.0566,
-      0.0943,
-      0.1132,
-      0.0566,
+      0.0526,
+      0.1053,
+      0.1053,
+      0.0526,
       0.0
      ],
      [
       0.0,
-      0.0377,
-      0.0189,
+      0.0351,
+      0.0175,
       0.0,
-      0.0377
+      0.0351
      ],
      [
-      0.0189,
-      0.0,
+      0.0175,
+      0.0351,
       0.0,
       0.0,
       0.0
      ]
     ],
-    "scores_other": 0.0566
+    "scores_other": 0.0526
    },
    "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)"
   },
@@ -466736,7 +466737,120 @@
    "value_note": "Değer yok",
    "comment": "Tahmin: Ev sahibi kazanır (%35, güven düşük); en olası skor 1-1 (%14); 2.5 Alt %65; KG Yok %57. OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
    "comment_source": "kural",
-   "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)"
+   "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)",
+   "odds_analysis_iddaa": {
+    "status": "dusuk_guven",
+    "n": 31,
+    "scope": "tüm ligler",
+    "match_point": {
+     "1": 0.354,
+     "X": 0.309,
+     "2": 0.337
+    },
+    "date_range": [
+     "2026-11-07",
+     "2026-12-14"
+    ],
+    "markets": [
+     {
+      "market": "1",
+      "observed": 0.2903,
+      "ci": [
+       0.161,
+       0.4659
+      ],
+      "market_p": 0.3666,
+      "note": "piyasayla uyumlu"
+     },
+     {
+      "market": "X",
+      "observed": 0.4194,
+      "ci": [
+       0.2642,
+       0.5923
+      ],
+      "market_p": 0.2866,
+      "note": "piyasayla uyumlu"
+     },
+     {
+      "market": "2",
+      "observed": 0.2903,
+      "ci": [
+       0.161,
+       0.4659
+      ],
+      "market_p": 0.3468,
+      "note": "piyasayla uyumlu"
+     },
+     {
+      "market": "O2.5",
+      "observed": 0.3871,
+      "ci": [
+       0.2373,
+       0.5618
+      ],
+      "market_p": 0.4581,
+      "note": "piyasayla uyumlu"
+     },
+     {
+      "market": "U2.5",
+      "observed": 0.6129,
+      "ci": [
+       0.4382,
+       0.7627
+      ],
+      "market_p": 0.5419,
+      "note": "piyasayla uyumlu"
+     }
+    ],
+    "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
+    "goals": [
+     0.129,
+     0.2258,
+     0.2581,
+     0.129,
+     0.129,
+     0.129
+    ],
+    "scores": [
+     [
+      0.129,
+      0.0968,
+      0.0645,
+      0.0323,
+      0.0323
+     ],
+     [
+      0.129,
+      0.1613,
+      0.0323,
+      0.0,
+      0.0323
+     ],
+     [
+      0.0323,
+      0.0645,
+      0.0968,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0323,
+      0.0323,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "scores_other": 0.0323
+   }
   },
   {
    "id": "20261220-manchester-united--w-tottenham--w",
@@ -468667,7 +468781,7 @@
    "comment_source": "kural",
    "odds_analysis_iddaa": {
     "status": "dusuk_guven",
-    "n": 47,
+    "n": 49,
     "scope": "tüm ligler",
     "match_point": {
      "1": 0.397,
@@ -468681,102 +468795,102 @@
     "markets": [
      {
       "market": "1",
-      "observed": 0.4043,
+      "observed": 0.4082,
       "ci": [
-       0.2764,
-       0.5466
+       0.2822,
+       0.5475
       ],
-      "market_p": 0.3915,
+      "market_p": 0.392,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.234,
+      "observed": 0.2449,
       "ci": [
-       0.136,
-       0.3722
+       0.146,
+       0.3809
       ],
-      "market_p": 0.2583,
+      "market_p": 0.2579,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.3617,
+      "observed": 0.3469,
       "ci": [
-       0.2397,
-       0.5046
+       0.2292,
+       0.4869
       ],
-      "market_p": 0.3502,
+      "market_p": 0.3501,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.5745,
+      "observed": 0.5918,
       "ci": [
-       0.4328,
-       0.7049
+       0.4525,
+       0.7178
       ],
-      "market_p": 0.5703,
+      "market_p": 0.5722,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.4255,
+      "observed": 0.4082,
       "ci": [
-       0.2951,
-       0.5672
+       0.2822,
+       0.5475
       ],
-      "market_p": 0.4297,
+      "market_p": 0.4278,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.0851,
-     0.1489,
-     0.1915,
-     0.234,
-     0.1277,
-     0.2128
+     0.0816,
+     0.1429,
+     0.1837,
+     0.2245,
+     0.1224,
+     0.2449
     ],
     "scores": [
      [
-      0.0851,
-      0.0851,
-      0.0426,
+      0.0816,
+      0.0816,
+      0.0408,
       0.0,
-      0.0213
+      0.0204
      ],
      [
-      0.0638,
-      0.0851,
-      0.1064,
+      0.0612,
+      0.0816,
+      0.102,
       0.0,
-      0.0426
+      0.0408
      ],
      [
-      0.0638,
-      0.1064,
-      0.0426,
-      0.0426,
-      0.0213
+      0.0612,
+      0.102,
+      0.0408,
+      0.0408,
+      0.0204
      ],
      [
-      0.0213,
-      0.0213,
-      0.0426,
-      0.0213,
+      0.0204,
+      0.0204,
+      0.0408,
+      0.0408,
       0.0
      ],
      [
-      0.0426,
-      0.0213,
+      0.0408,
+      0.0408,
       0.0,
       0.0,
       0.0
      ]
     ],
-    "scores_other": 0.0213
+    "scores_other": 0.0204
    },
    "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)"
   },
@@ -470336,7 +470450,7 @@
    "comment_source": "kural",
    "odds_analysis_iddaa": {
     "status": "dusuk_guven",
-    "n": 36,
+    "n": 37,
     "scope": "tüm ligler",
     "match_point": {
      "1": 0.42,
@@ -470350,98 +470464,98 @@
     "markets": [
      {
       "market": "1",
-      "observed": 0.3889,
+      "observed": 0.3784,
       "ci": [
-       0.2478,
-       0.5514
+       0.2406,
+       0.539
       ],
-      "market_p": 0.4281,
+      "market_p": 0.4283,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "X",
-      "observed": 0.3056,
+      "observed": 0.2973,
       "ci": [
-       0.18,
-       0.4686
+       0.1749,
+       0.4578
       ],
-      "market_p": 0.2808,
+      "market_p": 0.2809,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "2",
-      "observed": 0.3056,
+      "observed": 0.3243,
       "ci": [
-       0.18,
-       0.4686
+       0.1963,
+       0.4854
       ],
-      "market_p": 0.2911,
+      "market_p": 0.2909,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "O2.5",
-      "observed": 0.4444,
+      "observed": 0.4595,
       "ci": [
-       0.2954,
-       0.6042
+       0.3104,
+       0.6162
       ],
-      "market_p": 0.4652,
+      "market_p": 0.4637,
       "note": "piyasayla uyumlu"
      },
      {
       "market": "U2.5",
-      "observed": 0.5556,
+      "observed": 0.5405,
       "ci": [
-       0.3958,
-       0.7046
+       0.3838,
+       0.6896
       ],
-      "market_p": 0.5348,
+      "market_p": 0.5363,
       "note": "piyasayla uyumlu"
      }
     ],
     "disclaimer": "Geçmişte benzer oranla fiyatlanan maçların sonuç dağılımı. Yeni bir tahmin değildir; testte bu dağılım piyasanın marjsız olasılığından daha iyi tahmin etmedi.",
     "goals": [
-     0.0278,
-     0.25,
-     0.2778,
-     0.1667,
-     0.1389,
-     0.1389
+     0.027,
+     0.2432,
+     0.2703,
+     0.1892,
+     0.1351,
+     0.1351
     ],
     "scores": [
      [
-      0.0278,
-      0.1389,
-      0.0833,
+      0.027,
+      0.1351,
+      0.0811,
       0.0,
       0.0
      ],
      [
-      0.1111,
-      0.1944,
-      0.0556,
+      0.1081,
+      0.1892,
+      0.0811,
       0.0,
-      0.0278
+      0.027
      ],
      [
       0.0,
-      0.0833,
-      0.0833,
+      0.0811,
+      0.0811,
       0.0,
       0.0
      ],
      [
-      0.0278,
-      0.0556,
-      0.0278,
+      0.027,
+      0.0541,
+      0.027,
       0.0,
       0.0
      ],
      [
       0.0,
-      0.0278,
-      0.0278,
-      0.0278,
+      0.027,
+      0.027,
+      0.027,
       0.0
      ]
     ],
@@ -472118,6 +472232,79 @@
    "comment": "Tahmin: Ev sahibi kazanır (%57, güven orta); en olası skor 1-0 (%18); 2.5 Alt %66; KG Yok %64. OZBET tercihi yok (keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)).",
    "comment_source": "kural",
    "pick_note": "Pas: keskin piyasa karşılaştırması yok (lig kapsam dışı ya da oran eşleşmedi)"
+  },
+  {
+   "id": "20261220-ue-porreres-cd-migjorn",
+   "code": "3393995",
+   "mbs": 3,
+   "league": "OTHER",
+   "league_name": "İspanya 3. Federasyon",
+   "league_priority": 99,
+   "kickoff": "2026-12-20T17:30:00+03:00",
+   "home": {
+    "name": "UE Porreres"
+   },
+   "away": {
+    "name": "CD Migjorn"
+   },
+   "status": "scheduled",
+   "result": null,
+   "flags": [
+    "Veri yetersiz",
+    "Lig dışı/düşük kapsam"
+   ],
+   "provenance": {
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-20T23:41:37+03:00"
+    },
+    "odds": {
+     "source": "nesine",
+     "t": "2026-12-20T23:41:37+03:00"
+    }
+   },
+   "odds": {
+    "X2": 4.36,
+    "BTTS_Y": 2.11,
+    "BTTS_N": 1.29
+   },
+   "odds_history": [],
+   "market": {
+    "implied": {
+     "BTTS_Y": 0.3494,
+     "BTTS_N": 0.6506
+    },
+    "margin": {
+     "btts": 0.2491
+    },
+    "method": "shin",
+    "movement": {},
+    "drop_alarms": []
+   },
+   "odds_analysis": null,
+   "stats": null,
+   "squad": null,
+   "model": null,
+   "consistency": [],
+   "consensus": {
+    "sources": [
+     {
+      "source": "Piyasa (oran)",
+      "picks": {
+       "BTTS": "BTTS_N"
+      },
+      "probs": {}
+     }
+    ],
+    "summary": []
+   },
+   "value": [],
+   "forecast": null,
+   "pick_note": "Pas · İlk kayıt maç öncesine ait değil",
+   "pick": null,
+   "value_note": "Oran/model yok – değer hesaplanamadı",
+   "comment": null,
+   "comment_source": "kural"
   },
   {
    "id": "20261220-a-getxo-unionistas",
@@ -678877,6 +679064,3342 @@
   }
  ],
  "standings": {
+  "TR1": {
+   "season": "2627",
+   "updated": "2026-12-14",
+   "rows": [
+    {
+     "team": "Galatasaray",
+     "o": 15,
+     "g": 12,
+     "b": 2,
+     "m": 1,
+     "ag": 37,
+     "yg": 19,
+     "av": 18,
+     "p": 38,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Trabzonspor",
+     "o": 15,
+     "g": 11,
+     "b": 1,
+     "m": 3,
+     "ag": 32,
+     "yg": 11,
+     "av": 21,
+     "p": 34,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Besiktas",
+     "o": 15,
+     "g": 10,
+     "b": 2,
+     "m": 3,
+     "ag": 37,
+     "yg": 18,
+     "av": 19,
+     "p": 32,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Amedspor",
+     "o": 15,
+     "g": 9,
+     "b": 3,
+     "m": 3,
+     "ag": 35,
+     "yg": 19,
+     "av": 16,
+     "p": 30,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Fenerbahce",
+     "o": 15,
+     "g": 8,
+     "b": 3,
+     "m": 4,
+     "ag": 39,
+     "yg": 15,
+     "av": 24,
+     "p": 27,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Kasimpasa",
+     "o": 15,
+     "g": 7,
+     "b": 6,
+     "m": 2,
+     "ag": 23,
+     "yg": 16,
+     "av": 7,
+     "p": 27,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Kocaelispor",
+     "o": 15,
+     "g": 8,
+     "b": 3,
+     "m": 4,
+     "ag": 20,
+     "yg": 14,
+     "av": 6,
+     "p": 27,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Buyuksehyr",
+     "o": 15,
+     "g": 7,
+     "b": 3,
+     "m": 5,
+     "ag": 30,
+     "yg": 24,
+     "av": 6,
+     "p": 24,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Rizespor",
+     "o": 15,
+     "g": 7,
+     "b": 2,
+     "m": 6,
+     "ag": 22,
+     "yg": 21,
+     "av": 1,
+     "p": 23,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Goztep",
+     "o": 15,
+     "g": 6,
+     "b": 4,
+     "m": 5,
+     "ag": 27,
+     "yg": 22,
+     "av": 5,
+     "p": 22,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Corum",
+     "o": 15,
+     "g": 5,
+     "b": 1,
+     "m": 9,
+     "ag": 23,
+     "yg": 33,
+     "av": -10,
+     "p": 16,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Genclerbirligi",
+     "o": 15,
+     "g": 4,
+     "b": 3,
+     "m": 8,
+     "ag": 15,
+     "yg": 26,
+     "av": -11,
+     "p": 15,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Erzurumspor",
+     "o": 15,
+     "g": 4,
+     "b": 3,
+     "m": 8,
+     "ag": 12,
+     "yg": 24,
+     "av": -12,
+     "p": 15,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Konyaspor",
+     "o": 15,
+     "g": 4,
+     "b": 2,
+     "m": 9,
+     "ag": 13,
+     "yg": 22,
+     "av": -9,
+     "p": 14,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Alanyaspor",
+     "o": 15,
+     "g": 3,
+     "b": 4,
+     "m": 8,
+     "ag": 13,
+     "yg": 25,
+     "av": -12,
+     "p": 13,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Samsunspor",
+     "o": 15,
+     "g": 4,
+     "b": 1,
+     "m": 10,
+     "ag": 19,
+     "yg": 36,
+     "av": -17,
+     "p": 13,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Gaziantep",
+     "o": 15,
+     "g": 2,
+     "b": 2,
+     "m": 11,
+     "ag": 11,
+     "yg": 27,
+     "av": -16,
+     "p": 8,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Eyupspor",
+     "o": 15,
+     "g": 1,
+     "b": 1,
+     "m": 13,
+     "ag": 4,
+     "yg": 40,
+     "av": -36,
+     "p": 4,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    }
+   ],
+   "home": [
+    {
+     "team": "Besiktas",
+     "o": 8,
+     "g": 7,
+     "b": 1,
+     "m": 0,
+     "ag": 24,
+     "yg": 6,
+     "av": 18,
+     "p": 22,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Galatasaray",
+     "o": 8,
+     "g": 7,
+     "b": 1,
+     "m": 0,
+     "ag": 20,
+     "yg": 12,
+     "av": 8,
+     "p": 22,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Trabzonspor",
+     "o": 7,
+     "g": 7,
+     "b": 0,
+     "m": 0,
+     "ag": 19,
+     "yg": 1,
+     "av": 18,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Amedspor",
+     "o": 8,
+     "g": 6,
+     "b": 1,
+     "m": 1,
+     "ag": 20,
+     "yg": 7,
+     "av": 13,
+     "p": 19,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Buyuksehyr",
+     "o": 8,
+     "g": 5,
+     "b": 2,
+     "m": 1,
+     "ag": 22,
+     "yg": 11,
+     "av": 11,
+     "p": 17,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Fenerbahce",
+     "o": 7,
+     "g": 5,
+     "b": 0,
+     "m": 2,
+     "ag": 23,
+     "yg": 7,
+     "av": 16,
+     "p": 15,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Kocaelispor",
+     "o": 7,
+     "g": 4,
+     "b": 2,
+     "m": 1,
+     "ag": 10,
+     "yg": 5,
+     "av": 5,
+     "p": 14,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Genclerbirligi",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 12,
+     "yg": 7,
+     "av": 5,
+     "p": 12,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Kasimpasa",
+     "o": 7,
+     "g": 2,
+     "b": 5,
+     "m": 0,
+     "ag": 12,
+     "yg": 8,
+     "av": 4,
+     "p": 11,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Konyaspor",
+     "o": 8,
+     "g": 3,
+     "b": 1,
+     "m": 4,
+     "ag": 8,
+     "yg": 11,
+     "av": -3,
+     "p": 10,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Erzurumspor",
+     "o": 8,
+     "g": 3,
+     "b": 1,
+     "m": 4,
+     "ag": 7,
+     "yg": 11,
+     "av": -4,
+     "p": 10,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Rizespor",
+     "o": 7,
+     "g": 3,
+     "b": 0,
+     "m": 4,
+     "ag": 10,
+     "yg": 13,
+     "av": -3,
+     "p": 9,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Goztep",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 10,
+     "yg": 11,
+     "av": -1,
+     "p": 7,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Samsunspor",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 9,
+     "yg": 16,
+     "av": -7,
+     "p": 7,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Corum",
+     "o": 7,
+     "g": 2,
+     "b": 0,
+     "m": 5,
+     "ag": 6,
+     "yg": 14,
+     "av": -8,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Alanyaspor",
+     "o": 7,
+     "g": 1,
+     "b": 2,
+     "m": 4,
+     "ag": 6,
+     "yg": 10,
+     "av": -4,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Eyupspor",
+     "o": 8,
+     "g": 1,
+     "b": 0,
+     "m": 7,
+     "ag": 3,
+     "yg": 20,
+     "av": -17,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Gaziantep",
+     "o": 8,
+     "g": 0,
+     "b": 2,
+     "m": 6,
+     "ag": 5,
+     "yg": 16,
+     "av": -11,
+     "p": 2,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    }
+   ],
+   "away": [
+    {
+     "team": "Galatasaray",
+     "o": 7,
+     "g": 5,
+     "b": 1,
+     "m": 1,
+     "ag": 17,
+     "yg": 7,
+     "av": 10,
+     "p": 16,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Kasimpasa",
+     "o": 8,
+     "g": 5,
+     "b": 1,
+     "m": 2,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 16,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Goztep",
+     "o": 8,
+     "g": 4,
+     "b": 3,
+     "m": 1,
+     "ag": 17,
+     "yg": 11,
+     "av": 6,
+     "p": 15,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Rizespor",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 12,
+     "yg": 8,
+     "av": 4,
+     "p": 14,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Trabzonspor",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 13,
+     "yg": 10,
+     "av": 3,
+     "p": 13,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Kocaelispor",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 10,
+     "yg": 9,
+     "av": 1,
+     "p": 13,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Fenerbahce",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 16,
+     "yg": 8,
+     "av": 8,
+     "p": 12,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Amedspor",
+     "o": 7,
+     "g": 3,
+     "b": 2,
+     "m": 2,
+     "ag": 15,
+     "yg": 12,
+     "av": 3,
+     "p": 11,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Besiktas",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 13,
+     "yg": 12,
+     "av": 1,
+     "p": 10,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Corum",
+     "o": 8,
+     "g": 3,
+     "b": 1,
+     "m": 4,
+     "ag": 17,
+     "yg": 19,
+     "av": -2,
+     "p": 10,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Alanyaspor",
+     "o": 8,
+     "g": 2,
+     "b": 2,
+     "m": 4,
+     "ag": 7,
+     "yg": 15,
+     "av": -8,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Buyuksehyr",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 8,
+     "yg": 13,
+     "av": -5,
+     "p": 7,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Gaziantep",
+     "o": 7,
+     "g": 2,
+     "b": 0,
+     "m": 5,
+     "ag": 6,
+     "yg": 11,
+     "av": -5,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Samsunspor",
+     "o": 8,
+     "g": 2,
+     "b": 0,
+     "m": 6,
+     "ag": 10,
+     "yg": 20,
+     "av": -10,
+     "p": 6,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Erzurumspor",
+     "o": 7,
+     "g": 1,
+     "b": 2,
+     "m": 4,
+     "ag": 5,
+     "yg": 13,
+     "av": -8,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Konyaspor",
+     "o": 7,
+     "g": 1,
+     "b": 1,
+     "m": 5,
+     "ag": 5,
+     "yg": 11,
+     "av": -6,
+     "p": 4,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Genclerbirligi",
+     "o": 7,
+     "g": 1,
+     "b": 0,
+     "m": 6,
+     "ag": 3,
+     "yg": 19,
+     "av": -16,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Eyupspor",
+     "o": 7,
+     "g": 0,
+     "b": 1,
+     "m": 6,
+     "ag": 1,
+     "yg": 20,
+     "av": -19,
+     "p": 1,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    }
+   ]
+  },
+  "ENG1": {
+   "season": "2627",
+   "updated": "2026-12-14",
+   "rows": [
+    {
+     "team": "Arsenal",
+     "o": 15,
+     "g": 10,
+     "b": 4,
+     "m": 1,
+     "ag": 25,
+     "yg": 12,
+     "av": 13,
+     "p": 34,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "D",
+      "D"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Man City",
+     "o": 15,
+     "g": 8,
+     "b": 4,
+     "m": 3,
+     "ag": 30,
+     "yg": 20,
+     "av": 10,
+     "p": 28,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Brighton",
+     "o": 15,
+     "g": 8,
+     "b": 3,
+     "m": 4,
+     "ag": 28,
+     "yg": 11,
+     "av": 17,
+     "p": 27,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Liverpool",
+     "o": 15,
+     "g": 7,
+     "b": 5,
+     "m": 3,
+     "ag": 21,
+     "yg": 15,
+     "av": 6,
+     "p": 26,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Brentford",
+     "o": 15,
+     "g": 6,
+     "b": 7,
+     "m": 2,
+     "ag": 28,
+     "yg": 13,
+     "av": 15,
+     "p": 25,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Hull",
+     "o": 15,
+     "g": 6,
+     "b": 6,
+     "m": 3,
+     "ag": 21,
+     "yg": 14,
+     "av": 7,
+     "p": 24,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Leeds",
+     "o": 15,
+     "g": 6,
+     "b": 6,
+     "m": 3,
+     "ag": 19,
+     "yg": 12,
+     "av": 7,
+     "p": 24,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Chelsea",
+     "o": 15,
+     "g": 7,
+     "b": 2,
+     "m": 6,
+     "ag": 30,
+     "yg": 27,
+     "av": 3,
+     "p": 23,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Aston Villa",
+     "o": 15,
+     "g": 5,
+     "b": 7,
+     "m": 3,
+     "ag": 27,
+     "yg": 23,
+     "av": 4,
+     "p": 22,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Newcastle",
+     "o": 15,
+     "g": 6,
+     "b": 4,
+     "m": 5,
+     "ag": 21,
+     "yg": 20,
+     "av": 1,
+     "p": 22,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Bournemouth",
+     "o": 15,
+     "g": 6,
+     "b": 4,
+     "m": 5,
+     "ag": 21,
+     "yg": 21,
+     "av": 0,
+     "p": 22,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Tottenham",
+     "o": 15,
+     "g": 5,
+     "b": 5,
+     "m": 5,
+     "ag": 16,
+     "yg": 15,
+     "av": 1,
+     "p": 20,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Everton",
+     "o": 15,
+     "g": 4,
+     "b": 6,
+     "m": 5,
+     "ag": 17,
+     "yg": 21,
+     "av": -4,
+     "p": 18,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Nott'm Forest",
+     "o": 15,
+     "g": 3,
+     "b": 6,
+     "m": 6,
+     "ag": 15,
+     "yg": 20,
+     "av": -5,
+     "p": 15,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Coventry",
+     "o": 15,
+     "g": 5,
+     "b": 0,
+     "m": 10,
+     "ag": 16,
+     "yg": 33,
+     "av": -17,
+     "p": 15,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Fulham",
+     "o": 15,
+     "g": 2,
+     "b": 7,
+     "m": 6,
+     "ag": 15,
+     "yg": 20,
+     "av": -5,
+     "p": 13,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Sunderland",
+     "o": 15,
+     "g": 3,
+     "b": 4,
+     "m": 8,
+     "ag": 12,
+     "yg": 23,
+     "av": -11,
+     "p": 13,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Ipswich",
+     "o": 15,
+     "g": 3,
+     "b": 3,
+     "m": 9,
+     "ag": 18,
+     "yg": 31,
+     "av": -13,
+     "p": 12,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Man United",
+     "o": 15,
+     "g": 2,
+     "b": 5,
+     "m": 8,
+     "ag": 19,
+     "yg": 32,
+     "av": -13,
+     "p": 11,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Crystal Palace",
+     "o": 15,
+     "g": 3,
+     "b": 2,
+     "m": 10,
+     "ag": 20,
+     "yg": 36,
+     "av": -16,
+     "p": 11,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 20
+    }
+   ],
+   "home": [
+    {
+     "team": "Arsenal",
+     "o": 7,
+     "g": 6,
+     "b": 1,
+     "m": 0,
+     "ag": 16,
+     "yg": 5,
+     "av": 11,
+     "p": 19,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Man City",
+     "o": 8,
+     "g": 5,
+     "b": 2,
+     "m": 1,
+     "ag": 17,
+     "yg": 11,
+     "av": 6,
+     "p": 17,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Brighton",
+     "o": 7,
+     "g": 5,
+     "b": 1,
+     "m": 1,
+     "ag": 17,
+     "yg": 3,
+     "av": 14,
+     "p": 16,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Chelsea",
+     "o": 8,
+     "g": 5,
+     "b": 1,
+     "m": 2,
+     "ag": 19,
+     "yg": 13,
+     "av": 6,
+     "p": 16,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Brentford",
+     "o": 8,
+     "g": 4,
+     "b": 3,
+     "m": 1,
+     "ag": 16,
+     "yg": 5,
+     "av": 11,
+     "p": 15,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Leeds",
+     "o": 7,
+     "g": 4,
+     "b": 3,
+     "m": 0,
+     "ag": 12,
+     "yg": 4,
+     "av": 8,
+     "p": 15,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Hull",
+     "o": 8,
+     "g": 3,
+     "b": 5,
+     "m": 0,
+     "ag": 12,
+     "yg": 6,
+     "av": 6,
+     "p": 14,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Everton",
+     "o": 7,
+     "g": 3,
+     "b": 3,
+     "m": 1,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 12,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Tottenham",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 12,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Liverpool",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 10,
+     "yg": 7,
+     "av": 3,
+     "p": 12,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Bournemouth",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 9,
+     "yg": 6,
+     "av": 3,
+     "p": 12,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Coventry",
+     "o": 8,
+     "g": 4,
+     "b": 0,
+     "m": 4,
+     "ag": 12,
+     "yg": 17,
+     "av": -5,
+     "p": 12,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Aston Villa",
+     "o": 8,
+     "g": 2,
+     "b": 4,
+     "m": 2,
+     "ag": 11,
+     "yg": 11,
+     "av": 0,
+     "p": 10,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "D",
+      "W"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Newcastle",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 10,
+     "yg": 11,
+     "av": -1,
+     "p": 9,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Nott'm Forest",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 6,
+     "yg": 6,
+     "av": 0,
+     "p": 8,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Man United",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 13,
+     "yg": 16,
+     "av": -3,
+     "p": 8,
+     "form": [
+      "W",
+      "L",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Ipswich",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 8,
+     "yg": 12,
+     "av": -4,
+     "p": 8,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Sunderland",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 4,
+     "yg": 8,
+     "av": -4,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Crystal Palace",
+     "o": 7,
+     "g": 2,
+     "b": 0,
+     "m": 5,
+     "ag": 11,
+     "yg": 17,
+     "av": -6,
+     "p": 6,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Fulham",
+     "o": 7,
+     "g": 1,
+     "b": 2,
+     "m": 4,
+     "ag": 8,
+     "yg": 12,
+     "av": -4,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 20
+    }
+   ],
+   "away": [
+    {
+     "team": "Arsenal",
+     "o": 8,
+     "g": 4,
+     "b": 3,
+     "m": 1,
+     "ag": 9,
+     "yg": 7,
+     "av": 2,
+     "p": 15,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Liverpool",
+     "o": 7,
+     "g": 4,
+     "b": 2,
+     "m": 1,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 14,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Newcastle",
+     "o": 7,
+     "g": 4,
+     "b": 1,
+     "m": 2,
+     "ag": 11,
+     "yg": 9,
+     "av": 2,
+     "p": 13,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Aston Villa",
+     "o": 7,
+     "g": 3,
+     "b": 3,
+     "m": 1,
+     "ag": 16,
+     "yg": 12,
+     "av": 4,
+     "p": 12,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Man City",
+     "o": 7,
+     "g": 3,
+     "b": 2,
+     "m": 2,
+     "ag": 13,
+     "yg": 9,
+     "av": 4,
+     "p": 11,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Brighton",
+     "o": 8,
+     "g": 3,
+     "b": 2,
+     "m": 3,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 11,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Brentford",
+     "o": 7,
+     "g": 2,
+     "b": 4,
+     "m": 1,
+     "ag": 12,
+     "yg": 8,
+     "av": 4,
+     "p": 10,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Hull",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 9,
+     "yg": 8,
+     "av": 1,
+     "p": 10,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Bournemouth",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 12,
+     "yg": 15,
+     "av": -3,
+     "p": 10,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Leeds",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 7,
+     "yg": 8,
+     "av": -1,
+     "p": 9,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Fulham",
+     "o": 8,
+     "g": 1,
+     "b": 5,
+     "m": 2,
+     "ag": 7,
+     "yg": 8,
+     "av": -1,
+     "p": 8,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Tottenham",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 5,
+     "yg": 7,
+     "av": -2,
+     "p": 8,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Chelsea",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 11,
+     "yg": 14,
+     "av": -3,
+     "p": 7,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Nott'm Forest",
+     "o": 8,
+     "g": 1,
+     "b": 4,
+     "m": 3,
+     "ag": 9,
+     "yg": 14,
+     "av": -5,
+     "p": 7,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Everton",
+     "o": 8,
+     "g": 1,
+     "b": 3,
+     "m": 4,
+     "ag": 6,
+     "yg": 13,
+     "av": -7,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Sunderland",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 8,
+     "yg": 15,
+     "av": -7,
+     "p": 5,
+     "form": [
+      "W",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Crystal Palace",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 9,
+     "yg": 19,
+     "av": -10,
+     "p": 5,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Ipswich",
+     "o": 8,
+     "g": 1,
+     "b": 1,
+     "m": 6,
+     "ag": 10,
+     "yg": 19,
+     "av": -9,
+     "p": 4,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Man United",
+     "o": 8,
+     "g": 0,
+     "b": 3,
+     "m": 5,
+     "ag": 6,
+     "yg": 16,
+     "av": -10,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Coventry",
+     "o": 7,
+     "g": 1,
+     "b": 0,
+     "m": 6,
+     "ag": 4,
+     "yg": 16,
+     "av": -12,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 20
+    }
+   ]
+  },
+  "ESP1": {
+   "season": "2627",
+   "updated": "2026-12-14",
+   "rows": [
+    {
+     "team": "Barcelona",
+     "o": 17,
+     "g": 16,
+     "b": 0,
+     "m": 1,
+     "ag": 68,
+     "yg": 18,
+     "av": 50,
+     "p": 48,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Real Madrid",
+     "o": 17,
+     "g": 13,
+     "b": 1,
+     "m": 3,
+     "ag": 44,
+     "yg": 14,
+     "av": 30,
+     "p": 40,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Ath Madrid",
+     "o": 17,
+     "g": 11,
+     "b": 2,
+     "m": 4,
+     "ag": 37,
+     "yg": 22,
+     "av": 15,
+     "p": 35,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Betis",
+     "o": 16,
+     "g": 9,
+     "b": 4,
+     "m": 3,
+     "ag": 28,
+     "yg": 23,
+     "av": 5,
+     "p": 31,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Sevilla",
+     "o": 16,
+     "g": 7,
+     "b": 5,
+     "m": 4,
+     "ag": 28,
+     "yg": 23,
+     "av": 5,
+     "p": 26,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Sociedad",
+     "o": 17,
+     "g": 8,
+     "b": 1,
+     "m": 8,
+     "ag": 28,
+     "yg": 34,
+     "av": -6,
+     "p": 25,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Ath Bilbao",
+     "o": 16,
+     "g": 6,
+     "b": 6,
+     "m": 4,
+     "ag": 26,
+     "yg": 17,
+     "av": 9,
+     "p": 24,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Villarreal",
+     "o": 16,
+     "g": 7,
+     "b": 3,
+     "m": 6,
+     "ag": 26,
+     "yg": 20,
+     "av": 6,
+     "p": 24,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Alaves",
+     "o": 16,
+     "g": 5,
+     "b": 6,
+     "m": 5,
+     "ag": 25,
+     "yg": 24,
+     "av": 1,
+     "p": 21,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Santander",
+     "o": 16,
+     "g": 6,
+     "b": 3,
+     "m": 7,
+     "ag": 25,
+     "yg": 36,
+     "av": -11,
+     "p": 21,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "La Coruna",
+     "o": 16,
+     "g": 4,
+     "b": 7,
+     "m": 5,
+     "ag": 20,
+     "yg": 24,
+     "av": -4,
+     "p": 19,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Osasuna",
+     "o": 16,
+     "g": 5,
+     "b": 4,
+     "m": 7,
+     "ag": 16,
+     "yg": 29,
+     "av": -13,
+     "p": 19,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Espanol",
+     "o": 16,
+     "g": 4,
+     "b": 6,
+     "m": 6,
+     "ag": 17,
+     "yg": 17,
+     "av": 0,
+     "p": 18,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Vallecano",
+     "o": 16,
+     "g": 5,
+     "b": 3,
+     "m": 8,
+     "ag": 18,
+     "yg": 30,
+     "av": -12,
+     "p": 18,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Valencia",
+     "o": 16,
+     "g": 4,
+     "b": 5,
+     "m": 7,
+     "ag": 15,
+     "yg": 23,
+     "av": -8,
+     "p": 17,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Celta",
+     "o": 16,
+     "g": 2,
+     "b": 8,
+     "m": 6,
+     "ag": 14,
+     "yg": 19,
+     "av": -5,
+     "p": 14,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Levante",
+     "o": 16,
+     "g": 2,
+     "b": 7,
+     "m": 7,
+     "ag": 22,
+     "yg": 30,
+     "av": -8,
+     "p": 13,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Getafe",
+     "o": 16,
+     "g": 3,
+     "b": 4,
+     "m": 9,
+     "ag": 8,
+     "yg": 26,
+     "av": -18,
+     "p": 13,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Elche",
+     "o": 16,
+     "g": 2,
+     "b": 6,
+     "m": 8,
+     "ag": 17,
+     "yg": 26,
+     "av": -9,
+     "p": 12,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Malaga",
+     "o": 16,
+     "g": 0,
+     "b": 5,
+     "m": 11,
+     "ag": 13,
+     "yg": 40,
+     "av": -27,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 20
+    }
+   ],
+   "home": [
+    {
+     "team": "Barcelona",
+     "o": 9,
+     "g": 8,
+     "b": 0,
+     "m": 1,
+     "ag": 33,
+     "yg": 11,
+     "av": 22,
+     "p": 24,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Real Madrid",
+     "o": 8,
+     "g": 7,
+     "b": 0,
+     "m": 1,
+     "ag": 25,
+     "yg": 6,
+     "av": 19,
+     "p": 21,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Betis",
+     "o": 8,
+     "g": 5,
+     "b": 1,
+     "m": 2,
+     "ag": 13,
+     "yg": 10,
+     "av": 3,
+     "p": 16,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Sociedad",
+     "o": 9,
+     "g": 5,
+     "b": 1,
+     "m": 3,
+     "ag": 12,
+     "yg": 15,
+     "av": -3,
+     "p": 16,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Osasuna",
+     "o": 8,
+     "g": 4,
+     "b": 3,
+     "m": 1,
+     "ag": 8,
+     "yg": 4,
+     "av": 4,
+     "p": 15,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Alaves",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 16,
+     "yg": 9,
+     "av": 7,
+     "p": 14,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Ath Madrid",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 19,
+     "yg": 13,
+     "av": 6,
+     "p": 14,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Sevilla",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 14,
+     "yg": 9,
+     "av": 5,
+     "p": 14,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Santander",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 15,
+     "yg": 15,
+     "av": 0,
+     "p": 14,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Villarreal",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 13,
+     "yg": 8,
+     "av": 5,
+     "p": 13,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Vallecano",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 11,
+     "yg": 14,
+     "av": -3,
+     "p": 13,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Ath Bilbao",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 12,
+     "yg": 7,
+     "av": 5,
+     "p": 12,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Getafe",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 8,
+     "yg": 10,
+     "av": -2,
+     "p": 12,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "La Coruna",
+     "o": 8,
+     "g": 2,
+     "b": 4,
+     "m": 2,
+     "ag": 10,
+     "yg": 12,
+     "av": -2,
+     "p": 10,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Celta",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 10,
+     "yg": 8,
+     "av": 2,
+     "p": 9,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Levante",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 18,
+     "yg": 19,
+     "av": -1,
+     "p": 9,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Espanol",
+     "o": 8,
+     "g": 1,
+     "b": 4,
+     "m": 3,
+     "ag": 7,
+     "yg": 8,
+     "av": -1,
+     "p": 7,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Valencia",
+     "o": 8,
+     "g": 0,
+     "b": 3,
+     "m": 5,
+     "ag": 4,
+     "yg": 15,
+     "av": -11,
+     "p": 3,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Malaga",
+     "o": 8,
+     "g": 0,
+     "b": 3,
+     "m": 5,
+     "ag": 9,
+     "yg": 22,
+     "av": -13,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Elche",
+     "o": 8,
+     "g": 0,
+     "b": 2,
+     "m": 6,
+     "ag": 6,
+     "yg": 17,
+     "av": -11,
+     "p": 2,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 20
+    }
+   ],
+   "away": [
+    {
+     "team": "Barcelona",
+     "o": 8,
+     "g": 8,
+     "b": 0,
+     "m": 0,
+     "ag": 35,
+     "yg": 7,
+     "av": 28,
+     "p": 24,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Ath Madrid",
+     "o": 9,
+     "g": 7,
+     "b": 0,
+     "m": 2,
+     "ag": 18,
+     "yg": 9,
+     "av": 9,
+     "p": 21,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Real Madrid",
+     "o": 9,
+     "g": 6,
+     "b": 1,
+     "m": 2,
+     "ag": 19,
+     "yg": 8,
+     "av": 11,
+     "p": 19,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Betis",
+     "o": 8,
+     "g": 4,
+     "b": 3,
+     "m": 1,
+     "ag": 15,
+     "yg": 13,
+     "av": 2,
+     "p": 15,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Valencia",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 14,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Ath Bilbao",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 14,
+     "yg": 10,
+     "av": 4,
+     "p": 12,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Sevilla",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 14,
+     "yg": 14,
+     "av": 0,
+     "p": 12,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Villarreal",
+     "o": 8,
+     "g": 3,
+     "b": 2,
+     "m": 3,
+     "ag": 13,
+     "yg": 12,
+     "av": 1,
+     "p": 11,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Espanol",
+     "o": 8,
+     "g": 3,
+     "b": 2,
+     "m": 3,
+     "ag": 10,
+     "yg": 9,
+     "av": 1,
+     "p": 11,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Elche",
+     "o": 8,
+     "g": 2,
+     "b": 4,
+     "m": 2,
+     "ag": 11,
+     "yg": 9,
+     "av": 2,
+     "p": 10,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "La Coruna",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 10,
+     "yg": 12,
+     "av": -2,
+     "p": 9,
+     "form": [
+      "W",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Sociedad",
+     "o": 8,
+     "g": 3,
+     "b": 0,
+     "m": 5,
+     "ag": 16,
+     "yg": 19,
+     "av": -3,
+     "p": 9,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Alaves",
+     "o": 8,
+     "g": 1,
+     "b": 4,
+     "m": 3,
+     "ag": 9,
+     "yg": 15,
+     "av": -6,
+     "p": 7,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Santander",
+     "o": 8,
+     "g": 2,
+     "b": 1,
+     "m": 5,
+     "ag": 10,
+     "yg": 21,
+     "av": -11,
+     "p": 7,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Celta",
+     "o": 8,
+     "g": 0,
+     "b": 5,
+     "m": 3,
+     "ag": 4,
+     "yg": 11,
+     "av": -7,
+     "p": 5,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Vallecano",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 7,
+     "yg": 16,
+     "av": -9,
+     "p": 5,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Levante",
+     "o": 8,
+     "g": 0,
+     "b": 4,
+     "m": 4,
+     "ag": 4,
+     "yg": 11,
+     "av": -7,
+     "p": 4,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Osasuna",
+     "o": 8,
+     "g": 1,
+     "b": 1,
+     "m": 6,
+     "ag": 8,
+     "yg": 25,
+     "av": -17,
+     "p": 4,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Malaga",
+     "o": 8,
+     "g": 0,
+     "b": 2,
+     "m": 6,
+     "ag": 4,
+     "yg": 18,
+     "av": -14,
+     "p": 2,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Getafe",
+     "o": 8,
+     "g": 0,
+     "b": 1,
+     "m": 7,
+     "ag": 0,
+     "yg": 16,
+     "av": -16,
+     "p": 1,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 20
+    }
+   ]
+  },
   "ITA1": {
    "season": "2627",
    "updated": "2026-12-14",
@@ -681063,6 +684586,1156 @@
     }
    ]
   },
+  "ITA2": {
+   "season": "2627",
+   "updated": "2026-12-13",
+   "rows": [
+    {
+     "team": "Palermo",
+     "o": 17,
+     "g": 11,
+     "b": 5,
+     "m": 1,
+     "ag": 38,
+     "yg": 21,
+     "av": 17,
+     "p": 38,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Modena",
+     "o": 17,
+     "g": 11,
+     "b": 3,
+     "m": 3,
+     "ag": 30,
+     "yg": 12,
+     "av": 18,
+     "p": 36,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Mantova",
+     "o": 17,
+     "g": 8,
+     "b": 6,
+     "m": 3,
+     "ag": 28,
+     "yg": 19,
+     "av": 9,
+     "p": 30,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Ascoli",
+     "o": 17,
+     "g": 6,
+     "b": 9,
+     "m": 2,
+     "ag": 28,
+     "yg": 20,
+     "av": 8,
+     "p": 27,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Avellino",
+     "o": 17,
+     "g": 7,
+     "b": 5,
+     "m": 5,
+     "ag": 27,
+     "yg": 19,
+     "av": 8,
+     "p": 26,
+     "form": [
+      "W",
+      "L",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Carrarese",
+     "o": 17,
+     "g": 8,
+     "b": 2,
+     "m": 7,
+     "ag": 20,
+     "yg": 17,
+     "av": 3,
+     "p": 26,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Sudtirol",
+     "o": 17,
+     "g": 6,
+     "b": 7,
+     "m": 4,
+     "ag": 19,
+     "yg": 19,
+     "av": 0,
+     "p": 25,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Pisa",
+     "o": 17,
+     "g": 6,
+     "b": 6,
+     "m": 5,
+     "ag": 25,
+     "yg": 22,
+     "av": 3,
+     "p": 24,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Benevento",
+     "o": 17,
+     "g": 6,
+     "b": 5,
+     "m": 6,
+     "ag": 26,
+     "yg": 21,
+     "av": 5,
+     "p": 23,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Juve Stabia",
+     "o": 17,
+     "g": 6,
+     "b": 5,
+     "m": 6,
+     "ag": 21,
+     "yg": 24,
+     "av": -3,
+     "p": 23,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Sampdoria",
+     "o": 17,
+     "g": 7,
+     "b": 2,
+     "m": 8,
+     "ag": 20,
+     "yg": 25,
+     "av": -5,
+     "p": 23,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Cesena",
+     "o": 17,
+     "g": 5,
+     "b": 7,
+     "m": 5,
+     "ag": 21,
+     "yg": 21,
+     "av": 0,
+     "p": 22,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Verona",
+     "o": 17,
+     "g": 5,
+     "b": 6,
+     "m": 6,
+     "ag": 25,
+     "yg": 22,
+     "av": 3,
+     "p": 21,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Cremonese",
+     "o": 17,
+     "g": 5,
+     "b": 6,
+     "m": 6,
+     "ag": 21,
+     "yg": 20,
+     "av": 1,
+     "p": 21,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Arezzo",
+     "o": 17,
+     "g": 6,
+     "b": 3,
+     "m": 8,
+     "ag": 14,
+     "yg": 28,
+     "av": -14,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Catanzaro",
+     "o": 17,
+     "g": 5,
+     "b": 4,
+     "m": 8,
+     "ag": 23,
+     "yg": 29,
+     "av": -6,
+     "p": 19,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Padova",
+     "o": 17,
+     "g": 4,
+     "b": 5,
+     "m": 8,
+     "ag": 17,
+     "yg": 25,
+     "av": -8,
+     "p": 17,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Virtus Entella",
+     "o": 17,
+     "g": 3,
+     "b": 5,
+     "m": 9,
+     "ag": 15,
+     "yg": 23,
+     "av": -8,
+     "p": 14,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Vicenza",
+     "o": 17,
+     "g": 2,
+     "b": 6,
+     "m": 9,
+     "ag": 20,
+     "yg": 35,
+     "av": -15,
+     "p": 12,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Empoli",
+     "o": 17,
+     "g": 2,
+     "b": 5,
+     "m": 10,
+     "ag": 18,
+     "yg": 34,
+     "av": -16,
+     "p": 11,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 20
+    }
+   ],
+   "home": [
+    {
+     "team": "Palermo",
+     "o": 8,
+     "g": 7,
+     "b": 1,
+     "m": 0,
+     "ag": 20,
+     "yg": 7,
+     "av": 13,
+     "p": 22,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Modena",
+     "o": 9,
+     "g": 7,
+     "b": 1,
+     "m": 1,
+     "ag": 18,
+     "yg": 5,
+     "av": 13,
+     "p": 22,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Avellino",
+     "o": 9,
+     "g": 5,
+     "b": 2,
+     "m": 2,
+     "ag": 20,
+     "yg": 10,
+     "av": 10,
+     "p": 17,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Ascoli",
+     "o": 9,
+     "g": 4,
+     "b": 5,
+     "m": 0,
+     "ag": 16,
+     "yg": 9,
+     "av": 7,
+     "p": 17,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "D",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Benevento",
+     "o": 9,
+     "g": 4,
+     "b": 4,
+     "m": 1,
+     "ag": 19,
+     "yg": 9,
+     "av": 10,
+     "p": 16,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "D",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Sudtirol",
+     "o": 9,
+     "g": 4,
+     "b": 4,
+     "m": 1,
+     "ag": 8,
+     "yg": 5,
+     "av": 3,
+     "p": 16,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Verona",
+     "o": 9,
+     "g": 4,
+     "b": 3,
+     "m": 2,
+     "ag": 17,
+     "yg": 10,
+     "av": 7,
+     "p": 15,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Sampdoria",
+     "o": 8,
+     "g": 5,
+     "b": 0,
+     "m": 3,
+     "ag": 13,
+     "yg": 9,
+     "av": 4,
+     "p": 15,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Carrarese",
+     "o": 9,
+     "g": 5,
+     "b": 0,
+     "m": 4,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 15,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Cesena",
+     "o": 9,
+     "g": 3,
+     "b": 4,
+     "m": 2,
+     "ag": 13,
+     "yg": 10,
+     "av": 3,
+     "p": 13,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Mantova",
+     "o": 9,
+     "g": 3,
+     "b": 4,
+     "m": 2,
+     "ag": 13,
+     "yg": 10,
+     "av": 3,
+     "p": 13,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Pisa",
+     "o": 9,
+     "g": 3,
+     "b": 4,
+     "m": 2,
+     "ag": 15,
+     "yg": 14,
+     "av": 1,
+     "p": 13,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "D",
+      "D"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Juve Stabia",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 10,
+     "yg": 10,
+     "av": 0,
+     "p": 13,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Catanzaro",
+     "o": 7,
+     "g": 4,
+     "b": 1,
+     "m": 2,
+     "ag": 12,
+     "yg": 13,
+     "av": -1,
+     "p": 13,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Padova",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 9,
+     "yg": 10,
+     "av": -1,
+     "p": 9,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Cremonese",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 8,
+     "yg": 9,
+     "av": -1,
+     "p": 9,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Arezzo",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 7,
+     "yg": 12,
+     "av": -5,
+     "p": 9,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Virtus Entella",
+     "o": 9,
+     "g": 1,
+     "b": 4,
+     "m": 4,
+     "ag": 8,
+     "yg": 12,
+     "av": -4,
+     "p": 7,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Empoli",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 7,
+     "yg": 14,
+     "av": -7,
+     "p": 5,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Vicenza",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 8,
+     "yg": 18,
+     "av": -10,
+     "p": 5,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 20
+    }
+   ],
+   "away": [
+    {
+     "team": "Mantova",
+     "o": 8,
+     "g": 5,
+     "b": 2,
+     "m": 1,
+     "ag": 15,
+     "yg": 9,
+     "av": 6,
+     "p": 17,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Palermo",
+     "o": 9,
+     "g": 4,
+     "b": 4,
+     "m": 1,
+     "ag": 18,
+     "yg": 14,
+     "av": 4,
+     "p": 16,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Modena",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 12,
+     "yg": 7,
+     "av": 5,
+     "p": 14,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Cremonese",
+     "o": 9,
+     "g": 3,
+     "b": 3,
+     "m": 3,
+     "ag": 13,
+     "yg": 11,
+     "av": 2,
+     "p": 12,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Arezzo",
+     "o": 9,
+     "g": 4,
+     "b": 0,
+     "m": 5,
+     "ag": 7,
+     "yg": 16,
+     "av": -9,
+     "p": 12,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Pisa",
+     "o": 8,
+     "g": 3,
+     "b": 2,
+     "m": 3,
+     "ag": 10,
+     "yg": 8,
+     "av": 2,
+     "p": 11,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Carrarese",
+     "o": 8,
+     "g": 3,
+     "b": 2,
+     "m": 3,
+     "ag": 9,
+     "yg": 9,
+     "av": 0,
+     "p": 11,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Ascoli",
+     "o": 8,
+     "g": 2,
+     "b": 4,
+     "m": 2,
+     "ag": 12,
+     "yg": 11,
+     "av": 1,
+     "p": 10,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Juve Stabia",
+     "o": 9,
+     "g": 2,
+     "b": 4,
+     "m": 3,
+     "ag": 11,
+     "yg": 14,
+     "av": -3,
+     "p": 10,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Avellino",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 7,
+     "yg": 9,
+     "av": -2,
+     "p": 9,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Sudtirol",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 11,
+     "yg": 14,
+     "av": -3,
+     "p": 9,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Cesena",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 8,
+     "yg": 11,
+     "av": -3,
+     "p": 9,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Padova",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 8,
+     "yg": 15,
+     "av": -7,
+     "p": 8,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Sampdoria",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 7,
+     "yg": 16,
+     "av": -9,
+     "p": 8,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Virtus Entella",
+     "o": 8,
+     "g": 2,
+     "b": 1,
+     "m": 5,
+     "ag": 7,
+     "yg": 11,
+     "av": -4,
+     "p": 7,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Vicenza",
+     "o": 9,
+     "g": 1,
+     "b": 4,
+     "m": 4,
+     "ag": 12,
+     "yg": 17,
+     "av": -5,
+     "p": 7,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Benevento",
+     "o": 8,
+     "g": 2,
+     "b": 1,
+     "m": 5,
+     "ag": 7,
+     "yg": 12,
+     "av": -5,
+     "p": 7,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Verona",
+     "o": 8,
+     "g": 1,
+     "b": 3,
+     "m": 4,
+     "ag": 8,
+     "yg": 12,
+     "av": -4,
+     "p": 6,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 18
+    },
+    {
+     "team": "Catanzaro",
+     "o": 10,
+     "g": 1,
+     "b": 3,
+     "m": 6,
+     "ag": 11,
+     "yg": 16,
+     "av": -5,
+     "p": 6,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 19
+    },
+    {
+     "team": "Empoli",
+     "o": 9,
+     "g": 1,
+     "b": 3,
+     "m": 5,
+     "ag": 11,
+     "yg": 20,
+     "av": -9,
+     "p": 6,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 20
+    }
+   ]
+  },
   "ESP2": {
    "season": "2627",
    "updated": "2026-12-14",
@@ -682327,6 +687000,1042 @@
     }
    ]
   },
+  "NED1": {
+   "season": "2627",
+   "updated": "2026-12-13",
+   "rows": [
+    {
+     "team": "PSV Eindhoven",
+     "o": 16,
+     "g": 12,
+     "b": 2,
+     "m": 2,
+     "ag": 54,
+     "yg": 18,
+     "av": 36,
+     "p": 38,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Ajax",
+     "o": 16,
+     "g": 10,
+     "b": 5,
+     "m": 1,
+     "ag": 42,
+     "yg": 17,
+     "av": 25,
+     "p": 35,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Heerenveen",
+     "o": 16,
+     "g": 10,
+     "b": 3,
+     "m": 3,
+     "ag": 34,
+     "yg": 19,
+     "av": 15,
+     "p": 33,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Twente",
+     "o": 15,
+     "g": 9,
+     "b": 3,
+     "m": 3,
+     "ag": 35,
+     "yg": 16,
+     "av": 19,
+     "p": 30,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "AZ Alkmaar",
+     "o": 16,
+     "g": 8,
+     "b": 3,
+     "m": 5,
+     "ag": 31,
+     "yg": 21,
+     "av": 10,
+     "p": 27,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Feyenoord",
+     "o": 16,
+     "g": 7,
+     "b": 5,
+     "m": 4,
+     "ag": 44,
+     "yg": 28,
+     "av": 16,
+     "p": 26,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "For Sittard",
+     "o": 16,
+     "g": 6,
+     "b": 6,
+     "m": 4,
+     "ag": 22,
+     "yg": 23,
+     "av": -1,
+     "p": 24,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Groningen",
+     "o": 16,
+     "g": 5,
+     "b": 5,
+     "m": 6,
+     "ag": 38,
+     "yg": 38,
+     "av": 0,
+     "p": 20,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Nijmegen",
+     "o": 16,
+     "g": 5,
+     "b": 5,
+     "m": 6,
+     "ag": 25,
+     "yg": 26,
+     "av": -1,
+     "p": 20,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Excelsior",
+     "o": 15,
+     "g": 6,
+     "b": 2,
+     "m": 7,
+     "ag": 22,
+     "yg": 31,
+     "av": -9,
+     "p": 20,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Go Ahead Eagles",
+     "o": 16,
+     "g": 5,
+     "b": 5,
+     "m": 6,
+     "ag": 27,
+     "yg": 37,
+     "av": -10,
+     "p": 20,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Cambuur",
+     "o": 16,
+     "g": 5,
+     "b": 4,
+     "m": 7,
+     "ag": 32,
+     "yg": 35,
+     "av": -3,
+     "p": 19,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Utrecht",
+     "o": 16,
+     "g": 5,
+     "b": 3,
+     "m": 8,
+     "ag": 28,
+     "yg": 44,
+     "av": -16,
+     "p": 18,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Zwolle",
+     "o": 16,
+     "g": 4,
+     "b": 5,
+     "m": 7,
+     "ag": 17,
+     "yg": 28,
+     "av": -11,
+     "p": 17,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Sparta Rotterdam",
+     "o": 15,
+     "g": 3,
+     "b": 4,
+     "m": 8,
+     "ag": 24,
+     "yg": 39,
+     "av": -15,
+     "p": 13,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Telstar",
+     "o": 16,
+     "g": 2,
+     "b": 5,
+     "m": 9,
+     "ag": 21,
+     "yg": 34,
+     "av": -13,
+     "p": 11,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Den Haag",
+     "o": 15,
+     "g": 2,
+     "b": 4,
+     "m": 9,
+     "ag": 19,
+     "yg": 32,
+     "av": -13,
+     "p": 10,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Willem II",
+     "o": 16,
+     "g": 1,
+     "b": 5,
+     "m": 10,
+     "ag": 14,
+     "yg": 43,
+     "av": -29,
+     "p": 8,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 18
+    }
+   ],
+   "home": [
+    {
+     "team": "PSV Eindhoven",
+     "o": 8,
+     "g": 6,
+     "b": 2,
+     "m": 0,
+     "ag": 29,
+     "yg": 6,
+     "av": 23,
+     "p": 20,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Heerenveen",
+     "o": 9,
+     "g": 6,
+     "b": 1,
+     "m": 2,
+     "ag": 18,
+     "yg": 9,
+     "av": 9,
+     "p": 19,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Ajax",
+     "o": 9,
+     "g": 5,
+     "b": 3,
+     "m": 1,
+     "ag": 21,
+     "yg": 10,
+     "av": 11,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Twente",
+     "o": 7,
+     "g": 5,
+     "b": 1,
+     "m": 1,
+     "ag": 14,
+     "yg": 8,
+     "av": 6,
+     "p": 16,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Go Ahead Eagles",
+     "o": 7,
+     "g": 4,
+     "b": 2,
+     "m": 1,
+     "ag": 17,
+     "yg": 11,
+     "av": 6,
+     "p": 14,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "AZ Alkmaar",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 14,
+     "yg": 11,
+     "av": 3,
+     "p": 13,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Groningen",
+     "o": 9,
+     "g": 3,
+     "b": 2,
+     "m": 4,
+     "ag": 21,
+     "yg": 23,
+     "av": -2,
+     "p": 11,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Feyenoord",
+     "o": 7,
+     "g": 2,
+     "b": 4,
+     "m": 1,
+     "ag": 15,
+     "yg": 9,
+     "av": 6,
+     "p": 10,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "For Sittard",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 9,
+     "yg": 13,
+     "av": -4,
+     "p": 9,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Cambuur",
+     "o": 8,
+     "g": 2,
+     "b": 2,
+     "m": 4,
+     "ag": 16,
+     "yg": 22,
+     "av": -6,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Utrecht",
+     "o": 8,
+     "g": 2,
+     "b": 2,
+     "m": 4,
+     "ag": 14,
+     "yg": 21,
+     "av": -7,
+     "p": 8,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Den Haag",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 14,
+     "yg": 17,
+     "av": -3,
+     "p": 7,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Zwolle",
+     "o": 8,
+     "g": 2,
+     "b": 1,
+     "m": 5,
+     "ag": 7,
+     "yg": 17,
+     "av": -10,
+     "p": 7,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Telstar",
+     "o": 8,
+     "g": 1,
+     "b": 3,
+     "m": 4,
+     "ag": 14,
+     "yg": 21,
+     "av": -7,
+     "p": 6,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Willem II",
+     "o": 8,
+     "g": 1,
+     "b": 3,
+     "m": 4,
+     "ag": 6,
+     "yg": 17,
+     "av": -11,
+     "p": 6,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Excelsior",
+     "o": 7,
+     "g": 2,
+     "b": 0,
+     "m": 5,
+     "ag": 6,
+     "yg": 20,
+     "av": -14,
+     "p": 6,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Sparta Rotterdam",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 10,
+     "yg": 22,
+     "av": -12,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Nijmegen",
+     "o": 8,
+     "g": 0,
+     "b": 4,
+     "m": 4,
+     "ag": 10,
+     "yg": 17,
+     "av": -7,
+     "p": 4,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "D",
+      "D"
+     ],
+     "pos": 18
+    }
+   ],
+   "away": [
+    {
+     "team": "PSV Eindhoven",
+     "o": 8,
+     "g": 6,
+     "b": 0,
+     "m": 2,
+     "ag": 25,
+     "yg": 12,
+     "av": 13,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Ajax",
+     "o": 7,
+     "g": 5,
+     "b": 2,
+     "m": 0,
+     "ag": 21,
+     "yg": 7,
+     "av": 14,
+     "p": 17,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Feyenoord",
+     "o": 9,
+     "g": 5,
+     "b": 1,
+     "m": 3,
+     "ag": 29,
+     "yg": 19,
+     "av": 10,
+     "p": 16,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Nijmegen",
+     "o": 8,
+     "g": 5,
+     "b": 1,
+     "m": 2,
+     "ag": 15,
+     "yg": 9,
+     "av": 6,
+     "p": 16,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "For Sittard",
+     "o": 8,
+     "g": 4,
+     "b": 3,
+     "m": 1,
+     "ag": 13,
+     "yg": 10,
+     "av": 3,
+     "p": 15,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "D",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Twente",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 21,
+     "yg": 8,
+     "av": 13,
+     "p": 14,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "AZ Alkmaar",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 17,
+     "yg": 10,
+     "av": 7,
+     "p": 14,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Heerenveen",
+     "o": 7,
+     "g": 4,
+     "b": 2,
+     "m": 1,
+     "ag": 16,
+     "yg": 10,
+     "av": 6,
+     "p": 14,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Excelsior",
+     "o": 8,
+     "g": 4,
+     "b": 2,
+     "m": 2,
+     "ag": 16,
+     "yg": 11,
+     "av": 5,
+     "p": 14,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Cambuur",
+     "o": 8,
+     "g": 3,
+     "b": 2,
+     "m": 3,
+     "ag": 16,
+     "yg": 13,
+     "av": 3,
+     "p": 11,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Zwolle",
+     "o": 8,
+     "g": 2,
+     "b": 4,
+     "m": 2,
+     "ag": 10,
+     "yg": 11,
+     "av": -1,
+     "p": 10,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Utrecht",
+     "o": 8,
+     "g": 3,
+     "b": 1,
+     "m": 4,
+     "ag": 14,
+     "yg": 23,
+     "av": -9,
+     "p": 10,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Groningen",
+     "o": 7,
+     "g": 2,
+     "b": 3,
+     "m": 2,
+     "ag": 17,
+     "yg": 15,
+     "av": 2,
+     "p": 9,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Sparta Rotterdam",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 14,
+     "yg": 17,
+     "av": -3,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Go Ahead Eagles",
+     "o": 9,
+     "g": 1,
+     "b": 3,
+     "m": 5,
+     "ag": 10,
+     "yg": 26,
+     "av": -16,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Telstar",
+     "o": 8,
+     "g": 1,
+     "b": 2,
+     "m": 5,
+     "ag": 7,
+     "yg": 13,
+     "av": -6,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Den Haag",
+     "o": 8,
+     "g": 0,
+     "b": 3,
+     "m": 5,
+     "ag": 5,
+     "yg": 15,
+     "av": -10,
+     "p": 3,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Willem II",
+     "o": 8,
+     "g": 0,
+     "b": 2,
+     "m": 6,
+     "ag": 8,
+     "yg": 26,
+     "av": -18,
+     "p": 2,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    }
+   ]
+  },
   "POR1": {
    "season": "2627",
    "updated": "2026-12-14",
@@ -683362,10 +689071,3470 @@
      "pos": 18
     }
    ]
+  },
+  "BEL1": {
+   "season": "2627",
+   "updated": "2026-12-13",
+   "rows": [
+    {
+     "team": "St. Gilloise",
+     "o": 14,
+     "g": 12,
+     "b": 2,
+     "m": 0,
+     "ag": 38,
+     "yg": 8,
+     "av": 30,
+     "p": 38,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Club Brugge",
+     "o": 14,
+     "g": 11,
+     "b": 1,
+     "m": 2,
+     "ag": 35,
+     "yg": 14,
+     "av": 21,
+     "p": 34,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Gent",
+     "o": 14,
+     "g": 9,
+     "b": 2,
+     "m": 3,
+     "ag": 23,
+     "yg": 12,
+     "av": 11,
+     "p": 29,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Charleroi",
+     "o": 14,
+     "g": 9,
+     "b": 2,
+     "m": 3,
+     "ag": 28,
+     "yg": 18,
+     "av": 10,
+     "p": 29,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Anderlecht",
+     "o": 14,
+     "g": 9,
+     "b": 2,
+     "m": 3,
+     "ag": 19,
+     "yg": 12,
+     "av": 7,
+     "p": 29,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Standard",
+     "o": 14,
+     "g": 6,
+     "b": 3,
+     "m": 5,
+     "ag": 25,
+     "yg": 22,
+     "av": 3,
+     "p": 21,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Genk",
+     "o": 14,
+     "g": 5,
+     "b": 4,
+     "m": 5,
+     "ag": 24,
+     "yg": 20,
+     "av": 4,
+     "p": 19,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Waregem",
+     "o": 14,
+     "g": 5,
+     "b": 3,
+     "m": 6,
+     "ag": 20,
+     "yg": 24,
+     "av": -4,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Lommel SK",
+     "o": 14,
+     "g": 4,
+     "b": 5,
+     "m": 5,
+     "ag": 17,
+     "yg": 17,
+     "av": 0,
+     "p": 17,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Beveren",
+     "o": 14,
+     "g": 5,
+     "b": 2,
+     "m": 7,
+     "ag": 17,
+     "yg": 23,
+     "av": -6,
+     "p": 17,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Oud-Heverlee Leuven",
+     "o": 14,
+     "g": 4,
+     "b": 4,
+     "m": 6,
+     "ag": 16,
+     "yg": 20,
+     "av": -4,
+     "p": 16,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Cercle Brugge",
+     "o": 14,
+     "g": 4,
+     "b": 3,
+     "m": 7,
+     "ag": 18,
+     "yg": 26,
+     "av": -8,
+     "p": 15,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "St Truiden",
+     "o": 14,
+     "g": 3,
+     "b": 5,
+     "m": 6,
+     "ag": 29,
+     "yg": 29,
+     "av": 0,
+     "p": 14,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Westerlo",
+     "o": 14,
+     "g": 4,
+     "b": 2,
+     "m": 8,
+     "ag": 27,
+     "yg": 35,
+     "av": -8,
+     "p": 14,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Antwerp",
+     "o": 14,
+     "g": 3,
+     "b": 4,
+     "m": 7,
+     "ag": 22,
+     "yg": 29,
+     "av": -7,
+     "p": 13,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Mechelen",
+     "o": 14,
+     "g": 3,
+     "b": 3,
+     "m": 8,
+     "ag": 15,
+     "yg": 32,
+     "av": -17,
+     "p": 12,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "RAAL La Louviere",
+     "o": 14,
+     "g": 3,
+     "b": 2,
+     "m": 9,
+     "ag": 17,
+     "yg": 29,
+     "av": -12,
+     "p": 11,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Kortrijk",
+     "o": 14,
+     "g": 1,
+     "b": 3,
+     "m": 10,
+     "ag": 7,
+     "yg": 27,
+     "av": -20,
+     "p": 6,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    }
+   ],
+   "home": [
+    {
+     "team": "Anderlecht",
+     "o": 7,
+     "g": 6,
+     "b": 1,
+     "m": 0,
+     "ag": 14,
+     "yg": 2,
+     "av": 12,
+     "p": 19,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Club Brugge",
+     "o": 7,
+     "g": 6,
+     "b": 1,
+     "m": 0,
+     "ag": 16,
+     "yg": 5,
+     "av": 11,
+     "p": 19,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Gent",
+     "o": 7,
+     "g": 6,
+     "b": 1,
+     "m": 0,
+     "ag": 14,
+     "yg": 4,
+     "av": 10,
+     "p": 19,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "St. Gilloise",
+     "o": 7,
+     "g": 5,
+     "b": 2,
+     "m": 0,
+     "ag": 18,
+     "yg": 4,
+     "av": 14,
+     "p": 17,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Genk",
+     "o": 7,
+     "g": 5,
+     "b": 1,
+     "m": 1,
+     "ag": 16,
+     "yg": 6,
+     "av": 10,
+     "p": 16,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Beveren",
+     "o": 7,
+     "g": 5,
+     "b": 0,
+     "m": 2,
+     "ag": 12,
+     "yg": 5,
+     "av": 7,
+     "p": 15,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Charleroi",
+     "o": 7,
+     "g": 4,
+     "b": 2,
+     "m": 1,
+     "ag": 17,
+     "yg": 10,
+     "av": 7,
+     "p": 14,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Standard",
+     "o": 7,
+     "g": 4,
+     "b": 2,
+     "m": 1,
+     "ag": 12,
+     "yg": 5,
+     "av": 7,
+     "p": 14,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Waregem",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 14,
+     "yg": 12,
+     "av": 2,
+     "p": 10,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Cercle Brugge",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 10,
+     "yg": 11,
+     "av": -1,
+     "p": 10,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Oud-Heverlee Leuven",
+     "o": 7,
+     "g": 2,
+     "b": 3,
+     "m": 2,
+     "ag": 10,
+     "yg": 10,
+     "av": 0,
+     "p": 9,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "St Truiden",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 13,
+     "yg": 12,
+     "av": 1,
+     "p": 8,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "RAAL La Louviere",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 12,
+     "yg": 11,
+     "av": 1,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Antwerp",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 12,
+     "yg": 14,
+     "av": -2,
+     "p": 8,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Westerlo",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 17,
+     "yg": 21,
+     "av": -4,
+     "p": 8,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Lommel SK",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 7,
+     "yg": 5,
+     "av": 2,
+     "p": 7,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Mechelen",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 9,
+     "yg": 20,
+     "av": -11,
+     "p": 7,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Kortrijk",
+     "o": 7,
+     "g": 1,
+     "b": 1,
+     "m": 5,
+     "ag": 4,
+     "yg": 13,
+     "av": -9,
+     "p": 4,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 18
+    }
+   ],
+   "away": [
+    {
+     "team": "St. Gilloise",
+     "o": 7,
+     "g": 7,
+     "b": 0,
+     "m": 0,
+     "ag": 20,
+     "yg": 4,
+     "av": 16,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Club Brugge",
+     "o": 7,
+     "g": 5,
+     "b": 0,
+     "m": 2,
+     "ag": 19,
+     "yg": 9,
+     "av": 10,
+     "p": 15,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Charleroi",
+     "o": 7,
+     "g": 5,
+     "b": 0,
+     "m": 2,
+     "ag": 11,
+     "yg": 8,
+     "av": 3,
+     "p": 15,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Gent",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 9,
+     "yg": 8,
+     "av": 1,
+     "p": 10,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Lommel SK",
+     "o": 7,
+     "g": 2,
+     "b": 4,
+     "m": 1,
+     "ag": 10,
+     "yg": 12,
+     "av": -2,
+     "p": 10,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Anderlecht",
+     "o": 7,
+     "g": 3,
+     "b": 1,
+     "m": 3,
+     "ag": 5,
+     "yg": 10,
+     "av": -5,
+     "p": 10,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Waregem",
+     "o": 7,
+     "g": 2,
+     "b": 2,
+     "m": 3,
+     "ag": 6,
+     "yg": 12,
+     "av": -6,
+     "p": 8,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Standard",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 13,
+     "yg": 17,
+     "av": -4,
+     "p": 7,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Oud-Heverlee Leuven",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 6,
+     "yg": 10,
+     "av": -4,
+     "p": 7,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "St Truiden",
+     "o": 7,
+     "g": 1,
+     "b": 3,
+     "m": 3,
+     "ag": 16,
+     "yg": 17,
+     "av": -1,
+     "p": 6,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Westerlo",
+     "o": 7,
+     "g": 2,
+     "b": 0,
+     "m": 5,
+     "ag": 10,
+     "yg": 14,
+     "av": -4,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Antwerp",
+     "o": 7,
+     "g": 1,
+     "b": 2,
+     "m": 4,
+     "ag": 10,
+     "yg": 15,
+     "av": -5,
+     "p": 5,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Mechelen",
+     "o": 7,
+     "g": 1,
+     "b": 2,
+     "m": 4,
+     "ag": 6,
+     "yg": 12,
+     "av": -6,
+     "p": 5,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Cercle Brugge",
+     "o": 7,
+     "g": 1,
+     "b": 2,
+     "m": 4,
+     "ag": 8,
+     "yg": 15,
+     "av": -7,
+     "p": 5,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "Genk",
+     "o": 7,
+     "g": 0,
+     "b": 3,
+     "m": 4,
+     "ag": 8,
+     "yg": 14,
+     "av": -6,
+     "p": 3,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "RAAL La Louviere",
+     "o": 7,
+     "g": 1,
+     "b": 0,
+     "m": 6,
+     "ag": 5,
+     "yg": 18,
+     "av": -13,
+     "p": 3,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 16
+    },
+    {
+     "team": "Kortrijk",
+     "o": 7,
+     "g": 0,
+     "b": 2,
+     "m": 5,
+     "ag": 3,
+     "yg": 14,
+     "av": -11,
+     "p": 2,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 17
+    },
+    {
+     "team": "Beveren",
+     "o": 7,
+     "g": 0,
+     "b": 2,
+     "m": 5,
+     "ag": 5,
+     "yg": 18,
+     "av": -13,
+     "p": 2,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 18
+    }
+   ]
+  },
+  "SCO1": {
+   "season": "2627",
+   "updated": "2026-12-13",
+   "rows": [
+    {
+     "team": "Rangers",
+     "o": 17,
+     "g": 13,
+     "b": 3,
+     "m": 1,
+     "ag": 33,
+     "yg": 14,
+     "av": 19,
+     "p": 42,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Celtic",
+     "o": 17,
+     "g": 13,
+     "b": 1,
+     "m": 3,
+     "ag": 41,
+     "yg": 16,
+     "av": 25,
+     "p": 40,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Hearts",
+     "o": 17,
+     "g": 11,
+     "b": 2,
+     "m": 4,
+     "ag": 49,
+     "yg": 24,
+     "av": 25,
+     "p": 35,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Falkirk",
+     "o": 18,
+     "g": 7,
+     "b": 5,
+     "m": 6,
+     "ag": 24,
+     "yg": 19,
+     "av": 5,
+     "p": 26,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Dundee United",
+     "o": 17,
+     "g": 6,
+     "b": 5,
+     "m": 6,
+     "ag": 25,
+     "yg": 30,
+     "av": -5,
+     "p": 23,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "St Johnstone",
+     "o": 17,
+     "g": 5,
+     "b": 5,
+     "m": 7,
+     "ag": 27,
+     "yg": 33,
+     "av": -6,
+     "p": 20,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Dundee",
+     "o": 18,
+     "g": 6,
+     "b": 2,
+     "m": 10,
+     "ag": 22,
+     "yg": 33,
+     "av": -11,
+     "p": 20,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "St Mirren",
+     "o": 18,
+     "g": 6,
+     "b": 2,
+     "m": 10,
+     "ag": 20,
+     "yg": 36,
+     "av": -16,
+     "p": 20,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Aberdeen",
+     "o": 18,
+     "g": 5,
+     "b": 3,
+     "m": 10,
+     "ag": 22,
+     "yg": 29,
+     "av": -7,
+     "p": 18,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Kilmarnock",
+     "o": 18,
+     "g": 5,
+     "b": 3,
+     "m": 10,
+     "ag": 24,
+     "yg": 37,
+     "av": -13,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Hibernian",
+     "o": 17,
+     "g": 5,
+     "b": 2,
+     "m": 10,
+     "ag": 20,
+     "yg": 28,
+     "av": -8,
+     "p": 17,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Motherwell",
+     "o": 18,
+     "g": 4,
+     "b": 5,
+     "m": 9,
+     "ag": 20,
+     "yg": 28,
+     "av": -8,
+     "p": 17,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    }
+   ],
+   "home": [
+    {
+     "team": "Celtic",
+     "o": 9,
+     "g": 7,
+     "b": 1,
+     "m": 1,
+     "ag": 25,
+     "yg": 7,
+     "av": 18,
+     "p": 22,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Hearts",
+     "o": 9,
+     "g": 7,
+     "b": 1,
+     "m": 1,
+     "ag": 27,
+     "yg": 11,
+     "av": 16,
+     "p": 22,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Rangers",
+     "o": 8,
+     "g": 7,
+     "b": 0,
+     "m": 1,
+     "ag": 18,
+     "yg": 6,
+     "av": 12,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Falkirk",
+     "o": 9,
+     "g": 4,
+     "b": 2,
+     "m": 3,
+     "ag": 12,
+     "yg": 9,
+     "av": 3,
+     "p": 14,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Dundee",
+     "o": 9,
+     "g": 4,
+     "b": 2,
+     "m": 3,
+     "ag": 13,
+     "yg": 18,
+     "av": -5,
+     "p": 14,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "St Johnstone",
+     "o": 8,
+     "g": 3,
+     "b": 3,
+     "m": 2,
+     "ag": 13,
+     "yg": 14,
+     "av": -1,
+     "p": 12,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "D",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Aberdeen",
+     "o": 9,
+     "g": 3,
+     "b": 1,
+     "m": 5,
+     "ag": 8,
+     "yg": 11,
+     "av": -3,
+     "p": 10,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Motherwell",
+     "o": 9,
+     "g": 3,
+     "b": 1,
+     "m": 5,
+     "ag": 8,
+     "yg": 11,
+     "av": -3,
+     "p": 10,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Dundee United",
+     "o": 8,
+     "g": 2,
+     "b": 3,
+     "m": 3,
+     "ag": 9,
+     "yg": 16,
+     "av": -7,
+     "p": 9,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Kilmarnock",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 13,
+     "yg": 22,
+     "av": -9,
+     "p": 8,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "St Mirren",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 9,
+     "yg": 21,
+     "av": -12,
+     "p": 8,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Hibernian",
+     "o": 9,
+     "g": 1,
+     "b": 1,
+     "m": 7,
+     "ag": 8,
+     "yg": 18,
+     "av": -10,
+     "p": 4,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 12
+    }
+   ],
+   "away": [
+    {
+     "team": "Rangers",
+     "o": 9,
+     "g": 6,
+     "b": 3,
+     "m": 0,
+     "ag": 15,
+     "yg": 8,
+     "av": 7,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Celtic",
+     "o": 8,
+     "g": 6,
+     "b": 0,
+     "m": 2,
+     "ag": 16,
+     "yg": 9,
+     "av": 7,
+     "p": 18,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Dundee United",
+     "o": 9,
+     "g": 4,
+     "b": 2,
+     "m": 3,
+     "ag": 16,
+     "yg": 14,
+     "av": 2,
+     "p": 14,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Hearts",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 22,
+     "yg": 13,
+     "av": 9,
+     "p": 13,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Hibernian",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 12,
+     "yg": 10,
+     "av": 2,
+     "p": 13,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Falkirk",
+     "o": 9,
+     "g": 3,
+     "b": 3,
+     "m": 3,
+     "ag": 12,
+     "yg": 10,
+     "av": 2,
+     "p": 12,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "St Mirren",
+     "o": 9,
+     "g": 4,
+     "b": 0,
+     "m": 5,
+     "ag": 11,
+     "yg": 15,
+     "av": -4,
+     "p": 12,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Kilmarnock",
+     "o": 9,
+     "g": 3,
+     "b": 1,
+     "m": 5,
+     "ag": 11,
+     "yg": 15,
+     "av": -4,
+     "p": 10,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Aberdeen",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 14,
+     "yg": 18,
+     "av": -4,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "St Johnstone",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 14,
+     "yg": 19,
+     "av": -5,
+     "p": 8,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Motherwell",
+     "o": 9,
+     "g": 1,
+     "b": 4,
+     "m": 4,
+     "ag": 12,
+     "yg": 17,
+     "av": -5,
+     "p": 7,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Dundee",
+     "o": 9,
+     "g": 2,
+     "b": 0,
+     "m": 7,
+     "ag": 9,
+     "yg": 15,
+     "av": -6,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 12
+    }
+   ]
+  },
+  "GRE1": {
+   "season": "2627",
+   "updated": "2026-12-16",
+   "rows": [
+    {
+     "team": "Panathinaikos",
+     "o": 14,
+     "g": 13,
+     "b": 0,
+     "m": 1,
+     "ag": 32,
+     "yg": 6,
+     "av": 26,
+     "p": 39,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "AEK",
+     "o": 13,
+     "g": 10,
+     "b": 2,
+     "m": 1,
+     "ag": 34,
+     "yg": 8,
+     "av": 26,
+     "p": 32,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Olympiakos",
+     "o": 13,
+     "g": 10,
+     "b": 2,
+     "m": 1,
+     "ag": 26,
+     "yg": 8,
+     "av": 18,
+     "p": 32,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "PAOK",
+     "o": 14,
+     "g": 8,
+     "b": 1,
+     "m": 5,
+     "ag": 28,
+     "yg": 18,
+     "av": 10,
+     "p": 25,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Aris",
+     "o": 14,
+     "g": 8,
+     "b": 1,
+     "m": 5,
+     "ag": 19,
+     "yg": 22,
+     "av": -3,
+     "p": 25,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "OFI Crete",
+     "o": 14,
+     "g": 7,
+     "b": 3,
+     "m": 4,
+     "ag": 19,
+     "yg": 16,
+     "av": 3,
+     "p": 24,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Kifisia",
+     "o": 14,
+     "g": 5,
+     "b": 4,
+     "m": 5,
+     "ag": 23,
+     "yg": 24,
+     "av": -1,
+     "p": 19,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Kalamata",
+     "o": 14,
+     "g": 5,
+     "b": 4,
+     "m": 5,
+     "ag": 22,
+     "yg": 24,
+     "av": -2,
+     "p": 19,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Panetolikos",
+     "o": 14,
+     "g": 5,
+     "b": 0,
+     "m": 9,
+     "ag": 12,
+     "yg": 26,
+     "av": -14,
+     "p": 15,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Iraklis",
+     "o": 14,
+     "g": 3,
+     "b": 4,
+     "m": 7,
+     "ag": 17,
+     "yg": 24,
+     "av": -7,
+     "p": 13,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Asteras Tripolis",
+     "o": 14,
+     "g": 1,
+     "b": 6,
+     "m": 7,
+     "ag": 11,
+     "yg": 24,
+     "av": -13,
+     "p": 9,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Levadeiakos",
+     "o": 14,
+     "g": 1,
+     "b": 5,
+     "m": 8,
+     "ag": 7,
+     "yg": 19,
+     "av": -12,
+     "p": 8,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Atromitos",
+     "o": 14,
+     "g": 1,
+     "b": 4,
+     "m": 9,
+     "ag": 12,
+     "yg": 24,
+     "av": -12,
+     "p": 7,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Volos NFC",
+     "o": 14,
+     "g": 0,
+     "b": 4,
+     "m": 10,
+     "ag": 7,
+     "yg": 26,
+     "av": -19,
+     "p": 4,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    }
+   ],
+   "home": [
+    {
+     "team": "AEK",
+     "o": 7,
+     "g": 7,
+     "b": 0,
+     "m": 0,
+     "ag": 26,
+     "yg": 3,
+     "av": 23,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Panathinaikos",
+     "o": 7,
+     "g": 7,
+     "b": 0,
+     "m": 0,
+     "ag": 20,
+     "yg": 3,
+     "av": 17,
+     "p": 21,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "PAOK",
+     "o": 8,
+     "g": 6,
+     "b": 0,
+     "m": 2,
+     "ag": 18,
+     "yg": 7,
+     "av": 11,
+     "p": 18,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "OFI Crete",
+     "o": 7,
+     "g": 5,
+     "b": 2,
+     "m": 0,
+     "ag": 11,
+     "yg": 3,
+     "av": 8,
+     "p": 17,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Olympiakos",
+     "o": 6,
+     "g": 4,
+     "b": 1,
+     "m": 1,
+     "ag": 14,
+     "yg": 4,
+     "av": 10,
+     "p": 13,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Aris",
+     "o": 6,
+     "g": 4,
+     "b": 1,
+     "m": 1,
+     "ag": 11,
+     "yg": 6,
+     "av": 5,
+     "p": 13,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Kalamata",
+     "o": 8,
+     "g": 4,
+     "b": 1,
+     "m": 3,
+     "ag": 15,
+     "yg": 12,
+     "av": 3,
+     "p": 13,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Panetolikos",
+     "o": 7,
+     "g": 4,
+     "b": 0,
+     "m": 3,
+     "ag": 9,
+     "yg": 8,
+     "av": 1,
+     "p": 12,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Iraklis",
+     "o": 6,
+     "g": 2,
+     "b": 1,
+     "m": 3,
+     "ag": 10,
+     "yg": 8,
+     "av": 2,
+     "p": 7,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Kifisia",
+     "o": 7,
+     "g": 1,
+     "b": 4,
+     "m": 2,
+     "ag": 10,
+     "yg": 10,
+     "av": 0,
+     "p": 7,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Levadeiakos",
+     "o": 7,
+     "g": 1,
+     "b": 3,
+     "m": 3,
+     "ag": 5,
+     "yg": 7,
+     "av": -2,
+     "p": 6,
+     "form": [
+      "D",
+      "D",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Asteras Tripolis",
+     "o": 8,
+     "g": 1,
+     "b": 3,
+     "m": 4,
+     "ag": 5,
+     "yg": 11,
+     "av": -6,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "D",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Atromitos",
+     "o": 7,
+     "g": 1,
+     "b": 1,
+     "m": 5,
+     "ag": 7,
+     "yg": 14,
+     "av": -7,
+     "p": 4,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Volos NFC",
+     "o": 6,
+     "g": 0,
+     "b": 3,
+     "m": 3,
+     "ag": 4,
+     "yg": 8,
+     "av": -4,
+     "p": 3,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 14
+    }
+   ],
+   "away": [
+    {
+     "team": "Olympiakos",
+     "o": 7,
+     "g": 6,
+     "b": 1,
+     "m": 0,
+     "ag": 12,
+     "yg": 4,
+     "av": 8,
+     "p": 19,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Panathinaikos",
+     "o": 7,
+     "g": 6,
+     "b": 0,
+     "m": 1,
+     "ag": 12,
+     "yg": 3,
+     "av": 9,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Kifisia",
+     "o": 7,
+     "g": 4,
+     "b": 0,
+     "m": 3,
+     "ag": 13,
+     "yg": 14,
+     "av": -1,
+     "p": 12,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Aris",
+     "o": 8,
+     "g": 4,
+     "b": 0,
+     "m": 4,
+     "ag": 8,
+     "yg": 16,
+     "av": -8,
+     "p": 12,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "AEK",
+     "o": 6,
+     "g": 3,
+     "b": 2,
+     "m": 1,
+     "ag": 8,
+     "yg": 5,
+     "av": 3,
+     "p": 11,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "PAOK",
+     "o": 6,
+     "g": 2,
+     "b": 1,
+     "m": 3,
+     "ag": 10,
+     "yg": 11,
+     "av": -1,
+     "p": 7,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "OFI Crete",
+     "o": 7,
+     "g": 2,
+     "b": 1,
+     "m": 4,
+     "ag": 8,
+     "yg": 13,
+     "av": -5,
+     "p": 7,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Kalamata",
+     "o": 6,
+     "g": 1,
+     "b": 3,
+     "m": 2,
+     "ag": 7,
+     "yg": 12,
+     "av": -5,
+     "p": 6,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "Iraklis",
+     "o": 8,
+     "g": 1,
+     "b": 3,
+     "m": 4,
+     "ag": 7,
+     "yg": 16,
+     "av": -9,
+     "p": 6,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "Atromitos",
+     "o": 7,
+     "g": 0,
+     "b": 3,
+     "m": 4,
+     "ag": 5,
+     "yg": 10,
+     "av": -5,
+     "p": 3,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Asteras Tripolis",
+     "o": 6,
+     "g": 0,
+     "b": 3,
+     "m": 3,
+     "ag": 6,
+     "yg": 13,
+     "av": -7,
+     "p": 3,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "Panetolikos",
+     "o": 7,
+     "g": 1,
+     "b": 0,
+     "m": 6,
+     "ag": 3,
+     "yg": 18,
+     "av": -15,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Levadeiakos",
+     "o": 7,
+     "g": 0,
+     "b": 2,
+     "m": 5,
+     "ag": 2,
+     "yg": 12,
+     "av": -10,
+     "p": 2,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Volos NFC",
+     "o": 8,
+     "g": 0,
+     "b": 1,
+     "m": 7,
+     "ag": 3,
+     "yg": 18,
+     "av": -15,
+     "p": 1,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 14
+    }
+   ]
+  },
+  "ROU1": {
+   "season": "2627",
+   "updated": "2026-12-14",
+   "rows": [
+    {
+     "team": "Univ. Craiova",
+     "o": 18,
+     "g": 13,
+     "b": 3,
+     "m": 2,
+     "ag": 44,
+     "yg": 13,
+     "av": 31,
+     "p": 42,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "FC Rapid Bucuresti",
+     "o": 19,
+     "g": 12,
+     "b": 5,
+     "m": 2,
+     "ag": 35,
+     "yg": 17,
+     "av": 18,
+     "p": 41,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "Dinamo Bucuresti",
+     "o": 19,
+     "g": 12,
+     "b": 3,
+     "m": 4,
+     "ag": 38,
+     "yg": 15,
+     "av": 23,
+     "p": 39,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "U. Cluj",
+     "o": 19,
+     "g": 11,
+     "b": 2,
+     "m": 6,
+     "ag": 35,
+     "yg": 24,
+     "av": 11,
+     "p": 35,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "D"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Corvinul",
+     "o": 19,
+     "g": 10,
+     "b": 4,
+     "m": 5,
+     "ag": 27,
+     "yg": 18,
+     "av": 9,
+     "p": 34,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "FCSB",
+     "o": 19,
+     "g": 9,
+     "b": 4,
+     "m": 6,
+     "ag": 27,
+     "yg": 21,
+     "av": 6,
+     "p": 31,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Petrolul",
+     "o": 19,
+     "g": 9,
+     "b": 3,
+     "m": 7,
+     "ag": 21,
+     "yg": 21,
+     "av": 0,
+     "p": 30,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Farul Constanta",
+     "o": 19,
+     "g": 6,
+     "b": 6,
+     "m": 7,
+     "ag": 28,
+     "yg": 31,
+     "av": -3,
+     "p": 24,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "CFR Cluj",
+     "o": 19,
+     "g": 6,
+     "b": 5,
+     "m": 8,
+     "ag": 23,
+     "yg": 26,
+     "av": -3,
+     "p": 23,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "UTA Arad",
+     "o": 19,
+     "g": 6,
+     "b": 4,
+     "m": 9,
+     "ag": 21,
+     "yg": 29,
+     "av": -8,
+     "p": 22,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Sepsi Sf. Gheorghe",
+     "o": 19,
+     "g": 5,
+     "b": 6,
+     "m": 8,
+     "ag": 13,
+     "yg": 28,
+     "av": -15,
+     "p": 21,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "FC Arges",
+     "o": 18,
+     "g": 5,
+     "b": 5,
+     "m": 8,
+     "ag": 11,
+     "yg": 17,
+     "av": -6,
+     "p": 20,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Otelul",
+     "o": 19,
+     "g": 4,
+     "b": 7,
+     "m": 8,
+     "ag": 21,
+     "yg": 29,
+     "av": -8,
+     "p": 19,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "FC Botosani",
+     "o": 19,
+     "g": 3,
+     "b": 7,
+     "m": 9,
+     "ag": 24,
+     "yg": 34,
+     "av": -10,
+     "p": 16,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "FC Voluntari",
+     "o": 19,
+     "g": 2,
+     "b": 4,
+     "m": 13,
+     "ag": 18,
+     "yg": 39,
+     "av": -21,
+     "p": 10,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Csikszereda M. Ciuc",
+     "o": 19,
+     "g": 2,
+     "b": 4,
+     "m": 13,
+     "ag": 11,
+     "yg": 35,
+     "av": -24,
+     "p": 10,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 16
+    }
+   ],
+   "home": [
+    {
+     "team": "Univ. Craiova",
+     "o": 9,
+     "g": 8,
+     "b": 0,
+     "m": 1,
+     "ag": 27,
+     "yg": 4,
+     "av": 23,
+     "p": 24,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "Dinamo Bucuresti",
+     "o": 9,
+     "g": 8,
+     "b": 0,
+     "m": 1,
+     "ag": 24,
+     "yg": 4,
+     "av": 20,
+     "p": 24,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "FC Rapid Bucuresti",
+     "o": 10,
+     "g": 7,
+     "b": 2,
+     "m": 1,
+     "ag": 21,
+     "yg": 7,
+     "av": 14,
+     "p": 23,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "FCSB",
+     "o": 10,
+     "g": 6,
+     "b": 2,
+     "m": 2,
+     "ag": 20,
+     "yg": 11,
+     "av": 9,
+     "p": 20,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Corvinul",
+     "o": 10,
+     "g": 6,
+     "b": 2,
+     "m": 2,
+     "ag": 17,
+     "yg": 10,
+     "av": 7,
+     "p": 20,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "U. Cluj",
+     "o": 10,
+     "g": 6,
+     "b": 1,
+     "m": 3,
+     "ag": 19,
+     "yg": 13,
+     "av": 6,
+     "p": 19,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "Farul Constanta",
+     "o": 9,
+     "g": 5,
+     "b": 2,
+     "m": 2,
+     "ag": 19,
+     "yg": 14,
+     "av": 5,
+     "p": 17,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Otelul",
+     "o": 10,
+     "g": 4,
+     "b": 4,
+     "m": 2,
+     "ag": 11,
+     "yg": 9,
+     "av": 2,
+     "p": 16,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "CFR Cluj",
+     "o": 9,
+     "g": 4,
+     "b": 3,
+     "m": 2,
+     "ag": 15,
+     "yg": 9,
+     "av": 6,
+     "p": 15,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "UTA Arad",
+     "o": 9,
+     "g": 4,
+     "b": 3,
+     "m": 2,
+     "ag": 12,
+     "yg": 10,
+     "av": 2,
+     "p": 15,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Petrolul",
+     "o": 9,
+     "g": 4,
+     "b": 2,
+     "m": 3,
+     "ag": 8,
+     "yg": 6,
+     "av": 2,
+     "p": 14,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "D",
+      "W"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "FC Botosani",
+     "o": 9,
+     "g": 3,
+     "b": 4,
+     "m": 2,
+     "ag": 15,
+     "yg": 12,
+     "av": 3,
+     "p": 13,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "FC Arges",
+     "o": 9,
+     "g": 3,
+     "b": 3,
+     "m": 3,
+     "ag": 6,
+     "yg": 6,
+     "av": 0,
+     "p": 12,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "Sepsi Sf. Gheorghe",
+     "o": 9,
+     "g": 3,
+     "b": 2,
+     "m": 4,
+     "ag": 8,
+     "yg": 15,
+     "av": -7,
+     "p": 11,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "FC Voluntari",
+     "o": 10,
+     "g": 2,
+     "b": 3,
+     "m": 5,
+     "ag": 9,
+     "yg": 14,
+     "av": -5,
+     "p": 9,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Csikszereda M. Ciuc",
+     "o": 10,
+     "g": 2,
+     "b": 3,
+     "m": 5,
+     "ag": 7,
+     "yg": 15,
+     "av": -8,
+     "p": 9,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 16
+    }
+   ],
+   "away": [
+    {
+     "team": "Univ. Craiova",
+     "o": 9,
+     "g": 5,
+     "b": 3,
+     "m": 1,
+     "ag": 17,
+     "yg": 9,
+     "av": 8,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 1
+    },
+    {
+     "team": "FC Rapid Bucuresti",
+     "o": 9,
+     "g": 5,
+     "b": 3,
+     "m": 1,
+     "ag": 14,
+     "yg": 10,
+     "av": 4,
+     "p": 18,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 2
+    },
+    {
+     "team": "U. Cluj",
+     "o": 9,
+     "g": 5,
+     "b": 1,
+     "m": 3,
+     "ag": 16,
+     "yg": 11,
+     "av": 5,
+     "p": 16,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 3
+    },
+    {
+     "team": "Petrolul",
+     "o": 10,
+     "g": 5,
+     "b": 1,
+     "m": 4,
+     "ag": 13,
+     "yg": 15,
+     "av": -2,
+     "p": 16,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 4
+    },
+    {
+     "team": "Dinamo Bucuresti",
+     "o": 10,
+     "g": 4,
+     "b": 3,
+     "m": 3,
+     "ag": 14,
+     "yg": 11,
+     "av": 3,
+     "p": 15,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 5
+    },
+    {
+     "team": "Corvinul",
+     "o": 9,
+     "g": 4,
+     "b": 2,
+     "m": 3,
+     "ag": 10,
+     "yg": 8,
+     "av": 2,
+     "p": 14,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 6
+    },
+    {
+     "team": "FCSB",
+     "o": 9,
+     "g": 3,
+     "b": 2,
+     "m": 4,
+     "ag": 7,
+     "yg": 10,
+     "av": -3,
+     "p": 11,
+     "form": [
+      "W",
+      "D",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 7
+    },
+    {
+     "team": "Sepsi Sf. Gheorghe",
+     "o": 10,
+     "g": 2,
+     "b": 4,
+     "m": 4,
+     "ag": 5,
+     "yg": 13,
+     "av": -8,
+     "p": 10,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "pos": 8
+    },
+    {
+     "team": "FC Arges",
+     "o": 9,
+     "g": 2,
+     "b": 2,
+     "m": 5,
+     "ag": 5,
+     "yg": 11,
+     "av": -6,
+     "p": 8,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "D",
+      "L"
+     ],
+     "pos": 9
+    },
+    {
+     "team": "CFR Cluj",
+     "o": 10,
+     "g": 2,
+     "b": 2,
+     "m": 6,
+     "ag": 8,
+     "yg": 17,
+     "av": -9,
+     "p": 8,
+     "form": [
+      "L",
+      "D",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 10
+    },
+    {
+     "team": "Farul Constanta",
+     "o": 10,
+     "g": 1,
+     "b": 4,
+     "m": 5,
+     "ag": 9,
+     "yg": 17,
+     "av": -8,
+     "p": 7,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 11
+    },
+    {
+     "team": "UTA Arad",
+     "o": 10,
+     "g": 2,
+     "b": 1,
+     "m": 7,
+     "ag": 9,
+     "yg": 19,
+     "av": -10,
+     "p": 7,
+     "form": [
+      "D",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "pos": 12
+    },
+    {
+     "team": "Otelul",
+     "o": 9,
+     "g": 0,
+     "b": 3,
+     "m": 6,
+     "ag": 10,
+     "yg": 20,
+     "av": -10,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 13
+    },
+    {
+     "team": "FC Botosani",
+     "o": 10,
+     "g": 0,
+     "b": 3,
+     "m": 7,
+     "ag": 9,
+     "yg": 22,
+     "av": -13,
+     "p": 3,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 14
+    },
+    {
+     "team": "FC Voluntari",
+     "o": 9,
+     "g": 0,
+     "b": 1,
+     "m": 8,
+     "ag": 9,
+     "yg": 25,
+     "av": -16,
+     "p": 1,
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 15
+    },
+    {
+     "team": "Csikszereda M. Ciuc",
+     "o": 9,
+     "g": 0,
+     "b": 1,
+     "m": 8,
+     "ag": 4,
+     "yg": 20,
+     "av": -16,
+     "p": 1,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 16
+    }
+   ]
   }
  },
  "iddaa_archive": {
-  "rows": 9464,
+  "rows": 9465,
   "resulted": 912,
   "filled_now": 0,
   "min_n": 30,
