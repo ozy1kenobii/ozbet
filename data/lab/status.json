@@ -33,6 +33,10 @@
    "state": "candidate"
   },
   {
+   "id": "20261219-bochum-magdeburg",
+   "state": "candidate"
+  },
+  {
    "id": "20261218-bayern-munih-werder-bremen",
    "state": "candidate"
   },
@@ -579,8 +583,8 @@
  ],
  "counts": {
   "excluded": 6,
-  "missing": 222,
-  "candidate": 143,
+  "missing": 221,
+  "candidate": 144,
   "time": 1
  },
  "forward": {
@@ -658,7 +662,7 @@
   {
    "file": "bl2.json",
    "source": "OpenLigaDB",
-   "n": 140,
+   "n": 141,
    "last": "2026-12-19"
   },
   {
@@ -742,7 +746,8 @@
  ],
  "days": {
   "2026-12-20": 29,
-  "2026-12-21": 4
+  "2026-12-21": 4,
+  "2026-12-22": 0
  },
  "research": {
   "version": "context-v1",

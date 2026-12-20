@@ -17,8 +17,8 @@
    ],
    "league": "TR1",
    "code": "3397017",
-   "created": "2026-12-20T01:41:15+03:00",
-   "oddsAt": "2026-12-19T19:28:42+03:00",
+   "created": "2026-12-20T14:34:00+03:00",
+   "oddsAt": "2026-12-20T14:16:30+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
     "Lig": [
@@ -105,9 +105,9 @@
     0.145
    ],
    "odds": [
-    1.27,
-    4.24,
-    5.65
+    1.29,
+    4.17,
+    5.46
    ],
    "fav": 0,
    "fail": 0.432263,
@@ -123,26 +123,28 @@
     0.253698
    ],
    "drawGap": 0.063999,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
-     "name": "HALİL UMUT MELER",
-     "fouls": {
-      "n": 6,
-      "mean": 29.33
-     }
+     "name": "",
+     "fouls": null
     },
     "sides": [
      {
-      "missing": [],
-      "key": 0,
+      "missing": [
+       "Mohamed Salah",
+       "Fabinho",
+       "Okay Yokuşlu"
+      ],
+      "key": 2,
       "pos": 2,
       "pts": 34
      },
      {
-      "missing": [],
+      "missing": [
+       "Show",
+       "Dan Agyei"
+      ],
       "key": 0,
       "pos": 7,
       "pts": 27
@@ -370,8 +372,8 @@
    ],
    "league": "ENG1",
    "code": "3397016",
-   "created": "2026-12-20T01:41:15+03:00",
-   "oddsAt": "2026-12-19T19:28:42+03:00",
+   "created": "2026-12-20T14:34:00+03:00",
+   "oddsAt": "2026-12-20T14:16:30+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
     "Lig": [
@@ -458,9 +460,9 @@
     0.022
    ],
    "odds": [
-    1.79,
-    3.35,
-    2.91
+    1.81,
+    3.32,
+    2.88
    ],
    "fav": 0,
    "fail": 0.644468,
@@ -476,9 +478,7 @@
     0.47068
    ],
    "drawGap": 0.022508,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "J Brooks",
@@ -493,8 +493,11 @@
     },
     "sides": [
      {
-      "missing": [],
-      "key": 0,
+      "missing": [
+       "Reece James",
+       "Jamie Gittens"
+      ],
+      "key": 1,
       "pos": 8,
       "pts": 23,
       "n": 38,
@@ -515,11 +518,13 @@
         "starts": 24
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 2
      },
      {
-      "missing": [],
-      "key": 0,
+      "missing": [
+       "Amadou Onana"
+      ],
+      "key": 1,
       "pos": 9,
       "pts": 22,
       "n": 38,
@@ -540,7 +545,7 @@
         "starts": 21
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 2
      }
     ],
     "external": null,
@@ -765,8 +770,8 @@
    ],
    "league": "ESP1",
    "code": "3392288",
-   "created": "2026-12-20T01:41:15+03:00",
-   "oddsAt": "2026-12-19T19:28:42+03:00",
+   "created": "2026-12-20T14:34:00+03:00",
+   "oddsAt": "2026-12-20T14:16:30+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
     "Lig": [
@@ -854,8 +859,8 @@
    ],
    "odds": [
     1.68,
-    3.31,
-    3.28
+    3.3,
+    3.3
    ],
    "fav": 0,
    "fail": 0.555431,
@@ -871,9 +876,7 @@
     0.399553
    ],
    "drawGap": 0.007598,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
@@ -881,14 +884,22 @@
     },
     "sides": [
      {
-      "missing": [],
+      "missing": [
+       "Gorka Guruzeta",
+       "Unai Egiluz"
+      ],
       "key": 0,
       "pos": 7,
       "pts": 24
      },
      {
-      "missing": [],
-      "key": 0,
+      "missing": [
+       "Antony",
+       "Valentín Gómez",
+       "Dani Ceballos",
+       "Giovani Lo Celso"
+      ],
+      "key": 2,
       "pos": 4,
       "pts": 31
      }
@@ -1115,8 +1126,8 @@
    ],
    "league": "POR1",
    "code": "3392028",
-   "created": "2026-12-20T01:41:15+03:00",
-   "oddsAt": "2026-12-19T19:28:42+03:00",
+   "created": "2026-12-20T14:34:00+03:00",
+   "oddsAt": "2026-12-20T14:16:30+03:00",
    "baseAt": "2026-12-19T19:39:08+03:00",
    "models": {
     "Lig": [
@@ -1221,9 +1232,7 @@
     0.656374
    ],
    "drawGap": 0.045257,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
