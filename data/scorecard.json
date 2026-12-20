@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:49:16+03:00",
+ "generated_at": "2026-12-21T01:51:03+03:00",
  "overall": {
   "n": 139,
   "hit_rate": 0.6331,
@@ -24,7 +24,7 @@
   "hit_rate": null,
   "hit_ci": null,
   "avg_p": null,
-  "brier_1x2": 0.612,
+  "brier_1x2": 0.6105,
   "staked": 0,
   "profit": 0,
   "roi": null,
