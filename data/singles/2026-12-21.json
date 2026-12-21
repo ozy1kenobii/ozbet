@@ -1324,6 +1324,82 @@
      "t": "2026-12-21T16:28:47+03:00"
     }
    }
+  },
+  {
+   "id": "20261221-famalicao-porto",
+   "key": [
+    "2026-12-21",
+    "POR1",
+    "famalicao",
+    "porto"
+   ],
+   "code": "3392028",
+   "kickoff": "2026-12-21T23:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.0863,
+    "X": 0.1618,
+    "2": 0.752
+   },
+   "odds": {
+    "1": 7.65,
+    "X": 4.76,
+    "2": 1.17
+   },
+   "market": {
+    "1": 0.0795,
+    "X": 0.1513,
+    "2": 0.7692
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.12016,
+   "break_even": 0.854701,
+   "comparison": {
+    "BFE": {
+     "1": 0.1219,
+     "X": 0.1932,
+     "2": 0.6849
+    },
+    "B365": {
+     "1": 0.1329,
+     "X": 0.2083,
+     "2": 0.6589
+    },
+    "BW": {
+     "1": 0.1342,
+     "X": 0.2097,
+     "2": 0.6562
+    }
+   },
+   "reference": {
+    "1": 0.1219,
+    "X": 0.1932,
+    "2": 0.6849
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-21T23:06:32+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-21T22:55:11+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-21T23:05:10+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-21T22:55:11+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2026-12-21T22:55:14+03:00"
+    }
+   }
   }
  ]
 }
