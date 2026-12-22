@@ -208,6 +208,162 @@
      "t": "2026-12-22T02:49:13+03:00"
     }
    }
+  },
+  {
+   "id": "20261222-braga-a-viseu",
+   "key": [
+    "2026-12-22",
+    "POR1",
+    "braga",
+    "a-viseu"
+   ],
+   "code": "3392023",
+   "kickoff": "2026-12-22T21:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7199,
+    "X": 0.1728,
+    "2": 0.1073
+   },
+   "odds": {
+    "1": 1.24,
+    "X": 4.27,
+    "2": 6.14
+   },
+   "market": {
+    "1": 0.7199,
+    "X": 0.1728,
+    "2": 0.1073
+   },
+   "basis": "piyasa",
+   "confidence": "yüksek",
+   "ev": -0.107324,
+   "break_even": 0.806452,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-22T16:07:58+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-22T15:56:52+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-22T16:06:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-22T15:56:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261222-basaksehir-bursaspor",
+   "key": [
+    "2026-12-22",
+    "türkiye kupası",
+    "basaksehir",
+    "bursaspor"
+   ],
+   "code": "3452267",
+   "kickoff": "2026-12-22T18:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5703,
+    "X": 0.2262,
+    "2": 0.2035
+   },
+   "odds": {
+    "1": 1.45,
+    "X": 3.43,
+    "2": 3.76
+   },
+   "market": {
+    "1": 0.5921,
+    "X": 0.2158,
+    "2": 0.1921
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.173065,
+   "break_even": 0.689655,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-22T16:07:58+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-22T15:56:52+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-22T16:06:34+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-22T15:56:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261222-inter-lazio",
+   "key": [
+    "2026-12-22",
+    "i̇talya süper kupası",
+    "inter",
+    "lazio"
+   ],
+   "code": "3400700",
+   "kickoff": "2026-12-22T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5554,
+    "X": 0.2221,
+    "2": 0.2225
+   },
+   "odds": {
+    "1": 1.58,
+    "X": 3.48,
+    "2": 3.59
+   },
+   "market": {
+    "1": 0.556,
+    "X": 0.2262,
+    "2": 0.2178
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.122468,
+   "break_even": 0.632911,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-22T16:07:58+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-22T15:56:52+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-22T16:06:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-22T15:56:52+03:00"
+    }
+   }
   }
  ]
 }
