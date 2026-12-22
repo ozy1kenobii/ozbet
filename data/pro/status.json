@@ -408,10 +408,11 @@
   -0.03709
  ],
  "version": "12.0",
- "created": "2026-12-22T01:52:37+03:00",
+ "created": "2026-12-22T03:20:13+03:00",
  "days": {
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "health": [
   {
@@ -539,8 +540,151 @@
  "excluded": 430,
  "locked": 0,
  "forward": {
-  "n": 0,
-  "unscored": 39
+  "n": 33,
+  "unscored": 6,
+  "Piyasa": {
+   "n": 33,
+   "hit": 15,
+   "brier": 0.598457,
+   "loss": 1.005238,
+   "draw": 0.24372,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -8.44,
+   "delta": 0.0
+  },
+  "Lig": {
+   "n": 33,
+   "hit": 12,
+   "brier": 0.655338,
+   "loss": 1.080968,
+   "draw": 0.2599,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -13.21,
+   "delta": 0.056881
+  },
+  "Elo": {
+   "n": 33,
+   "hit": 16,
+   "brier": 0.608234,
+   "loss": 1.01556,
+   "draw": 0.2529,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -4.77,
+   "delta": 0.009777
+  },
+  "Bayes": {
+   "n": 33,
+   "hit": 19,
+   "brier": 0.601087,
+   "loss": 1.003604,
+   "draw": 0.23882,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": 2.75,
+   "delta": 0.00263
+  },
+  "Ev / deplasman": {
+   "n": 33,
+   "hit": 15,
+   "brier": 0.625722,
+   "loss": 1.044299,
+   "draw": 0.23591,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -6.86,
+   "delta": 0.027265
+  },
+  "İki değişkenli": {
+   "n": 33,
+   "hit": 19,
+   "brier": 0.599509,
+   "loss": 0.999642,
+   "draw": 0.25104,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": 2.75,
+   "delta": 0.001052
+  },
+  "Dixon-Coles": {
+   "n": 33,
+   "hit": 19,
+   "brier": 0.599932,
+   "loss": 1.000284,
+   "draw": 0.25496,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": 2.75,
+   "delta": 0.001475
+  },
+  "Rakip gücü": {
+   "n": 33,
+   "hit": 18,
+   "brier": 0.593979,
+   "loss": 0.984488,
+   "draw": 0.22317,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": 1.07,
+   "delta": -0.004478
+  },
+  "Beraberlik": {
+   "n": 33,
+   "hit": 19,
+   "brier": 0.599152,
+   "loss": 0.998014,
+   "draw": 0.24457,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": 2.75,
+   "delta": 0.000695
+  },
+  "Lojistik": {
+   "n": 33,
+   "hit": 16,
+   "brier": 0.60806,
+   "loss": 1.014296,
+   "draw": 0.25962,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -4.77,
+   "delta": 0.009604
+  },
+  "XGBoost": {
+   "n": 33,
+   "hit": 16,
+   "brier": 0.600927,
+   "loss": 1.005163,
+   "draw": 0.26161,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -4.77,
+   "delta": 0.002471
+  },
+  "CatBoost": {
+   "n": 33,
+   "hit": 17,
+   "brier": 0.596711,
+   "loss": 1.000276,
+   "draw": 0.25731,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -1.86,
+   "delta": -0.001746
+  },
+  "Birleşik": {
+   "n": 33,
+   "hit": 18,
+   "brier": 0.599283,
+   "loss": 1.001867,
+   "draw": 0.25297,
+   "actual": 0.27273,
+   "drawTop": 0,
+   "net": -0.16,
+   "delta": 0.000826
+  }
  },
  "previous": {
   "all": {

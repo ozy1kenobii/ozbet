@@ -1,19 +1,51 @@
 {
  "checks": [
   {
-   "id": "20261220-freiburg-stuttgart",
+   "id": "20261220-brighton-ipswich-town",
    "state": "candidate"
   },
   {
-   "id": "20261220-schalke-04-borussia-mgladbach",
+   "id": "20261220-nottingham-f-everton",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-dep-la-coruna-real-madrid",
    "state": "candidate"
   },
   {
    "id": "20261220-darmstadt-98-greuther-furth",
-   "state": "candidate"
+   "state": "matched"
   },
   {
    "id": "20261220-hannover-96-kaiserslautern",
+   "state": "matched"
+  },
+  {
+   "id": "20261220-us-palermo-v-entella",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-s-gijon-leganes",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-nec-nijmegen-ado-den-haag",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-santa-clara-v-guimaraes",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-standard-liege-anderlecht",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-st-truidense-kortrijk",
+   "state": "candidate"
+  },
+  {
+   "id": "20261220-u-s-gilloise-brugge",
    "state": "candidate"
   },
   {
@@ -25,35 +57,79 @@
    "state": "candidate"
   },
   {
-   "id": "20261219-augsburg-paderborn",
+   "id": "20261219-barcelona-r-sociedad",
    "state": "candidate"
   },
   {
    "id": "20261219-leverkusen-e-frankfurt",
+   "state": "matched"
+  },
+  {
+   "id": "20261219-bristol-city-cardiff-city",
    "state": "candidate"
   },
   {
-   "id": "20261219-mainz-koln",
+   "id": "20261219-swansea-city-preston",
    "state": "candidate"
   },
   {
-   "id": "20261219-rb-leipzig-borussia-dortmund",
+   "id": "20261219-derby-lincoln-city",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-norwich-city-wolverhampton",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-southampton-blackburn-r",
    "state": "candidate"
   },
   {
    "id": "20261219-karlsruhe-d-dresden",
-   "state": "candidate"
+   "state": "matched"
   },
   {
    "id": "20261219-wolfsburg-a-bielefeld",
+   "state": "matched"
+  },
+  {
+   "id": "20261219-carrarese-c-1908-avellino-1912",
    "state": "candidate"
   },
   {
-   "id": "20261219-bochum-magdeburg",
+   "id": "20261219-juve-stabia-mantova-1911",
    "state": "candidate"
   },
   {
-   "id": "20261218-bayern-munih-werder-bremen",
+   "id": "20261219-lr-vicenza-v-sudtirol",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-ce-sabadell-las-palmas",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-ad-ceuta-eibar",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-r-sociedad--b-cordoba",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-almeria-real-valladolid",
+   "state": "candidate"
+  },
+  {
+   "id": "20261219-f-sittard-s-rotterdam",
+   "state": "candidate"
+  },
+  {
+   "id": "20261218-amedspor-goztepe",
+   "state": "candidate"
+  },
+  {
+   "id": "20261218-e-cottbus-holstein-kiel",
    "state": "candidate"
   },
   {
@@ -599,12 +675,35 @@
  ],
  "counts": {
   "excluded": 6,
-  "missing": 250,
-  "candidate": 148,
+  "missing": 161,
+  "candidate": 162,
+  "matched": 5,
   "time": 1
  },
  "forward": {
-  "n": 0
+  "n": 59,
+  "market": {
+   "hits": 27,
+   "brier": 0.620173,
+   "logloss": 1.030806
+  },
+  "old": {
+   "hits": 27,
+   "brier": 0.619737,
+   "logloss": 1.029063
+  },
+  "lab": {
+   "hits": 28,
+   "brier": 0.632551,
+   "logloss": 1.047338
+  },
+  "blend": {
+   "hits": 27,
+   "brier": 0.620141,
+   "logloss": 1.030298
+  },
+  "days": 3,
+  "interval": null
  },
  "live": true,
  "historical": {
@@ -762,7 +861,8 @@
  ],
  "days": {
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "research": {
   "version": "context-v1",
@@ -1145,7 +1245,19 @@
    }
   },
   "forward": {
-   "n": 0
+   "n": 59,
+   "days": 3,
+   "interval": null,
+   "base": {
+    "hits": 27,
+    "brier": 0.620141,
+    "logloss": 1.030298
+   },
+   "test": {
+    "hits": 29,
+    "brier": 0.618696,
+    "logloss": 1.027476
+   }
   },
   "coverage": {
    "rest": 357,

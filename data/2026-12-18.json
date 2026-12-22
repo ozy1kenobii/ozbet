@@ -4596,8 +4596,17 @@
    "away": {
     "name": "Fenerbahçe"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -4633,6 +4642,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-18T19:39:05+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-22T02:49:12+03:00"
     }
    },
    "odds": {
@@ -9105,8 +9118,17 @@
    "away": {
     "name": "Lazio"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     6
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -9138,6 +9160,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-18T19:38:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-22T02:49:12+03:00"
     }
    },
    "odds": {
@@ -11657,8 +11683,17 @@
    "away": {
     "name": "Inter"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     5
+    ],
+    "ht": [
+     0,
+     3
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -11686,6 +11721,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-18T19:38:39+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-22T02:49:12+03:00"
     }
    },
    "odds": {
@@ -13906,8 +13945,17 @@
    "away": {
     "name": "Werder Bremen"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -13935,6 +13983,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-18T19:38:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-22T02:49:12+03:00"
     }
    },
    "odds": {
@@ -22653,8 +22705,17 @@
    "away": {
     "name": "Osnabrück"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -22678,6 +22739,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-18T19:39:05+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-22T02:49:12+03:00"
     }
    },
    "odds": {
@@ -26988,8 +27053,17 @@
    "away": {
     "name": "Willem II"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -27017,6 +27091,10 @@
     "predictions": {
      "source": "sportytrader",
      "t": "2026-12-18T19:38:39+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-22T02:49:12+03:00"
     }
    },
    "odds": {
@@ -31527,8 +31605,17 @@
    "away": {
     "name": "Raith Rovers"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -226302,8 +226389,17 @@
    "away": {
     "name": "Stevenage"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
