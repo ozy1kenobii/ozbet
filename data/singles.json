@@ -1,87 +1,87 @@
 {
  "schema": 1,
- "from": "2026-11-22",
- "to": "2026-12-21",
+ "from": "2026-11-23",
+ "to": "2026-12-22",
  "files": 30,
  "excluded": {
-  "live": 61,
-  "invalid": 22
+  "invalid": 26,
+  "live": 59
  },
  "archive": {
-  "n": 786,
-  "settled": 479,
-  "missing": 302,
+  "n": 735,
+  "settled": 441,
+  "missing": 289,
   "void": 0,
   "conflict": 5,
-  "hits": 231,
-  "net": -108.27,
-  "roi": -0.226033,
-  "days": 24,
+  "hits": 208,
+  "net": -104.21,
+  "roi": -0.236304,
+  "days": 23,
   "interval": [
-   -0.30818,
-   -0.13805
+   -0.32154,
+   -0.14537
   ],
-  "paired": 479,
-  "same_favorite": 474,
+  "paired": 441,
+  "same_favorite": 437,
   "metrics": {
    "forecast": [
-    0.609407,
-    1.016193
+    0.619084,
+    1.02958
    ],
    "market": [
-    0.609541,
-    1.016315
+    0.619392,
+    1.030008
    ]
   },
   "bands": [
    {
     "low": 30,
-    "n": 63,
-    "expected": 0.37892,
-    "hits": 21,
-    "roi": -0.26492
+    "n": 61,
+    "expected": 0.3792,
+    "hits": 20,
+    "roi": -0.27787
    },
    {
     "low": 40,
-    "n": 164,
-    "expected": 0.4482,
-    "hits": 62,
-    "roi": -0.27591
+    "n": 153,
+    "expected": 0.44918,
+    "hits": 59,
+    "roi": -0.26124
    },
    {
     "low": 50,
-    "n": 116,
-    "expected": 0.54302,
-    "hits": 59,
-    "roi": -0.18345
+    "n": 106,
+    "expected": 0.54259,
+    "hits": 52,
+    "roi": -0.21104
    },
    {
     "low": 60,
-    "n": 74,
-    "expected": 0.6459,
-    "hits": 44,
-    "roi": -0.19216
+    "n": 67,
+    "expected": 0.64647,
+    "hits": 39,
+    "roi": -0.21104
    },
    {
     "low": 70,
-    "n": 35,
-    "expected": 0.74502,
-    "hits": 24,
-    "roi": -0.19086
+    "n": 31,
+    "expected": 0.74495,
+    "hits": 21,
+    "roi": -0.20129
    },
    {
     "low": 80,
-    "n": 27,
-    "expected": 0.83883,
-    "hits": 21,
-    "roi": -0.1537
+    "n": 23,
+    "expected": 0.8376,
+    "hits": 17,
+    "roi": -0.19739
    }
   ]
  },
  "locked": {
-  "n": 68,
+  "n": 71,
   "settled": 41,
-  "missing": 27,
+  "missing": 30,
   "void": 0,
   "conflict": 0,
   "hits": 20,
