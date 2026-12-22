@@ -675,7 +675,7 @@
  ],
  "counts": {
   "excluded": 6,
-  "missing": 161,
+  "missing": 151,
   "candidate": 162,
   "matched": 5,
   "time": 1
@@ -736,13 +736,13 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "health": [
   {
    "file": "xg.csv",
    "source": "XG Mind",
-   "n": 14788,
-   "last": "2026-11-20"
+   "n": 14903,
+   "last": "2026-11-22"
   },
   {
    "file": "ucl.json",
@@ -860,7 +860,6 @@
   }
  ],
  "days": {
-  "2026-12-22": 0,
   "2026-12-23": 0,
   "2026-12-24": 0
  },
@@ -1213,34 +1212,36 @@
    }
   },
   "sample": 357,
-  "training": 317,
+  "training": 376,
   "models": {
    "rest": {
-    "n": 317,
-    "coef": 0.0600352,
+    "n": 374,
+    "coef": 0.0534848,
     "leagues": {}
    },
    "travel": {
-    "n": 317,
-    "coef": -0.0279099,
+    "n": 376,
+    "coef": -0.0475134,
     "leagues": {}
    },
    "squad": null,
    "move": {
-    "n": 293,
-    "coef": -0.1379072,
+    "n": 327,
+    "coef": -0.1206037,
     "leagues": {}
    },
    "ref": {
-    "n": 300,
-    "coef": 0.2891874,
+    "n": 357,
+    "coef": 0.3210171,
     "leagues": {}
    },
    "calibration": {
-    "n": 317,
-    "coef": -0.1906602,
+    "n": 376,
+    "coef": -0.2007406,
     "leagues": {
-     "ENG2": -0.2024318
+     "ENG2": -0.1806639,
+     "ESP1": 0.038397,
+     "ITA2": 0.0964831
     }
    }
   },
