@@ -312,6 +312,110 @@
      "t": "2026-12-23T01:22:38+03:00"
     }
    }
+  },
+  {
+   "id": "20261223-machida-zelvia-kashiwa",
+   "key": [
+    "2026-12-23",
+    "japonya i̇mparatorluk kupası",
+    "machida-zelvia",
+    "kashiwa"
+   ],
+   "code": "3466183",
+   "kickoff": "2026-12-23T12:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.403,
+    "X": 0.273,
+    "2": 0.324
+   },
+   "odds": {
+    "1": 2.04,
+    "X": 2.84,
+    "2": 2.46
+   },
+   "market": {
+    "1": 0.403,
+    "X": 0.273,
+    "2": 0.324
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.17788,
+   "break_even": 0.490196,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-23T03:09:37+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-23T02:58:52+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-23T03:07:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-23T02:58:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261223-yokohama-yokohama-m",
+   "key": [
+    "2026-12-23",
+    "japonya i̇mparatorluk kupası",
+    "yokohama",
+    "yokohama-m"
+   ],
+   "code": "3466178",
+   "kickoff": "2026-12-23T13:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3064,
+    "X": 0.2641,
+    "2": 0.4296
+   },
+   "odds": {
+    "1": 2.58,
+    "X": 2.92,
+    "2": 1.93
+   },
+   "market": {
+    "1": 0.3064,
+    "X": 0.2641,
+    "2": 0.4296
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.170872,
+   "break_even": 0.518135,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-23T03:09:37+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-23T02:58:52+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-23T03:07:35+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-23T02:58:52+03:00"
+    }
+   }
   }
  ]
 }
