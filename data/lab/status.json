@@ -675,7 +675,7 @@
  ],
  "counts": {
   "excluded": 6,
-  "missing": 151,
+  "missing": 153,
   "candidate": 162,
   "matched": 5,
   "time": 1
@@ -736,7 +736,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "health": [
   {
    "file": "xg.csv",
@@ -860,7 +860,6 @@
   }
  ],
  "days": {
-  "2026-12-23": 0,
   "2026-12-24": 0,
   "2026-12-25": 0
  },
