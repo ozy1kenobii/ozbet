@@ -639,44 +639,12 @@
   {
    "id": "20261125-sporting-cp-manchester-united",
    "state": "candidate"
-  },
-  {
-   "id": "20261124-bodo-glimt-lask",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-galatasaray-aston-villa",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-arsenal-borussia-dortmund",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-como-1907-aek",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-feyenoord-porto",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-rb-leipzig-rc-lens",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-manchester-city-napoli",
-   "state": "candidate"
-  },
-  {
-   "id": "20261124-s-bratislava-betis",
-   "state": "candidate"
   }
  ],
  "counts": {
   "excluded": 6,
-  "missing": 153,
-  "candidate": 162,
+  "missing": 152,
+  "candidate": 154,
   "matched": 5,
   "time": 1
  },
@@ -736,13 +704,13 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "health": [
   {
    "file": "xg.csv",
    "source": "XG Mind",
-   "n": 14911,
-   "last": "2026-11-23"
+   "n": 14928,
+   "last": "2026-11-24"
   },
   {
    "file": "ucl.json",
@@ -860,7 +828,6 @@
   }
  ],
  "days": {
-  "2026-12-24": 0,
   "2026-12-25": 0,
   "2026-12-26": 20
  },
