@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "rows": [
+  {
+   "id": "20261224-goztepe-corum",
+   "key": [
+    "2026-12-24",
+    "türkiye kupası",
+    "goztepe",
+    "corum"
+   ],
+   "code": "3484268",
+   "kickoff": "2026-12-24T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7021,
+    "X": 0.1783,
+    "2": 0.1195
+   },
+   "odds": {
+    "1": 1.22,
+    "X": 4.02,
+    "2": 5.53
+   },
+   "market": {
+    "1": 0.7142,
+    "X": 0.1734,
+    "2": 0.1124
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.143438,
+   "break_even": 0.819672,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-24T15:57:16+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-24T15:46:03+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-24T15:55:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-24T15:46:03+03:00"
+    }
+   }
+  }
+ ]
+}

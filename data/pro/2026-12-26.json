@@ -1,5 +1,7015 @@
 {
  "version": "12.0",
  "day": "2026-12-26",
- "rows": {}
+ "rows": {
+  "20261226-aston-villa-leeds": {
+   "id": "20261226-aston-villa-leeds",
+   "identity": [
+    "2026-12-26",
+    "ENG1",
+    "aston-villa",
+    "leeds"
+   ],
+   "kickoff": "2026-12-26T15:30:00+03:00",
+   "names": [
+    "Aston Villa",
+    "Leeds Utd"
+   ],
+   "league": "ENG1",
+   "code": "3407303",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.431507,
+     0.273973,
+     0.294521
+    ],
+    "Elo": [
+     0.464959,
+     0.266623,
+     0.268418
+    ],
+    "Bayes": [
+     0.38379,
+     0.259488,
+     0.356722
+    ],
+    "Ev / deplasman": [
+     0.518478,
+     0.239023,
+     0.242498
+    ],
+    "İki değişkenli": [
+     0.377016,
+     0.274168,
+     0.348817
+    ],
+    "Dixon-Coles": [
+     0.374548,
+     0.277972,
+     0.34748
+    ],
+    "Rakip gücü": [
+     0.352367,
+     0.259362,
+     0.388271
+    ],
+    "Beraberlik": [
+     0.36482,
+     0.29609,
+     0.33909
+    ],
+    "Lojistik": [
+     0.487614,
+     0.27496,
+     0.237426
+    ],
+    "XGBoost": [
+     0.441473,
+     0.255196,
+     0.303331
+    ],
+    "CatBoost": [
+     0.454874,
+     0.284404,
+     0.260722
+    ],
+    "Birleşik": [
+     0.426276,
+     0.272447,
+     0.301277
+    ]
+   },
+   "market": [
+    0.447892,
+    0.26507,
+    0.287038
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    0.075,
+    0.164
+   ],
+   "odds": [
+    1.92,
+    3.04,
+    2.84
+   ],
+   "fav": 0,
+   "fail": 0.573724,
+   "spread": 0.16611,
+   "lo": [
+    0.352367,
+    0.239023,
+    0.237426
+   ],
+   "hi": [
+    0.518478,
+    0.29609,
+    0.388271
+   ],
+   "drawGap": 0.007377,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 7,
+      "pts": 25,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "ollie watkins",
+        "goals": 16,
+        "starts": 33
+       },
+       {
+        "name": "morgan rogers",
+        "goals": 10,
+        "starts": 37
+       },
+       {
+        "name": "emiliano buendia",
+        "goals": 6,
+        "starts": 21
+       }
+      ],
+      "missingGoals": 0
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 5,
+      "pts": 27,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "dominic calvert-lewin",
+        "goals": 14,
+        "starts": 30
+       },
+       {
+        "name": "noah okafor",
+        "goals": 8,
+        "starts": 19
+       },
+       {
+        "name": "lukas nmecha",
+        "goals": 6,
+        "starts": 10
+       }
+      ],
+      "missingGoals": 0
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.474,
+    1.271
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.407958,
+      0.27679,
+      0.315253
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.64943,
+      0.223276,
+      0.127293
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.180797,
+      0.255328,
+      0.563875
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.344307,
+      0.376893,
+      0.2788
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.195568,
+      0.298618,
+      0.505814
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.591831,
+      0.266262,
+      0.141907
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.33095,
+      0.293971,
+      0.375079
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.467062,
+      0.282225,
+      0.250712
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.394575,
+      0.296613,
+      0.308812
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.240556,
+      0.478732,
+      0.280712
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.334243,
+      0.469394,
+      0.196363
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.773378,
+      0.198473,
+      0.028149
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.432099,
+      0.258829,
+      0.309072
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.34132,
+      0.275305,
+      0.383375
+     ]
+    }
+   ]
+  },
+  "20261226-everton-sunderland": {
+   "id": "20261226-everton-sunderland",
+   "identity": [
+    "2026-12-26",
+    "ENG1",
+    "everton",
+    "sunderland"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Everton",
+    "Sunderland"
+   ],
+   "league": "ENG1",
+   "code": "3407302",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.431507,
+     0.273973,
+     0.294521
+    ],
+    "Elo": [
+     0.423059,
+     0.271361,
+     0.30558
+    ],
+    "Bayes": [
+     0.462835,
+     0.252079,
+     0.285086
+    ],
+    "Ev / deplasman": [
+     0.534823,
+     0.212637,
+     0.252539
+    ],
+    "İki değişkenli": [
+     0.459639,
+     0.265748,
+     0.274613
+    ],
+    "Dixon-Coles": [
+     0.453859,
+     0.270031,
+     0.27611
+    ],
+    "Rakip gücü": [
+     0.382873,
+     0.259104,
+     0.358023
+    ],
+    "Beraberlik": [
+     0.445169,
+     0.280626,
+     0.274205
+    ],
+    "Lojistik": [
+     0.4556,
+     0.281553,
+     0.262847
+    ],
+    "XGBoost": [
+     0.44673,
+     0.270205,
+     0.283066
+    ],
+    "CatBoost": [
+     0.414541,
+     0.27994,
+     0.305519
+    ],
+    "Birleşik": [
+     0.443737,
+     0.271472,
+     0.28479
+    ]
+   },
+   "market": [
+    0.536086,
+    0.263457,
+    0.200458
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    -0.175,
+    -0.029
+   ],
+   "odds": [
+    1.63,
+    3.05,
+    3.83
+   ],
+   "fav": 0,
+   "fail": 0.556263,
+   "spread": 0.15195,
+   "lo": [
+    0.382873,
+    0.212637,
+    0.252539
+   ],
+   "hi": [
+    0.534823,
+    0.281553,
+    0.358023
+   ],
+   "drawGap": 0.008015,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 14,
+      "pts": 18,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "beto",
+        "goals": 9,
+        "starts": 17
+       },
+       {
+        "name": "kiernan dewsbury-hall",
+        "goals": 8,
+        "starts": 30
+       },
+       {
+        "name": "thierno barry",
+        "goals": 8,
+        "starts": 21
+       }
+      ],
+      "missingGoals": 0
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 16,
+      "pts": 14,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "brian brobbey",
+        "goals": 7,
+        "starts": 22
+       },
+       {
+        "name": "wilson isidor",
+        "goals": 6,
+        "starts": 11
+       },
+       {
+        "name": "enzo le fee",
+        "goals": 5,
+        "starts": 33
+       }
+      ],
+      "missingGoals": 0
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.536,
+    1.138
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.453883,
+      0.275231,
+      0.270887
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.692479,
+      0.205607,
+      0.101913
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.20662,
+      0.269943,
+      0.523437
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.37503,
+      0.379389,
+      0.245581
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.226184,
+      0.31733,
+      0.456486
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.627178,
+      0.253414,
+      0.119408
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.372611,
+      0.299088,
+      0.328302
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.509951,
+      0.2761,
+      0.213949
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.436688,
+      0.296007,
+      0.267304
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.26075,
+      0.488259,
+      0.250991
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.356741,
+      0.46976,
+      0.173499
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.795902,
+      0.181314,
+      0.022784
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.481771,
+      0.255407,
+      0.262822
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.386798,
+      0.279645,
+      0.333557
+     ]
+    }
+   ]
+  },
+  "20261226-fulham-brighton": {
+   "id": "20261226-fulham-brighton",
+   "identity": [
+    "2026-12-26",
+    "ENG1",
+    "fulham",
+    "brighton"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Fulham",
+    "Brighton"
+   ],
+   "league": "ENG1",
+   "code": "3407305",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.431507,
+     0.273973,
+     0.294521
+    ],
+    "Elo": [
+     0.334584,
+     0.273349,
+     0.392067
+    ],
+    "Bayes": [
+     0.23639,
+     0.284289,
+     0.47932
+    ],
+    "Ev / deplasman": [
+     0.470402,
+     0.269212,
+     0.260386
+    ],
+    "İki değişkenli": [
+     0.220237,
+     0.304595,
+     0.475168
+    ],
+    "Dixon-Coles": [
+     0.226803,
+     0.303464,
+     0.469733
+    ],
+    "Rakip gücü": [
+     0.223249,
+     0.279963,
+     0.496788
+    ],
+    "Beraberlik": [
+     0.237473,
+     0.28101,
+     0.481516
+    ],
+    "Lojistik": [
+     0.291982,
+     0.286653,
+     0.421365
+    ],
+    "XGBoost": [
+     0.295974,
+     0.270511,
+     0.433515
+    ],
+    "CatBoost": [
+     0.298837,
+     0.280165,
+     0.420998
+    ],
+    "Birleşik": [
+     0.274369,
+     0.284128,
+     0.441503
+    ]
+   },
+   "market": [
+    0.230734,
+    0.249738,
+    0.519527
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    -0.052,
+    -0.073
+   ],
+   "odds": [
+    3.42,
+    3.2,
+    1.68
+   ],
+   "fav": 2,
+   "fail": 0.558497,
+   "spread": 0.25016,
+   "lo": [
+    0.220237,
+    0.269212,
+    0.260386
+   ],
+   "hi": [
+    0.470402,
+    0.304595,
+    0.496788
+   ],
+   "drawGap": 0.03439,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 17,
+      "pts": 13,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "harry wilson",
+        "goals": 10,
+        "starts": 32
+       },
+       {
+        "name": "raul jimenez",
+        "goals": 9,
+        "starts": 27
+       },
+       {
+        "name": "alex iwobi",
+        "goals": 4,
+        "starts": 29
+       }
+      ],
+      "missingGoals": 0
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 3,
+      "pts": 30,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "danny welbeck",
+        "goals": 13,
+        "starts": 26
+       },
+       {
+        "name": "diego gomez",
+        "goals": 5,
+        "starts": 26
+       },
+       {
+        "name": "jack hinshelwood",
+        "goals": 4,
+        "starts": 20
+       }
+      ],
+      "missingGoals": 0
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    0.982,
+    1.299
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.271798,
+      0.299891,
+      0.428312
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.091185,
+      0.211358,
+      0.697458
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.553017,
+      0.273368,
+      0.173616
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.23769,
+      0.415351,
+      0.34696
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.125205,
+      0.289646,
+      0.585149
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.436321,
+      0.346484,
+      0.217195
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.217133,
+      0.304473,
+      0.478393
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.322819,
+      0.324513,
+      0.352668
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.266145,
+      0.323207,
+      0.410648
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.164644,
+      0.512493,
+      0.322863
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.234303,
+      0.528486,
+      0.237212
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.017736,
+      0.165437,
+      0.816827
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.285371,
+      0.281772,
+      0.432857
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.220495,
+      0.282108,
+      0.497397
+     ]
+    }
+   ]
+  },
+  "20261226-tottenham-bournemouth": {
+   "id": "20261226-tottenham-bournemouth",
+   "identity": [
+    "2026-12-26",
+    "ENG1",
+    "tottenham",
+    "bournemouth"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Tottenham",
+    "Bournemouth"
+   ],
+   "league": "ENG1",
+   "code": "3407306",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.431507,
+     0.273973,
+     0.294521
+    ],
+    "Elo": [
+     0.330013,
+     0.273129,
+     0.396858
+    ],
+    "Bayes": [
+     0.363574,
+     0.294306,
+     0.34212
+    ],
+    "Ev / deplasman": [
+     0.439885,
+     0.254064,
+     0.306051
+    ],
+    "İki değişkenli": [
+     0.353285,
+     0.315953,
+     0.330763
+    ],
+    "Dixon-Coles": [
+     0.35349,
+     0.314473,
+     0.332037
+    ],
+    "Rakip gücü": [
+     0.386253,
+     0.293281,
+     0.320465
+    ],
+    "Beraberlik": [
+     0.352259,
+     0.316267,
+     0.331474
+    ],
+    "Lojistik": [
+     0.350529,
+     0.292051,
+     0.35742
+    ],
+    "XGBoost": [
+     0.369211,
+     0.261045,
+     0.369743
+    ],
+    "CatBoost": [
+     0.34232,
+     0.278467,
+     0.379213
+    ],
+    "Birleşik": [
+     0.354335,
+     0.28989,
+     0.355775
+    ]
+   },
+   "market": [
+    0.432734,
+    0.258988,
+    0.308278
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    -0.025,
+    -0.052
+   ],
+   "odds": [
+    1.98,
+    3.1,
+    2.67
+   ],
+   "fav": 0,
+   "fail": 0.645665,
+   "spread": 0.10987,
+   "lo": [
+    0.330013,
+    0.254064,
+    0.306051
+   ],
+   "hi": [
+    0.439885,
+    0.316267,
+    0.396858
+   ],
+   "drawGap": 0.030902,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 12,
+      "pts": 20,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "richarlison",
+        "goals": 11,
+        "starts": 20
+       },
+       {
+        "name": "joao palhinha",
+        "goals": 5,
+        "starts": 23
+       },
+       {
+        "name": "micky van de ven",
+        "goals": 4,
+        "starts": 35
+       }
+      ],
+      "missingGoals": 0
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 11,
+      "pts": 23,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "eli junior kroupi",
+        "goals": 13,
+        "starts": 21
+       },
+       {
+        "name": "antoine semenyo",
+        "goals": 10,
+        "starts": 20
+       },
+       {
+        "name": "marcus tavernier",
+        "goals": 7,
+        "starts": 31
+       }
+      ],
+      "missingGoals": 0
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.318,
+    1.08
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.410242,
+      0.294757,
+      0.295001
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.673552,
+      0.220439,
+      0.106009
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.168234,
+      0.264542,
+      0.567223
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.337635,
+      0.405402,
+      0.256963
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.20347,
+      0.32939,
+      0.46714
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.575995,
+      0.287937,
+      0.136068
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.335661,
+      0.315617,
+      0.348721
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.463213,
+      0.300874,
+      0.235914
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.394756,
+      0.316922,
+      0.288322
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.232353,
+      0.514151,
+      0.253496
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.319015,
+      0.502422,
+      0.178563
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.800798,
+      0.178049,
+      0.021153
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.435522,
+      0.274559,
+      0.289919
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.348141,
+      0.294744,
+      0.357115
+     ]
+    }
+   ]
+  },
+  "20261226-hull-liverpool": {
+   "id": "20261226-hull-liverpool",
+   "identity": [
+    "2026-12-26",
+    "ENG1",
+    "hull",
+    "liverpool"
+   ],
+   "kickoff": "2026-12-26T20:30:00+03:00",
+   "names": [
+    "Hull City",
+    "Liverpool"
+   ],
+   "league": "ENG1",
+   "code": "3407307",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.431507,
+     0.273973,
+     0.294521
+    ],
+    "Elo": [
+     0.299002,
+     0.270708,
+     0.43029
+    ],
+    "Bayes": [
+     0.444162,
+     0.262623,
+     0.293215
+    ],
+    "Ev / deplasman": [
+     0.555019,
+     0.228196,
+     0.216785
+    ],
+    "İki değişkenli": [
+     0.439685,
+     0.278096,
+     0.282219
+    ],
+    "Dixon-Coles": [
+     0.434799,
+     0.28135,
+     0.283852
+    ],
+    "Rakip gücü": [
+     0.557163,
+     0.238413,
+     0.204425
+    ],
+    "Beraberlik": [
+     0.426522,
+     0.291909,
+     0.28157
+    ],
+    "Lojistik": [
+     0.324528,
+     0.279114,
+     0.396358
+    ],
+    "XGBoost": [
+     0.309696,
+     0.285301,
+     0.405003
+    ],
+    "CatBoost": [
+     0.322658,
+     0.281081,
+     0.396262
+    ],
+    "Birleşik": [
+     0.371927,
+     0.277643,
+     0.350429
+    ]
+   },
+   "market": [
+    0.152233,
+    0.190184,
+    0.657584
+   ],
+   "ref": null,
+   "form": [
+    15,
+    24
+   ],
+   "opponent": [
+    0.228,
+    0.008
+   ],
+   "odds": [
+    4.75,
+    3.98,
+    1.35
+   ],
+   "fav": 2,
+   "fail": 0.649571,
+   "spread": 0.25816,
+   "lo": [
+    0.299002,
+    0.228196,
+    0.204425
+   ],
+   "hi": [
+    0.557163,
+    0.291909,
+    0.43029
+   ],
+   "drawGap": 0.087459,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 9,
+      "pts": 24
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 4,
+      "pts": 29,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "hugo ekitike",
+        "goals": 11,
+        "starts": 21
+       },
+       {
+        "name": "cody gakpo",
+        "goals": 7,
+        "starts": 32
+       },
+       {
+        "name": "mohamed salah",
+        "goals": 7,
+        "starts": 23
+       }
+      ],
+      "missingGoals": 0
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.451,
+    1.142
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.431183,
+      0.282013,
+      0.286804
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.188971,
+      0.265929,
+      0.5451
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.678392,
+      0.213859,
+      0.107749
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.357168,
+      0.38742,
+      0.255412
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.21305,
+      0.317825,
+      0.469125
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.60423,
+      0.266904,
+      0.128866
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.352823,
+      0.30364,
+      0.343537
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.486883,
+      0.28536,
+      0.227757
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.415252,
+      0.303022,
+      0.281726
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.247714,
+      0.495012,
+      0.257274
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.340245,
+      0.480393,
+      0.179362
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.037158,
+      0.225924,
+      0.736918
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.457545,
+      0.26245,
+      0.280005
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.365732,
+      0.283921,
+      0.350347
+     ]
+    }
+   ]
+  },
+  "20261226-newcastle-manchester-city": {
+   "id": "20261226-newcastle-manchester-city",
+   "identity": [
+    "2026-12-26",
+    "ENG1",
+    "newcastle",
+    "manchester-city"
+   ],
+   "kickoff": "2026-12-26T23:00:00+03:00",
+   "names": [
+    "Newcastle Utd",
+    "Man. City"
+   ],
+   "league": "ENG1",
+   "code": "3407304",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.431507,
+     0.273973,
+     0.294521
+    ],
+    "Elo": [
+     0.263911,
+     0.265867,
+     0.470223
+    ],
+    "Bayes": [
+     0.290997,
+     0.243109,
+     0.465894
+    ],
+    "Ev / deplasman": [
+     0.337011,
+     0.25289,
+     0.410099
+    ],
+    "İki değişkenli": [
+     0.281529,
+     0.255273,
+     0.463198
+    ],
+    "Dixon-Coles": [
+     0.282447,
+     0.260209,
+     0.457344
+    ],
+    "Rakip gücü": [
+     0.391543,
+     0.249512,
+     0.358944
+    ],
+    "Beraberlik": [
+     0.287564,
+     0.252038,
+     0.460398
+    ],
+    "Lojistik": [
+     0.25865,
+     0.251713,
+     0.489636
+    ],
+    "XGBoost": [
+     0.255922,
+     0.231613,
+     0.512465
+    ],
+    "CatBoost": [
+     0.247598,
+     0.224143,
+     0.528259
+    ],
+    "Birleşik": [
+     0.272018,
+     0.245943,
+     0.482039
+    ]
+   },
+   "market": [
+    0.243258,
+    0.225913,
+    0.530829
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    0.152,
+    -0.064
+   ],
+   "odds": [
+    3.28,
+    3.49,
+    1.65
+   ],
+   "fav": 2,
+   "fail": 0.517961,
+   "spread": 0.16932,
+   "lo": [
+    0.247598,
+    0.224143,
+    0.358944
+   ],
+   "hi": [
+    0.391543,
+    0.265867,
+    0.528259
+   ],
+   "drawGap": 0.02003,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 8,
+      "pts": 25,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "bruno guimaraes",
+        "goals": 9,
+        "starts": 27
+       },
+       {
+        "name": "nick woltemade",
+        "goals": 8,
+        "starts": 24
+       },
+       {
+        "name": "william osula",
+        "goals": 7,
+        "starts": 8
+       }
+      ],
+      "missingGoals": 0
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 2,
+      "pts": 31,
+      "n": 38,
+      "leaders": [
+       {
+        "name": "erling haaland",
+        "goals": 27,
+        "starts": 34
+       },
+       {
+        "name": "phil foden",
+        "goals": 7,
+        "starts": 23
+       },
+       {
+        "name": "antoine semenyo",
+        "goals": 7,
+        "starts": 17
+       }
+      ],
+      "missingGoals": 0
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.391,
+    1.499
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.340207,
+      0.271329,
+      0.388464
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.145705,
+      0.230073,
+      0.624222
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.579694,
+      0.246108,
+      0.174198
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.299329,
+      0.36715,
+      0.333521
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.153354,
+      0.265028,
+      0.581617
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.537186,
+      0.281698,
+      0.181116
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.270922,
+      0.278678,
+      0.450401
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.402547,
+      0.284787,
+      0.312666
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.332553,
+      0.290233,
+      0.377214
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.211427,
+      0.459159,
+      0.329414
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.301416,
+      0.463997,
+      0.234587
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.033139,
+      0.211539,
+      0.755322
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.358364,
+      0.255753,
+      0.385883
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.275867,
+      0.26063,
+      0.463503
+     ]
+    }
+   ]
+  },
+  "20261226-bolton-burnley": {
+   "id": "20261226-bolton-burnley",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "bolton",
+    "burnley"
+   ],
+   "kickoff": "2026-12-26T15:30:00+03:00",
+   "names": [
+    "Bolton",
+    "Burnley"
+   ],
+   "league": "ENG2",
+   "code": "3407265",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.476564,
+     0.246594,
+     0.276843
+    ],
+    "Bayes": [
+     0.490619,
+     0.222882,
+     0.286498
+    ],
+    "Ev / deplasman": [
+     0.376384,
+     0.250284,
+     0.373331
+    ],
+    "İki değişkenli": [
+     0.489472,
+     0.23213,
+     0.278398
+    ],
+    "Dixon-Coles": [
+     0.483293,
+     0.237536,
+     0.279172
+    ],
+    "Rakip gücü": [
+     0.524958,
+     0.216984,
+     0.258058
+    ],
+    "Beraberlik": [
+     0.456345,
+     0.277171,
+     0.266484
+    ],
+    "Lojistik": [
+     0.467978,
+     0.269704,
+     0.262318
+    ],
+    "XGBoost": [
+     0.465008,
+     0.253507,
+     0.281485
+    ],
+    "CatBoost": [
+     0.472463,
+     0.2644,
+     0.263137
+    ],
+    "Birleşik": [
+     0.474008,
+     0.251829,
+     0.274163
+    ]
+   },
+   "market": [
+    0.434769,
+    0.246341,
+    0.31889
+   ],
+   "ref": null,
+   "form": [
+    16,
+    17
+   ],
+   "opponent": [
+    0.049,
+    0.013
+   ],
+   "odds": [
+    1.97,
+    3.23,
+    2.59
+   ],
+   "fav": 0,
+   "fail": 0.525992,
+   "spread": 0.14857,
+   "lo": [
+    0.376384,
+    0.216984,
+    0.258058
+   ],
+   "hi": [
+    0.524958,
+    0.277171,
+    0.373331
+   ],
+   "drawGap": 0.005488,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 13,
+      "pts": 30
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 23,
+      "pts": 17
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.938,
+    1.352
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.499678,
+      0.244619,
+      0.255703
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.70024,
+      0.190781,
+      0.108979
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.262486,
+      0.262915,
+      0.474599
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.419937,
+      0.335557,
+      0.244506
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.244111,
+      0.287006,
+      0.468883
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.690066,
+      0.206125,
+      0.103809
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.409343,
+      0.269698,
+      0.320958
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.562638,
+      0.23977,
+      0.197591
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.481896,
+      0.262773,
+      0.255332
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.297733,
+      0.438043,
+      0.264223
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.408951,
+      0.413801,
+      0.177247
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.771731,
+      0.198236,
+      0.030034
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.52971,
+      0.226238,
+      0.244052
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.424162,
+      0.252852,
+      0.322986
+     ]
+    }
+   ]
+  },
+  "20261226-sheffield-united-middlesbrough": {
+   "id": "20261226-sheffield-united-middlesbrough",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "sheffield-united",
+    "middlesbrough"
+   ],
+   "kickoff": "2026-12-26T15:30:00+03:00",
+   "names": [
+    "Sheffield Utd",
+    "Middlesbrough"
+   ],
+   "league": "ENG2",
+   "code": "3407268",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.366121,
+     0.25339,
+     0.380489
+    ],
+    "Bayes": [
+     0.358664,
+     0.26326,
+     0.378075
+    ],
+    "Ev / deplasman": [
+     0.458614,
+     0.251753,
+     0.289633
+    ],
+    "İki değişkenli": [
+     0.350571,
+     0.278618,
+     0.37081
+    ],
+    "Dixon-Coles": [
+     0.349274,
+     0.282041,
+     0.368685
+    ],
+    "Rakip gücü": [
+     0.323185,
+     0.261384,
+     0.415431
+    ],
+    "Beraberlik": [
+     0.350034,
+     0.280989,
+     0.368977
+    ],
+    "Lojistik": [
+     0.380486,
+     0.285981,
+     0.333533
+    ],
+    "XGBoost": [
+     0.357874,
+     0.282367,
+     0.359759
+    ],
+    "CatBoost": [
+     0.33919,
+     0.301195,
+     0.359615
+    ],
+    "Birleşik": [
+     0.357672,
+     0.279859,
+     0.362469
+    ]
+   },
+   "market": [
+    0.290618,
+    0.26406,
+    0.445323
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    -0.014,
+    0.104
+   ],
+   "odds": [
+    2.81,
+    3.05,
+    1.93
+   ],
+   "fav": 2,
+   "fail": 0.637531,
+   "spread": 0.13543,
+   "lo": [
+    0.323185,
+    0.251753,
+    0.289633
+   ],
+   "hi": [
+    0.458614,
+    0.301195,
+    0.415431
+   ],
+   "drawGap": 0.015799,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 10,
+      "pts": 32
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 1,
+      "pts": 45
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.207,
+    1.206
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.351931,
+      0.296623,
+      0.351447
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.136114,
+      0.243661,
+      0.620226
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.620672,
+      0.243476,
+      0.135852
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.297375,
+      0.405589,
+      0.297036
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.167896,
+      0.30863,
+      0.523474
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.523931,
+      0.308456,
+      0.167613
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.28445,
+      0.309673,
+      0.405877
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.406358,
+      0.309611,
+      0.284032
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.341039,
+      0.318369,
+      0.340592
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.205592,
+      0.507575,
+      0.286833
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.287108,
+      0.507526,
+      0.205366
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.026321,
+      0.196207,
+      0.777472
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.37222,
+      0.278133,
+      0.349646
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.292501,
+      0.289014,
+      0.418485
+     ]
+    }
+   ]
+  },
+  "20261226-blackburn-r-birmingham": {
+   "id": "20261226-blackburn-r-birmingham",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "blackburn-r",
+    "birmingham"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Blackburn R.",
+    "Birmingham"
+   ],
+   "league": "ENG2",
+   "code": "3407267",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.410518,
+     0.252506,
+     0.336976
+    ],
+    "Bayes": [
+     0.346167,
+     0.237899,
+     0.415934
+    ],
+    "Ev / deplasman": [
+     0.440094,
+     0.272971,
+     0.286934
+    ],
+    "İki değişkenli": [
+     0.339304,
+     0.249066,
+     0.411629
+    ],
+    "Dixon-Coles": [
+     0.338058,
+     0.254117,
+     0.407825
+    ],
+    "Rakip gücü": [
+     0.421181,
+     0.237586,
+     0.341233
+    ],
+    "Beraberlik": [
+     0.35513,
+     0.218166,
+     0.426704
+    ],
+    "Lojistik": [
+     0.376137,
+     0.256922,
+     0.366941
+    ],
+    "XGBoost": [
+     0.367229,
+     0.271932,
+     0.360839
+    ],
+    "CatBoost": [
+     0.374299,
+     0.275161,
+     0.35054
+    ],
+    "Birleşik": [
+     0.367439,
+     0.254898,
+     0.377663
+    ]
+   },
+   "market": [
+    0.27302,
+    0.256705,
+    0.470275
+   ],
+   "ref": null,
+   "form": [
+    24,
+    13
+   ],
+   "opponent": [
+    -0.052,
+    -0.212
+   ],
+   "odds": [
+    2.97,
+    3.13,
+    1.84
+   ],
+   "fav": 2,
+   "fail": 0.622337,
+   "spread": 0.13977,
+   "lo": [
+    0.338058,
+    0.218166,
+    0.286934
+   ],
+   "hi": [
+    0.440094,
+    0.275161,
+    0.426704
+   ],
+   "drawGap": -0.001807,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 15,
+      "pts": 29
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 6,
+      "pts": 36
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.572,
+    1.495
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.384688,
+      0.264128,
+      0.351184
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.177855,
+      0.241165,
+      0.58098
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.611893,
+      0.230554,
+      0.157554
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.334105,
+      0.355614,
+      0.310281
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.175729,
+      0.268491,
+      0.55578
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.586352,
+      0.257067,
+      0.156581
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.307995,
+      0.275795,
+      0.41621
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.449411,
+      0.271566,
+      0.279023
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.374439,
+      0.282147,
+      0.343414
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.236492,
+      0.448651,
+      0.314857
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.334414,
+      0.44531,
+      0.220277
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.04142,
+      0.23067,
+      0.72791
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.406361,
+      0.248339,
+      0.3453
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.315296,
+      0.258734,
+      0.425969
+     ]
+    }
+   ]
+  },
+  "20261226-cardiff-city-millwall": {
+   "id": "20261226-cardiff-city-millwall",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "cardiff-city",
+    "millwall"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Cardiff City",
+    "Millwall"
+   ],
+   "league": "ENG2",
+   "code": "3407266",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.44428,
+     0.250145,
+     0.305575
+    ],
+    "Bayes": [
+     0.498599,
+     0.226529,
+     0.274872
+    ],
+    "Ev / deplasman": [
+     0.527602,
+     0.219929,
+     0.252468
+    ],
+    "İki değişkenli": [
+     0.497641,
+     0.236325,
+     0.266034
+    ],
+    "Dixon-Coles": [
+     0.490945,
+     0.241836,
+     0.267219
+    ],
+    "Rakip gücü": [
+     0.551584,
+     0.215879,
+     0.232537
+    ],
+    "Beraberlik": [
+     0.500091,
+     0.224213,
+     0.275695
+    ],
+    "Lojistik": [
+     0.404182,
+     0.272523,
+     0.323295
+    ],
+    "XGBoost": [
+     0.460658,
+     0.267895,
+     0.271446
+    ],
+    "CatBoost": [
+     0.454296,
+     0.264263,
+     0.28144
+    ],
+    "Birleşik": [
+     0.466011,
+     0.250647,
+     0.283343
+    ]
+   },
+   "market": [
+    0.470317,
+    0.23355,
+    0.296134
+   ],
+   "ref": null,
+   "form": [
+    7,
+    24
+   ],
+   "opponent": [
+    -0.007,
+    -0.145
+   ],
+   "odds": [
+    1.84,
+    3.39,
+    2.77
+   ],
+   "fav": 0,
+   "fail": 0.533989,
+   "spread": 0.1474,
+   "lo": [
+    0.404182,
+    0.215879,
+    0.232537
+   ],
+   "hi": [
+    0.551584,
+    0.272523,
+    0.323295
+   ],
+   "drawGap": 0.017097,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 16,
+      "pts": 28
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 18,
+      "pts": 24
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.841,
+    1.417
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.463652,
+      0.251052,
+      0.285296
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.67195,
+      0.203414,
+      0.124636
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.235959,
+      0.256857,
+      0.507184
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.393552,
+      0.340641,
+      0.265807
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.220745,
+      0.279993,
+      0.499262
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.660854,
+      0.220372,
+      0.118774
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.376634,
+      0.271675,
+      0.351691
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.528352,
+      0.249515,
+      0.222133
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.44831,
+      0.268828,
+      0.282862
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.278997,
+      0.439082,
+      0.28192
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.387157,
+      0.421368,
+      0.191475
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.759766,
+      0.207162,
+      0.033072
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.491244,
+      0.233743,
+      0.275013
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.38891,
+      0.255107,
+      0.355983
+     ]
+    }
+   ]
+  },
+  "20261226-charlton-southampton": {
+   "id": "20261226-charlton-southampton",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "charlton",
+    "southampton"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Charlton",
+    "Southampton"
+   ],
+   "league": "ENG2",
+   "code": "3407272",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.299028,
+     0.249458,
+     0.451514
+    ],
+    "Bayes": [
+     0.257166,
+     0.247467,
+     0.495368
+    ],
+    "Ev / deplasman": [
+     0.503521,
+     0.249327,
+     0.247153
+    ],
+    "İki değişkenli": [
+     0.245778,
+     0.260569,
+     0.493653
+    ],
+    "Dixon-Coles": [
+     0.248348,
+     0.265103,
+     0.48655
+    ],
+    "Rakip gücü": [
+     0.264144,
+     0.249116,
+     0.48674
+    ],
+    "Beraberlik": [
+     0.252141,
+     0.262172,
+     0.485688
+    ],
+    "Lojistik": [
+     0.285538,
+     0.245673,
+     0.468789
+    ],
+    "XGBoost": [
+     0.262645,
+     0.253383,
+     0.483971
+    ],
+    "CatBoost": [
+     0.266388,
+     0.255303,
+     0.47831
+    ],
+    "Birleşik": [
+     0.269141,
+     0.254022,
+     0.476837
+    ]
+   },
+   "market": [
+    0.24414,
+    0.243253,
+    0.512607
+   ],
+   "ref": null,
+   "form": [
+    16,
+    24
+   ],
+   "opponent": [
+    0.002,
+    0.015
+   ],
+   "odds": [
+    3.26,
+    3.27,
+    1.7
+   ],
+   "fav": 2,
+   "fail": 0.523163,
+   "spread": 0.25774,
+   "lo": [
+    0.245778,
+    0.245673,
+    0.247153
+   ],
+   "hi": [
+    0.503521,
+    0.265103,
+    0.495368
+   ],
+   "drawGap": 0.010769,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 17,
+      "pts": 25
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 5,
+      "pts": 39
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.211,
+    1.465
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.30182,
+      0.279161,
+      0.419019
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.118006,
+      0.218981,
+      0.663013
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.554837,
+      0.26028,
+      0.184883
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.267846,
+      0.38159,
+      0.350564
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.135681,
+      0.266316,
+      0.598003
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.488842,
+      0.307414,
+      0.203744
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.239833,
+      0.28356,
+      0.476607
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.360288,
+      0.298405,
+      0.341307
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.296047,
+      0.299499,
+      0.404454
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.188413,
+      0.474243,
+      0.337343
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.269814,
+      0.486076,
+      0.24411
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.025766,
+      0.191556,
+      0.782678
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.317008,
+      0.263149,
+      0.419843
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.243164,
+      0.264055,
+      0.492781
+     ]
+    }
+   ]
+  },
+  "20261226-portsmouth-watford": {
+   "id": "20261226-portsmouth-watford",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "portsmouth",
+    "watford"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Portsmouth",
+    "Watford"
+   ],
+   "league": "ENG2",
+   "code": "3407275",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.510145,
+     0.241601,
+     0.248253
+    ],
+    "Bayes": [
+     0.637573,
+     0.211569,
+     0.150858
+    ],
+    "Ev / deplasman": [
+     0.703987,
+     0.16945,
+     0.126563
+    ],
+    "İki değişkenli": [
+     0.64236,
+     0.220309,
+     0.137331
+    ],
+    "Dixon-Coles": [
+     0.630031,
+     0.226652,
+     0.143317
+    ],
+    "Rakip gücü": [
+     0.647645,
+     0.207627,
+     0.144728
+    ],
+    "Beraberlik": [
+     0.623426,
+     0.229062,
+     0.147511
+    ],
+    "Lojistik": [
+     0.548134,
+     0.248316,
+     0.20355
+    ],
+    "XGBoost": [
+     0.535535,
+     0.239033,
+     0.225432
+    ],
+    "CatBoost": [
+     0.547254,
+     0.243854,
+     0.208892
+    ],
+    "Birleşik": [
+     0.579951,
+     0.233228,
+     0.186821
+    ]
+   },
+   "market": [
+    0.509496,
+    0.26531,
+    0.225194
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    -0.015,
+    -0.039
+   ],
+   "odds": [
+    1.71,
+    3.04,
+    3.49
+   ],
+   "fav": 0,
+   "fail": 0.420049,
+   "spread": 0.19384,
+   "lo": [
+    0.510145,
+    0.16945,
+    0.126563
+   ],
+   "hi": [
+    0.703987,
+    0.248316,
+    0.248253
+   ],
+   "drawGap": -0.032082,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 14,
+      "pts": 29
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 20,
+      "pts": 20
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.552,
+    0.916
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.512611,
+      0.274408,
+      0.212981
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.751712,
+      0.179164,
+      0.069125
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.235397,
+      0.290245,
+      0.474359
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.411209,
+      0.389707,
+      0.199085
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.27095,
+      0.348643,
+      0.380407
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.663851,
+      0.243314,
+      0.092834
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.428259,
+      0.308025,
+      0.263716
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.561474,
+      0.271037,
+      0.167488
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.4899,
+      0.297804,
+      0.212297
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.283125,
+      0.510947,
+      0.205929
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.378902,
+      0.480365,
+      0.140734
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.832609,
+      0.152251,
+      0.01514
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.545207,
+      0.251043,
+      0.20375
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.448237,
+      0.286123,
+      0.265639
+     ]
+    }
+   ]
+  },
+  "20261226-preston-derby": {
+   "id": "20261226-preston-derby",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "preston",
+    "derby"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Preston",
+    "Derby County"
+   ],
+   "league": "ENG2",
+   "code": "3407274",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.401592,
+     0.252891,
+     0.345517
+    ],
+    "Bayes": [
+     0.401327,
+     0.273544,
+     0.325129
+    ],
+    "Ev / deplasman": [
+     0.500378,
+     0.255789,
+     0.243833
+    ],
+    "İki değişkenli": [
+     0.394364,
+     0.290917,
+     0.314719
+    ],
+    "Dixon-Coles": [
+     0.391621,
+     0.292956,
+     0.315422
+    ],
+    "Rakip gücü": [
+     0.413266,
+     0.272567,
+     0.314167
+    ],
+    "Beraberlik": [
+     0.404149,
+     0.268436,
+     0.327415
+    ],
+    "Lojistik": [
+     0.403763,
+     0.295944,
+     0.300292
+    ],
+    "XGBoost": [
+     0.399351,
+     0.290229,
+     0.31042
+    ],
+    "CatBoost": [
+     0.398251,
+     0.289276,
+     0.312472
+    ],
+    "Birleşik": [
+     0.401174,
+     0.283228,
+     0.315598
+    ]
+   },
+   "market": [
+    0.39746,
+    0.275265,
+    0.327275
+   ],
+   "ref": null,
+   "form": [
+    16,
+    24
+   ],
+   "opponent": [
+    0.058,
+    0.078
+   ],
+   "odds": [
+    2.14,
+    2.95,
+    2.54
+   ],
+   "fav": 0,
+   "fail": 0.598826,
+   "spread": 0.10876,
+   "lo": [
+    0.391621,
+    0.252891,
+    0.243833
+   ],
+   "hi": [
+    0.500378,
+    0.295944,
+    0.345517
+   ],
+   "drawGap": 0.007963,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 24,
+      "pts": 15
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 21,
+      "pts": 19
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.352,
+    1.067
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.422515,
+      0.292302,
+      0.285183
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.682512,
+      0.215709,
+      0.101779
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.176339,
+      0.267895,
+      0.555766
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.346734,
+      0.402796,
+      0.25047
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.21085,
+      0.331012,
+      0.458138
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.587768,
+      0.281768,
+      0.130463
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.34643,
+      0.314567,
+      0.339003
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.475437,
+      0.297052,
+      0.227511
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.406216,
+      0.314446,
+      0.279338
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.238711,
+      0.512655,
+      0.248634
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.326863,
+      0.498681,
+      0.174456
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.803652,
+      0.175744,
+      0.020605
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.448717,
+      0.27186,
+      0.279423
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.359718,
+      0.293745,
+      0.346537
+     ]
+    }
+   ]
+  },
+  "20261226-qpr-bristol-city": {
+   "id": "20261226-qpr-bristol-city",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "qpr",
+    "bristol-city"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "QPR",
+    "Bristol City"
+   ],
+   "league": "ENG2",
+   "code": "3407270",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.471555,
+     0.247226,
+     0.281219
+    ],
+    "Bayes": [
+     0.568237,
+     0.22443,
+     0.207334
+    ],
+    "Ev / deplasman": [
+     0.636214,
+     0.197861,
+     0.165925
+    ],
+    "İki değişkenli": [
+     0.569969,
+     0.23441,
+     0.195621
+    ],
+    "Dixon-Coles": [
+     0.560294,
+     0.240315,
+     0.199391
+    ],
+    "Rakip gücü": [
+     0.685733,
+     0.183686,
+     0.130581
+    ],
+    "Beraberlik": [
+     0.561073,
+     0.234207,
+     0.20472
+    ],
+    "Lojistik": [
+     0.525013,
+     0.236936,
+     0.23805
+    ],
+    "XGBoost": [
+     0.498648,
+     0.263095,
+     0.238257
+    ],
+    "CatBoost": [
+     0.486316,
+     0.259306,
+     0.254377
+    ],
+    "Birleşik": [
+     0.530595,
+     0.242323,
+     0.227082
+    ]
+   },
+   "market": [
+    0.610373,
+    0.218273,
+    0.171354
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    -0.091,
+    -0.256
+   ],
+   "odds": [
+    1.45,
+    3.58,
+    4.36
+   ],
+   "fav": 0,
+   "fail": 0.469405,
+   "spread": 0.21418,
+   "lo": [
+    0.471555,
+    0.183686,
+    0.130581
+   ],
+   "hi": [
+    0.685733,
+    0.263095,
+    0.281219
+   ],
+   "drawGap": 0.02405,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 11,
+      "pts": 32
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 22,
+      "pts": 19
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.903,
+    1.014
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.571452,
+      0.240909,
+      0.187639
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.771762,
+      0.161424,
+      0.066814
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.299634,
+      0.284909,
+      0.415457
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.464754,
+      0.347498,
+      0.187747
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.304939,
+      0.323817,
+      0.371244
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.72797,
+      0.195837,
+      0.076193
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.480297,
+      0.277606,
+      0.242097
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.623072,
+      0.232164,
+      0.144764
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.547308,
+      0.262518,
+      0.190173
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.325877,
+      0.46827,
+      0.205853
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.434011,
+      0.429508,
+      0.136482
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.823011,
+      0.159334,
+      0.017655
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.606191,
+      0.218221,
+      0.175588
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.502081,
+      0.257415,
+      0.240503
+     ]
+    }
+   ]
+  },
+  "20261226-stoke-wrexham": {
+   "id": "20261226-stoke-wrexham",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "stoke",
+    "wrexham"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Stoke City",
+    "Wrexham"
+   ],
+   "league": "ENG2",
+   "code": "3407269",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.386847,
+     0.253301,
+     0.359852
+    ],
+    "Bayes": [
+     0.408397,
+     0.257157,
+     0.334446
+    ],
+    "Ev / deplasman": [
+     0.568336,
+     0.237098,
+     0.194567
+    ],
+    "İki değişkenli": [
+     0.402769,
+     0.271469,
+     0.325762
+    ],
+    "Dixon-Coles": [
+     0.399245,
+     0.275459,
+     0.325295
+    ],
+    "Rakip gücü": [
+     0.36604,
+     0.258369,
+     0.375591
+    ],
+    "Beraberlik": [
+     0.413817,
+     0.247298,
+     0.338885
+    ],
+    "Lojistik": [
+     0.363031,
+     0.305511,
+     0.331458
+    ],
+    "XGBoost": [
+     0.368349,
+     0.302909,
+     0.328742
+    ],
+    "CatBoost": [
+     0.366369,
+     0.295056,
+     0.338574
+    ],
+    "Birleşik": [
+     0.386101,
+     0.279895,
+     0.334004
+    ]
+   },
+   "market": [
+    0.438087,
+    0.299569,
+    0.262343
+   ],
+   "ref": null,
+   "form": [
+    24,
+    24
+   ],
+   "opponent": [
+    0.052,
+    0.116
+   ],
+   "odds": [
+    1.96,
+    2.74,
+    3.07
+   ],
+   "fav": 0,
+   "fail": 0.613899,
+   "spread": 0.2053,
+   "lo": [
+    0.363031,
+    0.237098,
+    0.194567
+   ],
+   "hi": [
+    0.568336,
+    0.305511,
+    0.375591
+   ],
+   "drawGap": -0.019674,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 4,
+      "pts": 42
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 12,
+      "pts": 32
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.283,
+    1.153
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.38411,
+      0.294408,
+      0.321482
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.648096,
+      0.231153,
+      0.12075
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.154796,
+      0.254876,
+      0.590329
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.320413,
+      0.403021,
+      0.276565
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.186639,
+      0.317508,
+      0.495853
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.554861,
+      0.295021,
+      0.150118
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.312312,
+      0.311405,
+      0.376284
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.438492,
+      0.303374,
+      0.258134
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.370876,
+      0.316084,
+      0.31304
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.221233,
+      0.508032,
+      0.270736
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.306363,
+      0.501668,
+      0.191969
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.788025,
+      0.187993,
+      0.023982
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.407093,
+      0.275251,
+      0.317656
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.322585,
+      0.290917,
+      0.386499
+     ]
+    }
+   ]
+  },
+  "20261226-west-ham-norwich-city": {
+   "id": "20261226-west-ham-norwich-city",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "west-ham",
+    "norwich-city"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "West Ham",
+    "Norwich City"
+   ],
+   "league": "ENG2",
+   "code": "3407273",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.431766,
+     0.251185,
+     0.31705
+    ],
+    "Bayes": [
+     0.506536,
+     0.22393,
+     0.269534
+    ],
+    "Ev / deplasman": [
+     0.486758,
+     0.229834,
+     0.283408
+    ],
+    "İki değişkenli": [
+     0.505921,
+     0.233398,
+     0.260681
+    ],
+    "Dixon-Coles": [
+     0.499018,
+     0.238965,
+     0.262017
+    ],
+    "Rakip gücü": [
+     0.465612,
+     0.230054,
+     0.304333
+    ],
+    "Beraberlik": [
+     0.480922,
+     0.263174,
+     0.255905
+    ],
+    "Lojistik": [
+     0.420704,
+     0.269208,
+     0.310088
+    ],
+    "XGBoost": [
+     0.440504,
+     0.290471,
+     0.269024
+    ],
+    "CatBoost": [
+     0.465713,
+     0.27817,
+     0.256117
+    ],
+    "Birleşik": [
+     0.464101,
+     0.259237,
+     0.276663
+    ]
+   },
+   "market": [
+    0.579464,
+    0.219588,
+    0.200948
+   ],
+   "ref": null,
+   "form": [
+    19,
+    24
+   ],
+   "opponent": [
+    -0.011,
+    0.055
+   ],
+   "odds": [
+    1.52,
+    3.56,
+    3.83
+   ],
+   "fav": 0,
+   "fail": 0.535899,
+   "spread": 0.08583,
+   "lo": [
+    0.420704,
+    0.22393,
+    0.255905
+   ],
+   "hi": [
+    0.506536,
+    0.290471,
+    0.31705
+   ],
+   "drawGap": 0.039649,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 8,
+      "pts": 34
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 9,
+      "pts": 32
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.902,
+    1.255
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.513663,
+      0.246314,
+      0.240022
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.716888,
+      0.185426,
+      0.097686
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.267397,
+      0.268962,
+      0.463641
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.427662,
+      0.341338,
+      0.231
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.256698,
+      0.297896,
+      0.445407
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.695399,
+      0.206674,
+      0.097926
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.423462,
+      0.274062,
+      0.302476
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.573708,
+      0.240671,
+      0.185621
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.494407,
+      0.265336,
+      0.240257
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.302027,
+      0.44842,
+      0.249553
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.411626,
+      0.4211,
+      0.167275
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.785517,
+      0.188203,
+      0.02628
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.544754,
+      0.226894,
+      0.228352
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.439851,
+      0.256403,
+      0.303746
+     ]
+    }
+   ]
+  },
+  "20261226-wolverhampton-swansea-city": {
+   "id": "20261226-wolverhampton-swansea-city",
+   "identity": [
+    "2026-12-26",
+    "ENG2",
+    "wolverhampton",
+    "swansea-city"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Wolverhampton",
+    "Swansea City"
+   ],
+   "league": "ENG2",
+   "code": "3407276",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.436986,
+     0.253425,
+     0.309589
+    ],
+    "Elo": [
+     0.475944,
+     0.246674,
+     0.277383
+    ],
+    "Bayes": [
+     0.507149,
+     0.234016,
+     0.258834
+    ],
+    "Ev / deplasman": [
+     0.615629,
+     0.199786,
+     0.184584
+    ],
+    "İki değişkenli": [
+     0.506316,
+     0.244983,
+     0.248701
+    ],
+    "Dixon-Coles": [
+     0.498964,
+     0.250388,
+     0.250649
+    ],
+    "Rakip gücü": [
+     0.551506,
+     0.224172,
+     0.224322
+    ],
+    "Beraberlik": [
+     0.507031,
+     0.234195,
+     0.258774
+    ],
+    "Lojistik": [
+     0.472223,
+     0.26662,
+     0.261157
+    ],
+    "XGBoost": [
+     0.473766,
+     0.290966,
+     0.235268
+    ],
+    "CatBoost": [
+     0.50163,
+     0.266974,
+     0.231396
+    ],
+    "Birleşik": [
+     0.493907,
+     0.256695,
+     0.249398
+    ]
+   },
+   "market": [
+    0.657884,
+    0.198328,
+    0.143788
+   ],
+   "ref": null,
+   "form": [
+    18,
+    24
+   ],
+   "opponent": [
+    0.13,
+    0.037
+   ],
+   "odds": [
+    1.35,
+    3.85,
+    4.97
+   ],
+   "fav": 0,
+   "fail": 0.506093,
+   "spread": 0.14341,
+   "lo": [
+    0.472223,
+    0.199786,
+    0.184584
+   ],
+   "hi": [
+    0.615629,
+    0.290966,
+    0.277383
+   ],
+   "drawGap": 0.058367,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 2,
+      "pts": 42
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 7,
+      "pts": 35
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.789,
+    1.136
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.515787,
+      0.254001,
+      0.230211
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.728991,
+      0.183427,
+      0.087582
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.259183,
+      0.276187,
+      0.46463
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.424597,
+      0.355239,
+      0.220164
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.263282,
+      0.313262,
+      0.423456
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.687452,
+      0.216572,
+      0.095976
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.427423,
+      0.283739,
+      0.288839
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.572154,
+      0.248849,
+      0.178997
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.495383,
+      0.274313,
+      0.230304
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.297643,
+      0.467421,
+      0.234936
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.40291,
+      0.438695,
+      0.158395
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.8015,
+      0.176395,
+      0.022105
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.547389,
+      0.233392,
+      0.219219
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.445017,
+      0.264837,
+      0.290146
+     ]
+    }
+   ]
+  },
+  "20261226-avellino-1912-juve-stabia": {
+   "id": "20261226-avellino-1912-juve-stabia",
+   "identity": [
+    "2026-12-26",
+    "ITA2",
+    "avellino-1912",
+    "juve-stabia"
+   ],
+   "kickoff": "2026-12-26T19:15:00+03:00",
+   "names": [
+    "AS Avellino 1912",
+    "Juve Stabia"
+   ],
+   "league": "ITA2",
+   "code": "3407148",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.428767,
+     0.305479,
+     0.265753
+    ],
+    "Elo": [
+     0.44432,
+     0.297782,
+     0.257898
+    ],
+    "Bayes": [
+     0.605719,
+     0.219991,
+     0.17429
+    ],
+    "Ev / deplasman": [
+     0.648413,
+     0.195681,
+     0.155906
+    ],
+    "İki değişkenli": [
+     0.609082,
+     0.229669,
+     0.161249
+    ],
+    "Dixon-Coles": [
+     0.597872,
+     0.235685,
+     0.166443
+    ],
+    "Rakip gücü": [
+     0.739256,
+     0.164614,
+     0.09613
+    ],
+    "Beraberlik": [
+     0.557688,
+     0.281842,
+     0.16047
+    ],
+    "Lojistik": [
+     0.521777,
+     0.264311,
+     0.213912
+    ],
+    "XGBoost": [
+     0.519247,
+     0.263565,
+     0.217188
+    ],
+    "CatBoost": [
+     0.507555,
+     0.268936,
+     0.223508
+    ],
+    "Birleşik": [
+     0.546454,
+     0.255856,
+     0.197691
+    ]
+   },
+   "market": [
+    0.525406,
+    0.255515,
+    0.219079
+   ],
+   "ref": null,
+   "form": [
+    17,
+    24
+   ],
+   "opponent": [
+    0.074,
+    -0.163
+   ],
+   "odds": [
+    1.66,
+    3.13,
+    3.56
+   ],
+   "fav": 0,
+   "fail": 0.453546,
+   "spread": 0.29494,
+   "lo": [
+    0.44432,
+    0.164614,
+    0.09613
+   ],
+   "hi": [
+    0.739256,
+    0.297782,
+    0.257898
+   ],
+   "drawGap": 0.000341,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 5,
+      "pts": 27
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 10,
+      "pts": 23
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.86,
+    0.989
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.568042,
+      0.244257,
+      0.187701
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.772423,
+      0.162008,
+      0.065569
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.293771,
+      0.286835,
+      0.419394
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.460716,
+      0.35254,
+      0.186744
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.303866,
+      0.327977,
+      0.368157
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.722734,
+      0.200378,
+      0.076888
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.477592,
+      0.281108,
+      0.241301
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.618911,
+      0.23594,
+      0.145149
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.543776,
+      0.266218,
+      0.190006
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.322248,
+      0.47425,
+      0.203502
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.428895,
+      0.43576,
+      0.135345
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.826207,
+      0.156869,
+      0.016924
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.602757,
+      0.221307,
+      0.175935
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.499481,
+      0.260575,
+      0.239944
+     ]
+    }
+   ]
+  },
+  "20261226-kortrijk-cercle-brugge": {
+   "id": "20261226-kortrijk-cercle-brugge",
+   "identity": [
+    "2026-12-26",
+    "BEL1",
+    "kortrijk",
+    "cercle-brugge"
+   ],
+   "kickoff": "2026-12-26T18:00:00+03:00",
+   "names": [
+    "Kortrijk",
+    "Cercle Brugge"
+   ],
+   "league": "BEL1",
+   "code": "3407042",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.441096,
+     0.264384,
+     0.294521
+    ],
+    "Elo": [
+     0.391647,
+     0.263982,
+     0.344372
+    ],
+    "Bayes": [
+     0.254275,
+     0.243904,
+     0.501821
+    ],
+    "Ev / deplasman": [
+     0.402643,
+     0.246119,
+     0.351238
+    ],
+    "İki değişkenli": [
+     0.243068,
+     0.256445,
+     0.500487
+    ],
+    "Dixon-Coles": [
+     0.2456,
+     0.261254,
+     0.493146
+    ],
+    "Rakip gücü": [
+     0.175517,
+     0.214704,
+     0.609779
+    ],
+    "Beraberlik": [
+     0.257275,
+     0.234984,
+     0.507741
+    ],
+    "Lojistik": [
+     0.327544,
+     0.28208,
+     0.390376
+    ],
+    "XGBoost": [
+     0.364622,
+     0.26669,
+     0.368687
+    ],
+    "CatBoost": [
+     0.351381,
+     0.26936,
+     0.37926
+    ],
+    "Birleşik": [
+     0.310239,
+     0.261062,
+     0.428699
+    ]
+   },
+   "market": [
+    0.392896,
+    0.251639,
+    0.355465
+   ],
+   "ref": null,
+   "form": [
+    12,
+    14
+   ],
+   "opponent": [
+    -0.088,
+    0.066
+   ],
+   "odds": [
+    2.16,
+    3.18,
+    2.36
+   ],
+   "fav": 0,
+   "fail": 0.689761,
+   "spread": 0.26541,
+   "lo": [
+    0.175517,
+    0.214704,
+    0.344372
+   ],
+   "hi": [
+    0.402643,
+    0.28208,
+    0.609779
+   ],
+   "drawGap": 0.009423,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 18,
+      "pts": 6
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 15,
+      "pts": 16
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.357,
+    1.697
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.295883,
+      0.260625,
+      0.443492
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.527674,
+      0.257378,
+      0.214949
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.125394,
+      0.210623,
+      0.663983
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.270399,
+      0.35401,
+      0.37559
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.127035,
+      0.236918,
+      0.636047
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.50106,
+      0.287078,
+      0.211862
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.232302,
+      0.261537,
+      0.506161
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.359857,
+      0.280011,
+      0.360132
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.292051,
+      0.279113,
+      0.428836
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.193178,
+      0.439233,
+      0.367589
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.281189,
+      0.453975,
+      0.264836
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": 1,
+     "rates": [
+      0.7,
+      1.18
+     ],
+     "p": [
+      0.70565,
+      0.246126,
+      0.048223
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.309919,
+      0.246439,
+      0.443642
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.233844,
+      0.243728,
+      0.522428
+     ]
+    }
+   ]
+  },
+  "20261226-raal-la-louviere-beveren": {
+   "id": "20261226-raal-la-louviere-beveren",
+   "identity": [
+    "2026-12-26",
+    "BEL1",
+    "raal-la-louviere",
+    "beveren"
+   ],
+   "kickoff": "2026-12-26T22:45:00+03:00",
+   "names": [
+    "RAAL La Louviere",
+    "SK Beveren"
+   ],
+   "league": "BEL1",
+   "code": "3407044",
+   "created": "2026-12-24T16:15:55+03:00",
+   "oddsAt": "2026-12-24T16:06:09+03:00",
+   "baseAt": "2026-12-24T16:15:44+03:00",
+   "models": {
+    "Lig": [
+     0.441096,
+     0.264384,
+     0.294521
+    ],
+    "Elo": [
+     0.404362,
+     0.263447,
+     0.332192
+    ],
+    "Bayes": [
+     0.469256,
+     0.235904,
+     0.29484
+    ],
+    "Ev / deplasman": [
+     0.673055,
+     0.182097,
+     0.144848
+    ],
+    "İki değişkenli": [
+     0.466958,
+     0.246943,
+     0.286098
+    ],
+    "Dixon-Coles": [
+     0.461119,
+     0.252179,
+     0.286703
+    ],
+    "Rakip gücü": [
+     0.486787,
+     0.233305,
+     0.279908
+    ],
+    "Beraberlik": [
+     0.470204,
+     0.23436,
+     0.295436
+    ],
+    "Lojistik": [
+     0.449552,
+     0.263926,
+     0.286522
+    ],
+    "XGBoost": [
+     0.416376,
+     0.260425,
+     0.323199
+    ],
+    "CatBoost": [
+     0.419058,
+     0.264625,
+     0.316317
+    ],
+    "Birleşik": [
+     0.445771,
+     0.253302,
+     0.300928
+    ]
+   },
+   "market": [
+    0.343475,
+    0.264001,
+    0.392524
+   ],
+   "ref": null,
+   "form": [
+    16,
+    14
+   ],
+   "opponent": [
+    0.008,
+    -0.012
+   ],
+   "odds": [
+    2.43,
+    3.05,
+    2.16
+   ],
+   "fav": 2,
+   "fail": 0.699072,
+   "spread": 0.26869,
+   "lo": [
+    0.404362,
+    0.182097,
+    0.144848
+   ],
+   "hi": [
+    0.673055,
+    0.264625,
+    0.332192
+   ],
+   "drawGap": -0.010699,
+   "reasons": [],
+   "info": {
+    "official": {
+     "name": "",
+     "fouls": null
+    },
+    "sides": [
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 17,
+      "pts": 12
+     },
+     {
+      "missing": [],
+      "key": 0,
+      "pos": 10,
+      "pts": 18
+     }
+    ],
+    "external": null,
+    "crowd": null,
+    "externalAt": null
+   },
+   "goals": [
+    1.75,
+    1.292
+   ],
+   "scenarios": [
+    {
+     "label": "Başlangıç",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.470415,
+      0.257651,
+      0.271934
+     ]
+    },
+    {
+     "label": "Favori önde",
+     "minute": 20,
+     "diff": -1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.232524,
+      0.263858,
+      0.503618
+     ]
+    },
+    {
+     "label": "Rakip önde",
+     "minute": 20,
+     "diff": 1,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.687037,
+      0.200974,
+      0.111989
+     ]
+    },
+    {
+     "label": "Devre 0–0",
+     "minute": 45,
+     "diff": 0,
+     "rates": [
+      1,
+      1
+     ],
+     "p": [
+      0.394514,
+      0.352681,
+      0.252805
+     ]
+    },
+    {
+     "label": "Ev kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      0.62,
+      1.32
+     ],
+     "p": [
+      0.229593,
+      0.294983,
+      0.475424
+     ]
+    },
+    {
+     "label": "Konuk kırmızı kart",
+     "minute": 20,
+     "diff": 0,
+     "rates": [
+      1.32,
+      0.62
+     ],
+     "p": [
+      0.657281,
+      0.227734,
+      0.114986
+     ]
+    },
+    {
+     "label": "Ev golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.8,
+      1
+     ],
+     "p": [
+      0.384585,
+      0.280638,
+      0.334777
+     ]
+    },
+    {
+     "label": "Konuk golcüsü yok",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1,
+      0.8
+     ],
+     "p": [
+      0.53154,
+      0.255981,
+      0.212479
+     ]
+    },
+    {
+     "label": "Yoğun yağış",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.87,
+      0.87
+     ],
+     "p": [
+      0.453747,
+      0.276541,
+      0.269712
+     ]
+    },
+    {
+     "label": "Ev yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      0.84,
+      1.1
+     ],
+     "p": [
+      0.277819,
+      0.45627,
+      0.265911
+     ]
+    },
+    {
+     "label": "Konuk yorgun",
+     "minute": 60,
+     "diff": 0,
+     "rates": [
+      1.1,
+      0.84
+     ],
+     "p": [
+      0.38236,
+      0.436422,
+      0.181218
+     ]
+    },
+    {
+     "label": "Favori skoru koruyor",
+     "minute": 75,
+     "diff": -1,
+     "rates": [
+      1.18,
+      0.7
+     ],
+     "p": [
+      0.051293,
+      0.252684,
+      0.696022
+     ]
+    },
+    {
+     "label": "Ev yüksek pres",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      1.16,
+      1.12
+     ],
+     "p": [
+      0.498777,
+      0.239202,
+      0.262021
+     ]
+    },
+    {
+     "label": "Konuk kontra",
+     "minute": 0,
+     "diff": 0,
+     "rates": [
+      0.92,
+      1.14
+     ],
+     "p": [
+      0.398232,
+      0.26303,
+      0.338738
+     ]
+    }
+   ]
+  }
+ }
 }
