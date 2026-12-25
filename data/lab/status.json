@@ -611,40 +611,12 @@
   {
    "id": "20261126-nordsjaelland-panathinaikos",
    "state": "candidate"
-  },
-  {
-   "id": "20261125-slavia-prag-villarreal",
-   "state": "candidate"
-  },
-  {
-   "id": "20261125-brugge-liverpool",
-   "state": "candidate"
-  },
-  {
-   "id": "20261125-inter-stuttgart",
-   "state": "candidate"
-  },
-  {
-   "id": "20261125-lille-bayern-munih",
-   "state": "candidate"
-  },
-  {
-   "id": "20261125-paris-saint-germain-roma",
-   "state": "candidate"
-  },
-  {
-   "id": "20261125-shakhtar-d-fenerbahce",
-   "state": "candidate"
-  },
-  {
-   "id": "20261125-sporting-cp-manchester-united",
-   "state": "candidate"
   }
  ],
  "counts": {
   "excluded": 6,
-  "missing": 152,
-  "candidate": 154,
+  "missing": 150,
+  "candidate": 147,
   "matched": 5,
   "time": 1
  },
@@ -704,7 +676,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "health": [
   {
    "file": "xg.csv",
@@ -828,7 +800,6 @@
   }
  ],
  "days": {
-  "2026-12-25": 0,
   "2026-12-26": 20,
   "2026-12-27": 14
  },
