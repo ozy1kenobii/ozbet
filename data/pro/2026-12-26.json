@@ -17,7 +17,7 @@
    ],
    "league": "ENG1",
    "code": "3407303",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -115,7 +115,9 @@
     0.388271
    ],
    "drawGap": 0.007377,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "R Jones",
@@ -402,7 +404,7 @@
    ],
    "league": "ENG1",
    "code": "3407302",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -500,7 +502,9 @@
     0.358023
    ],
    "drawGap": 0.008015,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "T Harrington",
@@ -787,7 +791,7 @@
    ],
    "league": "ENG1",
    "code": "3407305",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -885,7 +889,9 @@
     0.496788
    ],
    "drawGap": 0.03439,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "T Kirk",
@@ -1172,7 +1178,7 @@
    ],
    "league": "ENG1",
    "code": "3407306",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -1270,7 +1276,9 @@
     0.396858
    ],
    "drawGap": 0.030902,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "S Barrott",
@@ -1557,7 +1565,7 @@
    ],
    "league": "ENG1",
    "code": "3407307",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -1655,7 +1663,9 @@
     0.43029
    ],
    "drawGap": 0.087459,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "D England",
@@ -1923,7 +1933,7 @@
    ],
    "league": "ENG1",
    "code": "3407304",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -2021,7 +2031,9 @@
     0.528259
    ],
    "drawGap": 0.02003,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "S Attwell",
@@ -2308,7 +2320,7 @@
    ],
    "league": "ENG2",
    "code": "3407265",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -2406,7 +2418,9 @@
     0.372844
    ],
    "drawGap": 0.005162,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "O Langford",
@@ -2651,7 +2665,7 @@
    ],
    "league": "ENG2",
    "code": "3407268",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -2749,7 +2763,9 @@
     0.378926
    ],
    "drawGap": 0.018446,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "J Smith",
@@ -2994,7 +3010,7 @@
    ],
    "league": "ENG2",
    "code": "3407267",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -3092,7 +3108,9 @@
     0.426264
    ],
    "drawGap": -0.001894,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "M Corlett",
@@ -3337,7 +3355,7 @@
    ],
    "league": "ENG2",
    "code": "3407266",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -3435,7 +3453,9 @@
     0.292018
    ],
    "drawGap": 0.01066,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "S Hooper",
@@ -3680,7 +3700,7 @@
    ],
    "league": "ENG2",
    "code": "3407272",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -3778,7 +3798,9 @@
     0.549786
    ],
    "drawGap": 0.006531,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "E Bell",
@@ -4023,7 +4045,7 @@
    ],
    "league": "ENG2",
    "code": "3407275",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -4121,7 +4143,9 @@
     0.248748
    ],
    "drawGap": -0.032333,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "J Busby",
@@ -4366,7 +4390,7 @@
    ],
    "league": "ENG2",
    "code": "3407274",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -4464,7 +4488,9 @@
     0.375694
    ],
    "drawGap": 0.01191,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "B Speedie",
@@ -4709,7 +4735,7 @@
    ],
    "league": "ENG2",
    "code": "3407270",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -4807,7 +4833,9 @@
     0.283791
    ],
    "drawGap": 0.018017,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "G Ward",
@@ -5052,7 +5080,7 @@
    ],
    "league": "ENG2",
    "code": "3407269",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -5150,7 +5178,9 @@
     0.374021
    ],
    "drawGap": -0.019542,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "D Webb",
@@ -5395,7 +5425,7 @@
    ],
    "league": "ENG2",
    "code": "3407273",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -5493,7 +5523,9 @@
     0.350962
    ],
    "drawGap": 0.040556,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "R Ricardo",
@@ -5738,7 +5770,7 @@
    ],
    "league": "ENG2",
    "code": "3407276",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -5836,7 +5868,9 @@
     0.283811
    ],
    "drawGap": 0.062422,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "L Smith",
@@ -6081,7 +6115,7 @@
    ],
    "league": "ITA2",
    "code": "3407148",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -6179,7 +6213,9 @@
     0.257664
    ],
    "drawGap": 0.0004,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -6421,7 +6457,7 @@
    ],
    "league": "BEL1",
    "code": "3407042",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -6519,7 +6555,9 @@
     0.609779
    ],
    "drawGap": 0.009423,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -6761,7 +6799,7 @@
    ],
    "league": "BEL1",
    "code": "3407044",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:45:43+03:00",
    "baseAt": "2026-12-24T16:15:44+03:00",
    "models": {
@@ -6859,7 +6897,9 @@
     0.332192
    ],
    "drawGap": -0.010699,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",

@@ -17,7 +17,7 @@
    ],
    "league": "ENG1",
    "code": "3409995",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -123,7 +123,9 @@
     0.424374
    ],
    "drawGap": 0.045777,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "F Hallam",
@@ -391,7 +393,7 @@
    ],
    "league": "ENG1",
    "code": "3409993",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -498,6 +500,7 @@
    ],
    "drawGap": 0.018574,
    "reasons": [
+    "Güncel oran yok",
     "Yakın dönem örneği az",
     "Modeller arasında yüksek fark"
    ],
@@ -768,7 +771,7 @@
    ],
    "league": "ENG1",
    "code": "3409994",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -874,7 +877,9 @@
     0.637509
    ],
    "drawGap": 0.048696,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "P Tierney",
@@ -1161,7 +1166,7 @@
    ],
    "league": "ITA2",
    "code": "3409897",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -1267,7 +1272,9 @@
     0.263649
    ],
    "drawGap": 0.013719,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -1509,7 +1516,7 @@
    ],
    "league": "ITA2",
    "code": "3409899",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -1615,7 +1622,9 @@
     0.339749
    ],
    "drawGap": 0.03006,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -1857,7 +1866,7 @@
    ],
    "league": "ITA2",
    "code": "3409898",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -1963,7 +1972,9 @@
     0.203144
    ],
    "drawGap": 0.05341,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -2205,7 +2216,7 @@
    ],
    "league": "ITA2",
    "code": "3409900",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -2311,7 +2322,9 @@
     0.308124
    ],
    "drawGap": -0.018656,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -2553,7 +2566,7 @@
    ],
    "league": "ITA2",
    "code": "3409901",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -2659,7 +2672,9 @@
     0.324624
    ],
    "drawGap": 0.005186,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -2901,7 +2916,7 @@
    ],
    "league": "ITA2",
    "code": "3409894",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:36+03:00",
    "models": {
@@ -3008,6 +3023,7 @@
    ],
    "drawGap": -0.019857,
    "reasons": [
+    "Güncel oran yok",
     "Yakın dönem örneği az",
     "Modeller arasında yüksek fark"
    ],
@@ -3252,7 +3268,7 @@
    ],
    "league": "ITA2",
    "code": "3409902",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:37+03:00",
    "models": {
@@ -3358,7 +3374,9 @@
     0.377645
    ],
    "drawGap": 0.008975,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -3600,7 +3618,7 @@
    ],
    "league": "ITA2",
    "code": "3409896",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:37+03:00",
    "models": {
@@ -3698,7 +3716,9 @@
     0.463117
    ],
    "drawGap": -0.002748,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -3940,7 +3960,7 @@
    ],
    "league": "POR1",
    "code": "3409913",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:37+03:00",
    "models": {
@@ -4046,7 +4066,9 @@
     0.26558
    ],
    "drawGap": -0.028544,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -4288,7 +4310,7 @@
    ],
    "league": "BEL1",
    "code": "3409859",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:37+03:00",
    "models": {
@@ -4394,7 +4416,9 @@
     0.253313
    ],
    "drawGap": 0.077347,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
@@ -4636,7 +4660,7 @@
    ],
    "league": "BEL1",
    "code": "3409857",
-   "created": "2026-12-25T16:04:49+03:00",
+   "created": "2026-12-25T20:33:37+03:00",
    "oddsAt": "2026-12-25T15:55:05+03:00",
    "baseAt": "2026-12-25T16:04:37+03:00",
    "models": {
@@ -4734,7 +4758,9 @@
     0.344156
    ],
    "drawGap": -0.011491,
-   "reasons": [],
+   "reasons": [
+    "Güncel oran yok"
+   ],
    "info": {
     "official": {
      "name": "",
