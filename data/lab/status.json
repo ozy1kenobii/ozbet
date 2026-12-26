@@ -479,144 +479,12 @@
   {
    "id": "20261128-fluminense-cruzeiro-mg",
    "state": "candidate"
-  },
-  {
-   "id": "20261126-besiktas-hb-sheva",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-celta-vigo-bournemouth",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-d-zagreb-leverkusen",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-olympique-marsilya-levski-sofya",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-olympiakos-milan",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-u-s-gilloise-lech-poznan",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-viktoria-plzen-benfica",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-crystal-palace-r-sociedad",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-ferencvaros-nk-celje",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-hoffenheim-sturm-graz",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-juventus-omonia",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-olympique-lyon-lillestrom",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-nec-nijmegen-rennes",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-ofi-crete-anderlecht",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-sparta-prag-az-alkmaar",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-sunderland-j-bialystok",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-torreense-celtic",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-k-almaty-mjallby",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-ajax-thun",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-brann-agf-aarhus",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-hearts-monaco",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-iberia-1999-getafe",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-jablonec-lugano",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-kf-egnatia-r-lincoln-red",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-pafos-midtjylland",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-zalgiris-kaunas-riga",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-banja-luka-atalanta",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-cska-sofya-trabzonspor",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-freiburg-twente",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-hajduk-split-st-truidense",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-inter-escaldes-copenhagen",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-kaa-gent-kizil-yildiz",
-   "state": "candidate"
-  },
-  {
-   "id": "20261126-nordsjaelland-panathinaikos",
-   "state": "candidate"
   }
  ],
  "counts": {
   "excluded": 6,
-  "missing": 150,
-  "candidate": 147,
+  "missing": 174,
+  "candidate": 114,
   "matched": 5,
   "time": 1
  },
@@ -676,7 +544,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "health": [
   {
    "file": "xg.csv",
@@ -800,7 +668,6 @@
   }
  ],
  "days": {
-  "2026-12-26": 20,
   "2026-12-27": 14,
   "2026-12-28": 2
  },

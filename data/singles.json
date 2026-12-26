@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "from": "2026-11-26",
- "to": "2026-12-25",
+ "from": "2026-11-27",
+ "to": "2026-12-26",
  "files": 30,
  "excluded": {
-  "live": 54,
-  "invalid": 27
+  "live": 50,
+  "invalid": 24
  },
  "archive": {
-  "n": 680,
+  "n": 646,
   "settled": 410,
-  "missing": 265,
+  "missing": 231,
   "void": 0,
   "conflict": 5,
   "hits": 193,
@@ -79,9 +79,9 @@
   ]
  },
  "locked": {
-  "n": 79,
+  "n": 104,
   "settled": 41,
-  "missing": 38,
+  "missing": 63,
   "void": 0,
   "conflict": 0,
   "hits": 20,
