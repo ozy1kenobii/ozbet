@@ -471,20 +471,12 @@
   {
    "id": "20261129-vitoria-ba-santos-sp",
    "state": "candidate"
-  },
-  {
-   "id": "20261128-hertha-berlin-karlsruhe",
-   "state": "candidate"
-  },
-  {
-   "id": "20261128-fluminense-cruzeiro-mg",
-   "state": "candidate"
   }
  ],
  "counts": {
   "excluded": 6,
-  "missing": 187,
-  "candidate": 114,
+  "missing": 174,
+  "candidate": 112,
   "matched": 5,
   "time": 1
  },
@@ -544,7 +536,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "health": [
   {
    "file": "xg.csv",
@@ -668,7 +660,6 @@
   }
  ],
  "days": {
-  "2026-12-28": 2,
   "2026-12-29": 16,
   "2026-12-30": 5
  },

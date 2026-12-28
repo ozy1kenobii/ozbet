@@ -1,87 +1,87 @@
 {
  "schema": 1,
- "from": "2026-11-28",
- "to": "2026-12-27",
+ "from": "2026-11-29",
+ "to": "2026-12-28",
  "files": 30,
  "excluded": {
-  "live": 50,
-  "invalid": 24
+  "live": 45,
+  "invalid": 25
  },
  "archive": {
-  "n": 629,
-  "settled": 397,
-  "missing": 227,
+  "n": 561,
+  "settled": 347,
+  "missing": 210,
   "void": 0,
-  "conflict": 5,
-  "hits": 189,
-  "net": -92.56,
-  "roi": -0.233149,
-  "days": 19,
+  "conflict": 4,
+  "hits": 162,
+  "net": -88.08,
+  "roi": -0.253833,
+  "days": 18,
   "interval": [
-   -0.32057,
-   -0.13255
+   -0.33932,
+   -0.15259
   ],
-  "paired": 397,
-  "same_favorite": 395,
+  "paired": 347,
+  "same_favorite": 345,
   "metrics": {
    "forecast": [
-    0.616672,
-    1.025663
+    0.617663,
+    1.025741
    ],
    "market": [
-    0.617119,
-    1.026198
+    0.618192,
+    1.026288
    ]
   },
   "bands": [
    {
     "low": 30,
-    "n": 52,
-    "expected": 0.37866,
-    "hits": 17,
-    "roi": -0.28
+    "n": 47,
+    "expected": 0.37845,
+    "hits": 16,
+    "roi": -0.24851
    },
    {
     "low": 40,
-    "n": 136,
-    "expected": 0.45033,
-    "hits": 54,
-    "roi": -0.24301
+    "n": 117,
+    "expected": 0.44967,
+    "hits": 41,
+    "roi": -0.3312
    },
    {
     "low": 50,
-    "n": 100,
-    "expected": 0.54355,
-    "hits": 49,
-    "roi": -0.2153
+    "n": 86,
+    "expected": 0.54324,
+    "hits": 42,
+    "roi": -0.21721
    },
    {
     "low": 60,
-    "n": 58,
-    "expected": 0.64707,
-    "hits": 33,
-    "roi": -0.22862
+    "n": 50,
+    "expected": 0.64703,
+    "hits": 29,
+    "roi": -0.2122
    },
    {
     "low": 70,
-    "n": 29,
-    "expected": 0.74494,
-    "hits": 19,
-    "roi": -0.22828
+    "n": 27,
+    "expected": 0.74438,
+    "hits": 18,
+    "roi": -0.21333
    },
    {
     "low": 80,
-    "n": 22,
-    "expected": 0.8386,
-    "hits": 17,
-    "roi": -0.16091
+    "n": 20,
+    "expected": 0.83804,
+    "hits": 16,
+    "roi": -0.13
    }
   ]
  },
  "locked": {
-  "n": 121,
+  "n": 123,
   "settled": 41,
-  "missing": 80,
+  "missing": 82,
   "void": 0,
   "conflict": 0,
   "hits": 20,
