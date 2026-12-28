@@ -1,0 +1,421 @@
+{
+ "schema": 1,
+ "rows": [
+  {
+   "id": "20261230-estoril-praia-alverca",
+   "key": [
+    "2026-12-30",
+    "POR1",
+    "estoril-praia",
+    "alverca"
+   ],
+   "code": "3409912",
+   "kickoff": "2026-12-30T23:15:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3732,
+    "X": 0.2715,
+    "2": 0.3553
+   },
+   "odds": {
+    "1": 2.26,
+    "X": 2.98,
+    "2": 2.36
+   },
+   "market": {
+    "1": 0.3732,
+    "X": 0.2715,
+    "2": 0.3553
+   },
+   "basis": "piyasa",
+   "confidence": "düşük",
+   "ev": -0.156568,
+   "break_even": 0.442478,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-coventry-brentford",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "coventry",
+    "brentford"
+   ],
+   "code": "3416406",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2204,
+    "X": 0.2282,
+    "2": 0.5514
+   },
+   "odds": {
+    "1": 3.58,
+    "X": 3.5,
+    "2": 1.57
+   },
+   "market": {
+    "1": 0.2177,
+    "X": 0.2237,
+    "2": 0.5587
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.134302,
+   "break_even": 0.636943,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-newcastle-nottingham-f",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "newcastle",
+    "nottingham-f"
+   ],
+   "code": "3416407",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4579,
+    "X": 0.2625,
+    "2": 0.2796
+   },
+   "odds": {
+    "1": 1.87,
+    "X": 3.09,
+    "2": 2.93
+   },
+   "market": {
+    "1": 0.4619,
+    "X": 0.2606,
+    "2": 0.2774
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.143727,
+   "break_even": 0.534759,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-aston-villa-liverpool",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "aston-villa",
+    "liverpool"
+   ],
+   "code": "3416408",
+   "kickoff": "2026-12-30T23:15:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.374,
+    "X": 0.2394,
+    "2": 0.3865
+   },
+   "odds": {
+    "1": 2.24,
+    "X": 3.39,
+    "2": 2.18
+   },
+   "market": {
+    "1": 0.3774,
+    "X": 0.2335,
+    "2": 0.3891
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.15743,
+   "break_even": 0.458716,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-fulham-arsenal",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "fulham",
+    "arsenal"
+   ],
+   "code": "3416409",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.1282,
+    "X": 0.1963,
+    "2": 0.6755
+   },
+   "odds": {
+    "1": 5.69,
+    "X": 4.06,
+    "2": 1.29
+   },
+   "market": {
+    "1": 0.121,
+    "X": 0.1865,
+    "2": 0.6925
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.128605,
+   "break_even": 0.775194,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-ipswich-town-chelsea",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "ipswich-town",
+    "chelsea"
+   ],
+   "code": "3416410",
+   "kickoff": "2026-12-30T23:15:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.1614,
+    "X": 0.1975,
+    "2": 0.641
+   },
+   "odds": {
+    "1": 4.64,
+    "X": 3.94,
+    "2": 1.36
+   },
+   "market": {
+    "1": 0.1564,
+    "X": 0.1921,
+    "2": 0.6516
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.12824,
+   "break_even": 0.735294,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-manchester-united-sunderland",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "manchester-united",
+    "sunderland"
+   ],
+   "code": "3416411",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6405,
+    "X": 0.2037,
+    "2": 0.1557
+   },
+   "odds": {
+    "1": 1.35,
+    "X": 3.88,
+    "2": 4.83
+   },
+   "market": {
+    "1": 0.6564,
+    "X": 0.1954,
+    "2": 0.1482
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.135325,
+   "break_even": 0.740741,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261230-crystal-palace-bournemouth",
+   "key": [
+    "2026-12-30",
+    "ENG1",
+    "crystal-palace",
+    "bournemouth"
+   ],
+   "code": "3416412",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2796,
+    "X": 0.2503,
+    "2": 0.4701
+   },
+   "odds": {
+    "1": 2.92,
+    "X": 3.24,
+    "2": 1.82
+   },
+   "market": {
+    "1": 0.2782,
+    "X": 0.2461,
+    "2": 0.4757
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.144418,
+   "break_even": 0.549451,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-28T18:17:28+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-28T18:15:39+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-28T18:08:16+03:00"
+    }
+   }
+  }
+ ]
+}
