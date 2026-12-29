@@ -515,28 +515,12 @@
   {
    "id": "20261130-internacional-bragantino",
    "state": "candidate"
-  },
-  {
-   "id": "20261129-st-truidense-krc-genk",
-   "state": "candidate"
-  },
-  {
-   "id": "20261129-botafogo-rj-bahia-ba",
-   "state": "candidate"
-  },
-  {
-   "id": "20261129-coritiba-flamengo",
-   "state": "candidate"
-  },
-  {
-   "id": "20261129-vitoria-ba-santos-sp",
-   "state": "candidate"
   }
  ],
  "counts": {
   "excluded": 6,
-  "candidate": 127,
-  "missing": 135,
+  "missing": 137,
+  "candidate": 123,
   "matched": 5,
   "time": 1
  },
@@ -596,7 +580,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "health": [
   {
    "file": "xg.csv",
@@ -720,8 +704,7 @@
   }
  ],
  "days": {
-  "2026-12-29": 16,
-  "2026-12-30": 5,
+  "2026-12-30": 6,
   "2026-12-31": 0
  },
  "research": {
@@ -1073,16 +1056,16 @@
    }
   },
   "sample": 357,
-  "training": 376,
+  "training": 399,
   "models": {
    "rest": {
-    "n": 374,
-    "coef": 0.0534848,
+    "n": 397,
+    "coef": 0.0269866,
     "leagues": {}
    },
    "travel": {
-    "n": 376,
-    "coef": -0.0475134,
+    "n": 397,
+    "coef": -0.0349053,
     "leagues": {}
    },
    "squad": null,
@@ -1092,17 +1075,18 @@
     "leagues": {}
    },
    "ref": {
-    "n": 357,
-    "coef": 0.3210171,
+    "n": 365,
+    "coef": 0.3470956,
     "leagues": {}
    },
    "calibration": {
-    "n": 376,
-    "coef": -0.2007406,
+    "n": 399,
+    "coef": -0.2150215,
     "leagues": {
-     "ENG2": -0.1806639,
-     "ESP1": 0.038397,
-     "ITA2": 0.0964831
+     "ENG1": -0.0776859,
+     "ENG2": -0.222053,
+     "ESP1": 0.0455335,
+     "ITA2": 0.0559901
     }
    }
   },
