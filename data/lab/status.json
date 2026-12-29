@@ -1,6 +1,66 @@
 {
  "checks": [
   {
+   "id": "20261228-maritimo-braga",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-manchester-united-nottingham-f",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-modena-us-palermo",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-mantova-1911-padova",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-arezzo-lr-vicenza-v",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-sudtirol-carrarese-c-1908",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-v-entella-benevento",
+   "state": "candidate"
+  },
+  {
+   "id": "20261227-anderlecht-st-truidense",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-ipswich-town-brentford",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-blackburn-r-birmingham",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-cardiff-city-millwall",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-west-ham-norwich-city",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-wolverhampton-swansea-city",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-avellino-1912-juve-stabia",
+   "state": "candidate"
+  },
+  {
+   "id": "20261226-standard-liege-u-s-gilloise",
+   "state": "candidate"
+  },
+  {
    "id": "20261220-brighton-ipswich-town",
    "state": "candidate"
   },
@@ -475,34 +535,34 @@
  ],
  "counts": {
   "excluded": 6,
-  "missing": 174,
-  "candidate": 112,
+  "candidate": 127,
+  "missing": 135,
   "matched": 5,
   "time": 1
  },
  "forward": {
-  "n": 59,
+  "n": 82,
   "market": {
-   "hits": 27,
-   "brier": 0.620173,
-   "logloss": 1.030806
+   "hits": 35,
+   "brier": 0.654798,
+   "logloss": 1.078804
   },
   "old": {
-   "hits": 27,
-   "brier": 0.619737,
-   "logloss": 1.029063
+   "hits": 35,
+   "brier": 0.65238,
+   "logloss": 1.074382
   },
   "lab": {
-   "hits": 28,
-   "brier": 0.632551,
-   "logloss": 1.047338
+   "hits": 37,
+   "brier": 0.647588,
+   "logloss": 1.067591
   },
   "blend": {
-   "hits": 27,
-   "brier": 0.620141,
-   "logloss": 1.030298
+   "hits": 35,
+   "brier": 0.652062,
+   "logloss": 1.074316
   },
-  "days": 3,
+  "days": 6,
   "interval": null
  },
  "live": true,
@@ -661,7 +721,8 @@
  ],
  "days": {
   "2026-12-29": 16,
-  "2026-12-30": 5
+  "2026-12-30": 5,
+  "2026-12-31": 0
  },
  "research": {
   "version": "context-v1",
@@ -1046,18 +1107,18 @@
    }
   },
   "forward": {
-   "n": 59,
-   "days": 3,
+   "n": 82,
+   "days": 6,
    "interval": null,
    "base": {
-    "hits": 27,
-    "brier": 0.620141,
-    "logloss": 1.030298
+    "hits": 35,
+    "brier": 0.652062,
+    "logloss": 1.074316
    },
    "test": {
-    "hits": 29,
-    "brier": 0.618696,
-    "logloss": 1.027476
+    "hits": 38,
+    "brier": 0.642845,
+    "logloss": 1.061239
    }
   },
   "coverage": {

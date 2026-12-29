@@ -1352,6 +1352,786 @@
      "t": "2026-12-29T00:00:50+03:00"
     }
    }
+  },
+  {
+   "id": "20261229-casa-pia-famalicao",
+   "key": [
+    "2026-12-29",
+    "POR1",
+    "casa-pia",
+    "famalicao"
+   ],
+   "code": "3409917",
+   "kickoff": "2026-12-29T21:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3222,
+    "X": 0.2785,
+    "2": 0.3992
+   },
+   "odds": {
+    "1": 2.49,
+    "X": 2.89,
+    "2": 2.2
+   },
+   "market": {
+    "1": 0.3341,
+    "X": 0.2813,
+    "2": 0.3846
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.12176,
+   "break_even": 0.454545,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-swansea-city-qpr",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "swansea-city",
+    "qpr"
+   ],
+   "code": "3414398",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4637,
+    "X": 0.2572,
+    "2": 0.2791
+   },
+   "odds": {
+    "1": 1.86,
+    "X": 3.14,
+    "2": 2.91
+   },
+   "market": {
+    "1": 0.4647,
+    "X": 0.2557,
+    "2": 0.2796
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.137518,
+   "break_even": 0.537634,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-norwich-city-charlton",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "norwich-city",
+    "charlton"
+   ],
+   "code": "3414399",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6606,
+    "X": 0.1965,
+    "2": 0.1429
+   },
+   "odds": {
+    "1": 1.32,
+    "X": 3.98,
+    "2": 5.15
+   },
+   "market": {
+    "1": 0.6734,
+    "X": 0.1898,
+    "2": 0.1368
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.128008,
+   "break_even": 0.757576,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-southampton-west-ham",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "southampton",
+    "west-ham"
+   ],
+   "code": "3414400",
+   "kickoff": "2026-12-29T23:15:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3671,
+    "X": 0.2434,
+    "2": 0.3896
+   },
+   "odds": {
+    "1": 2.3,
+    "X": 3.28,
+    "2": 2.17
+   },
+   "market": {
+    "1": 0.3662,
+    "X": 0.2427,
+    "2": 0.3911
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.154568,
+   "break_even": 0.460829,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-bristol-city-stoke",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "bristol-city",
+    "stoke"
+   ],
+   "code": "3414401",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.319,
+    "X": 0.2766,
+    "2": 0.4044
+   },
+   "odds": {
+    "1": 2.68,
+    "X": 2.94,
+    "2": 2.05
+   },
+   "market": {
+    "1": 0.3073,
+    "X": 0.276,
+    "2": 0.4167
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.17098,
+   "break_even": 0.487805,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-millwall-portsmouth",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "millwall",
+    "portsmouth"
+   ],
+   "code": "3414402",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4799,
+    "X": 0.2732,
+    "2": 0.2469
+   },
+   "odds": {
+    "1": 1.8,
+    "X": 2.96,
+    "2": 3.24
+   },
+   "market": {
+    "1": 0.481,
+    "X": 0.2733,
+    "2": 0.2457
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.13618,
+   "break_even": 0.555556,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-wrexham-blackburn-r",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "wrexham",
+    "blackburn-r"
+   ],
+   "code": "3414403",
+   "kickoff": "2026-12-29T21:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5522,
+    "X": 0.2525,
+    "2": 0.1953
+   },
+   "odds": {
+    "1": 1.56,
+    "X": 3.19,
+    "2": 4.05
+   },
+   "market": {
+    "1": 0.5627,
+    "X": 0.25,
+    "2": 0.1873
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.138568,
+   "break_even": 0.641026,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-burnley-lincoln-city",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "burnley",
+    "lincoln-city"
+   ],
+   "code": "3414404",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4546,
+    "X": 0.2688,
+    "2": 0.2766
+   },
+   "odds": {
+    "1": 1.97,
+    "X": 2.97,
+    "2": 2.8
+   },
+   "market": {
+    "1": 0.4354,
+    "X": 0.2726,
+    "2": 0.292
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.104438,
+   "break_even": 0.507614,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-birmingham-cardiff-city",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "birmingham",
+    "cardiff-city"
+   ],
+   "code": "3414405",
+   "kickoff": "2026-12-29T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5376,
+    "X": 0.2227,
+    "2": 0.2397
+   },
+   "odds": {
+    "1": 1.62,
+    "X": 3.54,
+    "2": 3.3
+   },
+   "market": {
+    "1": 0.5396,
+    "X": 0.2205,
+    "2": 0.2399
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.129088,
+   "break_even": 0.617284,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-middlesbrough-bolton",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "middlesbrough",
+    "bolton"
+   ],
+   "code": "3414406",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7259,
+    "X": 0.1605,
+    "2": 0.1136
+   },
+   "odds": {
+    "1": 1.21,
+    "X": 4.73,
+    "2": 6.22
+   },
+   "market": {
+    "1": 0.741,
+    "X": 0.1527,
+    "2": 0.1063
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.121661,
+   "break_even": 0.826446,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-derby-sheffield-united",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "derby",
+    "sheffield-united"
+   ],
+   "code": "3414407",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2948,
+    "X": 0.273,
+    "2": 0.4321
+   },
+   "odds": {
+    "1": 2.82,
+    "X": 2.97,
+    "2": 1.96
+   },
+   "market": {
+    "1": 0.2896,
+    "X": 0.2726,
+    "2": 0.4379
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.153084,
+   "break_even": 0.510204,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-watford-wolverhampton",
+   "key": [
+    "2026-12-29",
+    "ENG2",
+    "watford",
+    "wolverhampton"
+   ],
+   "code": "3414409",
+   "kickoff": "2026-12-29T22:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.1583,
+    "X": 0.208,
+    "2": 0.6337
+   },
+   "odds": {
+    "1": 4.83,
+    "X": 3.83,
+    "2": 1.36
+   },
+   "market": {
+    "1": 0.1488,
+    "X": 0.1992,
+    "2": 0.652
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.138168,
+   "break_even": 0.735294,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-everton-manchester-city",
+   "key": [
+    "2026-12-29",
+    "ENG1",
+    "everton",
+    "manchester-city"
+   ],
+   "code": "3414425",
+   "kickoff": "2026-12-29T23:15:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.1757,
+    "X": 0.2126,
+    "2": 0.6117
+   },
+   "odds": {
+    "1": 4.4,
+    "X": 3.76,
+    "2": 1.41
+   },
+   "market": {
+    "1": 0.1681,
+    "X": 0.2043,
+    "2": 0.6275
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.137503,
+   "break_even": 0.70922,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-tottenham-brighton",
+   "key": [
+    "2026-12-29",
+    "ENG1",
+    "tottenham",
+    "brighton"
+   ],
+   "code": "3414426",
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3274,
+    "X": 0.2785,
+    "2": 0.3941
+   },
+   "odds": {
+    "1": 2.48,
+    "X": 2.93,
+    "2": 2.19
+   },
+   "market": {
+    "1": 0.336,
+    "X": 0.2771,
+    "2": 0.3869
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.136921,
+   "break_even": 0.456621,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261229-hull-leeds",
+   "key": [
+    "2026-12-29",
+    "ENG1",
+    "hull",
+    "leeds"
+   ],
+   "code": "3414427",
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2222,
+    "X": 0.2733,
+    "2": 0.5046
+   },
+   "odds": {
+    "1": 3.74,
+    "X": 3.05,
+    "2": 1.65
+   },
+   "market": {
+    "1": 0.2067,
+    "X": 0.2639,
+    "2": 0.5294
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.16741,
+   "break_even": 0.606061,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-29T03:27:30+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2026-12-29T03:26:14+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-29T03:17:57+03:00"
+    }
+   }
   }
  ]
 }

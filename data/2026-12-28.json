@@ -2476,8 +2476,17 @@
    "away": {
     "name": "Arouca"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -2503,6 +2512,10 @@
     "predictions": {
      "source": "sportytrader",
      "t": "2026-12-28T17:55:09+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {

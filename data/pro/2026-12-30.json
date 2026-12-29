@@ -17,8 +17,8 @@
    ],
    "league": "ENG1",
    "code": "3416406",
-   "created": "2026-12-29T00:13:31+03:00",
-   "oddsAt": "2026-12-28T18:08:16+03:00",
+   "created": "2026-12-29T03:44:30+03:00",
+   "oddsAt": "2026-12-29T03:27:33+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -97,9 +97,9 @@
     0.021
    ],
    "odds": [
-    3.58,
-    3.5,
-    1.57
+    3.67,
+    3.52,
+    1.55
    ],
    "fav": 2,
    "fail": 0.526452,
@@ -115,9 +115,7 @@
     0.554659
    ],
    "drawGap": 0.030952,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
@@ -127,14 +125,16 @@
      {
       "missing": [],
       "key": 0,
-      "pos": 15,
+      "pos": 16,
       "pts": 16
      },
      {
-      "missing": [],
+      "missing": [
+       "Aaron Hickey"
+      ],
       "key": 0,
-      "pos": 6,
-      "pts": 25,
+      "pos": 7,
+      "pts": 26,
       "n": 38,
       "leaders": [
        {
@@ -378,8 +378,8 @@
    ],
    "league": "ENG1",
    "code": "3416412",
-   "created": "2026-12-29T00:13:31+03:00",
-   "oddsAt": "2026-12-28T18:08:16+03:00",
+   "created": "2026-12-29T03:44:30+03:00",
+   "oddsAt": "2026-12-29T03:27:33+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -458,9 +458,9 @@
     -0.052
    ],
    "odds": [
-    2.92,
-    3.24,
-    1.82
+    3.0,
+    3.26,
+    1.78
    ],
    "fav": 2,
    "fail": 0.556905,
@@ -476,9 +476,7 @@
     0.481567
    ],
    "drawGap": 0.019062,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
@@ -486,10 +484,15 @@
     },
     "sides": [
      {
-      "missing": [],
-      "key": 0,
-      "pos": 18,
-      "pts": 12,
+      "missing": [
+       "Ismaïla Sarr",
+       "Jean-Philippe Mateta",
+       "Chadi Riad",
+       "Ben Chilwell"
+      ],
+      "key": 1,
+      "pos": 19,
+      "pts": 13,
       "n": 38,
       "leaders": [
        {
@@ -508,12 +511,15 @@
         "starts": 29
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 21
      },
      {
-      "missing": [],
+      "missing": [
+       "Alex Tóth",
+       "Juanlu Sánchez"
+      ],
       "key": 0,
-      "pos": 11,
+      "pos": 12,
       "pts": 23,
       "n": 38,
       "leaders": [
@@ -758,8 +764,8 @@
    ],
    "league": "ENG1",
    "code": "3416409",
-   "created": "2026-12-29T00:13:31+03:00",
-   "oddsAt": "2026-12-28T18:08:16+03:00",
+   "created": "2026-12-29T03:44:30+03:00",
+   "oddsAt": "2026-12-29T03:27:33+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -838,8 +844,8 @@
     -0.036
    ],
    "odds": [
-    5.69,
-    4.06,
+    5.59,
+    4.02,
     1.29
    ],
    "fav": 2,
@@ -856,9 +862,7 @@
     0.609209
    ],
    "drawGap": 0.074982,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
@@ -866,9 +870,14 @@
     },
     "sides": [
      {
-      "missing": [],
-      "key": 0,
-      "pos": 17,
+      "missing": [
+       "Josh King",
+       "Oscar Bobb",
+       "Ryan Sessegnon",
+       "Benjamin Lecomte"
+      ],
+      "key": 1,
+      "pos": 18,
       "pts": 13,
       "n": 38,
       "leaders": [
@@ -888,13 +897,15 @@
         "starts": 29
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 1
      },
      {
-      "missing": [],
-      "key": 0,
+      "missing": [
+       "Bukayo Saka"
+      ],
+      "key": 1,
       "pos": 1,
-      "pts": 37,
+      "pts": 38,
       "n": 38,
       "leaders": [
        {
@@ -913,7 +924,7 @@
         "starts": 21
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 7
      }
     ],
     "external": null,
@@ -1138,8 +1149,8 @@
    ],
    "league": "ENG1",
    "code": "3416411",
-   "created": "2026-12-29T00:13:31+03:00",
-   "oddsAt": "2026-12-28T18:08:16+03:00",
+   "created": "2026-12-29T03:44:30+03:00",
+   "oddsAt": "2026-12-29T03:27:33+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -1218,9 +1229,9 @@
     -0.031
    ],
    "odds": [
-    1.35,
-    3.88,
-    4.83
+    1.36,
+    3.87,
+    4.78
    ],
    "fav": 0,
    "fail": 0.530843,
@@ -1236,9 +1247,7 @@
     0.374132
    ],
    "drawGap": 0.068434,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
@@ -1246,10 +1255,13 @@
     },
     "sides": [
      {
-      "missing": [],
-      "key": 0,
-      "pos": 20,
-      "pts": 11,
+      "missing": [
+       "Benjamin Šeško",
+       "Manuel Ugarte"
+      ],
+      "key": 1,
+      "pos": 17,
+      "pts": 14,
       "n": 38,
       "leaders": [
        {
@@ -1268,13 +1280,17 @@
         "starts": 29
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 11
      },
      {
-      "missing": [],
-      "key": 0,
-      "pos": 16,
-      "pts": 14,
+      "missing": [
+       "Brian Brobbey",
+       "Omar Alderete",
+       "Romaine Mundle"
+      ],
+      "key": 1,
+      "pos": 15,
+      "pts": 17,
       "n": 38,
       "leaders": [
        {
@@ -1293,7 +1309,7 @@
         "starts": 33
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 8
      }
     ],
     "external": null,
@@ -1518,8 +1534,8 @@
    ],
    "league": "ENG1",
    "code": "3416408",
-   "created": "2026-12-29T00:13:31+03:00",
-   "oddsAt": "2026-12-28T18:08:16+03:00",
+   "created": "2026-12-29T03:44:30+03:00",
+   "oddsAt": "2026-12-29T03:27:33+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -1598,9 +1614,9 @@
     0.009
    ],
    "odds": [
-    2.24,
-    3.39,
-    2.18
+    2.23,
+    3.38,
+    2.19
    ],
    "fav": 2,
    "fail": 0.718797,
@@ -1616,9 +1632,7 @@
     0.319718
    ],
    "drawGap": 0.03337,
-   "reasons": [
-    "Güncel oran yok"
-   ],
+   "reasons": [],
    "info": {
     "official": {
      "name": "",
@@ -1626,10 +1640,12 @@
     },
     "sides": [
      {
-      "missing": [],
-      "key": 0,
-      "pos": 7,
-      "pts": 25,
+      "missing": [
+       "Amadou Onana"
+      ],
+      "key": 1,
+      "pos": 5,
+      "pts": 28,
       "n": 38,
       "leaders": [
        {
@@ -1648,13 +1664,21 @@
         "starts": 21
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 2
      },
      {
-      "missing": [],
-      "key": 0,
+      "missing": [
+       "Bradley Barcola",
+       "Cody Gakpo",
+       "Hugo Ekitiké",
+       "Ryan Gravenberch",
+       "Conor Bradley",
+       "Virgil van Dijk",
+       "Vítězslav Jaroš"
+      ],
+      "key": 2,
       "pos": 4,
-      "pts": 29,
+      "pts": 30,
       "n": 38,
       "leaders": [
        {
@@ -1673,7 +1697,7 @@
         "starts": 23
        }
       ],
-      "missingGoals": 0
+      "missingGoals": 29
      }
     ],
     "external": null,

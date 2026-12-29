@@ -240,8 +240,17 @@
    "away": {
     "name": "Leeds Utd"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -273,6 +282,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-26T15:02:34+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -2719,8 +2732,17 @@
    "away": {
     "name": "Sunderland"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     2
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -2756,6 +2778,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-26T15:02:34+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -5097,8 +5123,17 @@
    "away": {
     "name": "Brighton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     4
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -5122,6 +5157,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-26T15:04:30+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -9855,8 +9894,17 @@
    "away": {
     "name": "Bournemouth"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -9884,6 +9932,10 @@
     "predictions": {
      "source": "sportytrader",
      "t": "2026-12-26T15:02:34+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -12365,8 +12417,17 @@
    "away": {
     "name": "Liverpool"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
     "Maç başladı/bitti – son bülten verisi"
@@ -12399,6 +12460,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-26T19:45:58+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -14682,8 +14747,17 @@
    "away": {
     "name": "Man. City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     1,
+     2
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -14713,6 +14787,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-26T22:39:50+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -17147,8 +17225,17 @@
    "away": {
     "name": "Burnley"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -17176,6 +17263,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-26T15:04:29+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -19578,8 +19669,17 @@
    "away": {
     "name": "Middlesbrough"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -19611,6 +19711,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-26T15:03:25+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -26821,8 +26925,17 @@
    "away": {
     "name": "Southampton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -26850,6 +26963,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-26T15:03:25+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -32923,8 +33040,17 @@
    "away": {
     "name": "Watford"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     4,
+     4
+    ],
+    "ht": [
+     3,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -32952,6 +33078,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-26T15:03:25+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -35249,8 +35379,17 @@
    "away": {
     "name": "Derby County"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -35278,6 +35417,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-26T15:04:30+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -37669,8 +37812,17 @@
    "away": {
     "name": "Bristol City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -37702,6 +37854,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-26T15:03:25+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -40121,8 +40277,17 @@
    "away": {
     "name": "Wrexham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -40146,6 +40311,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-26T15:04:29+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -49540,8 +49709,17 @@
    "away": {
     "name": "Charleroi"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -49569,6 +49747,10 @@
     "predictions": {
      "source": "sportytrader",
      "t": "2026-12-26T15:02:34+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -51962,8 +52144,17 @@
    "away": {
     "name": "Cercle Brugge"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -51987,6 +52178,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-26T15:04:28+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -56433,8 +56628,17 @@
    "away": {
     "name": "SK Beveren"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -56456,6 +56660,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-26T22:40:32+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-29T03:17:56+03:00"
     }
    },
    "odds": {
@@ -62754,8 +62962,17 @@
    "away": {
     "name": "Motherwell"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -65237,8 +65454,17 @@
    "away": {
     "name": "St. Mirren"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -67592,8 +67818,17 @@
    "away": {
     "name": "Dundee Utd"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -70038,8 +70273,17 @@
    "away": {
     "name": "Aberdeen"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     3
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -72463,8 +72707,17 @@
    "away": {
     "name": "Rangers"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     4
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -74802,8 +75055,17 @@
    "away": {
     "name": "Raith Rovers"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -77244,8 +77506,17 @@
    "away": {
     "name": "Stenhousemuir"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": [
+     2,
+     2
+    ]
+   },
    "flags": [
     "Maç başladı/bitti – son bülten verisi"
    ],
@@ -231250,8 +231521,17 @@
    "away": {
     "name": "Colchester"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -239435,8 +239715,17 @@
    "away": {
     "name": "Stockport"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     2
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -241471,8 +241760,17 @@
    "away": {
     "name": "Walsall"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -249412,8 +249710,17 @@
    "away": {
     "name": "Port Vale"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
@@ -253424,8 +253731,17 @@
    "away": {
     "name": "Northampton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     0
+    ],
+    "ht": [
+     3,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -259685,8 +260001,17 @@
    "away": {
     "name": "Gillingham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -296299,8 +296624,17 @@
    "away": {
     "name": "Blackpool"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
@@ -314269,8 +314603,17 @@
    "away": {
     "name": "Wimbledon"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     4,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
@@ -324350,8 +324693,17 @@
    "away": {
     "name": "Barnsley"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     3
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -328636,8 +328988,17 @@
    "away": {
     "name": "Cambridge"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -332677,8 +333038,17 @@
    "away": {
     "name": "Plymouth"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     2
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -334872,8 +335242,17 @@
    "away": {
     "name": "Wycombe"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -345205,8 +345584,17 @@
    "away": {
     "name": "Rochdale"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     3
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -349490,8 +349878,17 @@
    "away": {
     "name": "Grimsby Town"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -357706,8 +358103,17 @@
    "away": {
     "name": "Swindon Town"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
@@ -368208,8 +368614,17 @@
    "away": {
     "name": "Reading"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     3
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
@@ -374241,8 +374656,17 @@
    "away": {
     "name": "Accrington"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     0
+    ],
+    "ht": [
+     3,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez",
