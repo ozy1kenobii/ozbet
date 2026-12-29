@@ -17,8 +17,8 @@
    ],
    "league": "ENG1",
    "code": "3416406",
-   "created": "2026-12-29T06:01:12+03:00",
-   "oddsAt": "2026-12-29T05:47:42+03:00",
+   "created": "2026-12-29T17:25:21+03:00",
+   "oddsAt": "2026-12-29T17:06:09+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -97,8 +97,8 @@
     0.021
    ],
    "odds": [
-    3.67,
-    3.52,
+    3.66,
+    3.53,
     1.55
    ],
    "fav": 2,
@@ -118,8 +118,11 @@
    "reasons": [],
    "info": {
     "official": {
-     "name": "",
-     "fouls": null
+     "name": "J Smith",
+     "fouls": {
+      "n": 5,
+      "mean": 20.8
+     }
     },
     "sides": [
      {
@@ -129,9 +132,7 @@
       "pts": 16
      },
      {
-      "missing": [
-       "Aaron Hickey"
-      ],
+      "missing": [],
       "key": 0,
       "pos": 7,
       "pts": 26,
@@ -378,8 +379,8 @@
    ],
    "league": "ENG1",
    "code": "3416412",
-   "created": "2026-12-29T06:01:12+03:00",
-   "oddsAt": "2026-12-29T05:47:42+03:00",
+   "created": "2026-12-29T17:25:21+03:00",
+   "oddsAt": "2026-12-29T17:06:09+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -458,8 +459,8 @@
     -0.052
    ],
    "odds": [
-    3.0,
-    3.26,
+    3.03,
+    3.25,
     1.78
    ],
    "fav": 2,
@@ -479,18 +480,20 @@
    "reasons": [],
    "info": {
     "official": {
-     "name": "",
-     "fouls": null
+     "name": "A Kitchen",
+     "fouls": {
+      "n": 7,
+      "mean": 24.0
+     },
+     "full": "Andrew Kitchen",
+     "n": 4,
+     "cards": 3.75,
+     "pen": 0.25
     },
     "sides": [
      {
-      "missing": [
-       "Ismaïla Sarr",
-       "Jean-Philippe Mateta",
-       "Chadi Riad",
-       "Ben Chilwell"
-      ],
-      "key": 1,
+      "missing": [],
+      "key": 0,
       "pos": 19,
       "pts": 13,
       "n": 38,
@@ -511,13 +514,10 @@
         "starts": 29
        }
       ],
-      "missingGoals": 21
+      "missingGoals": 0
      },
      {
-      "missing": [
-       "Alex Tóth",
-       "Juanlu Sánchez"
-      ],
+      "missing": [],
       "key": 0,
       "pos": 12,
       "pts": 23,
@@ -764,8 +764,8 @@
    ],
    "league": "ENG1",
    "code": "3416409",
-   "created": "2026-12-29T06:01:12+03:00",
-   "oddsAt": "2026-12-29T05:47:42+03:00",
+   "created": "2026-12-29T17:25:21+03:00",
+   "oddsAt": "2026-12-29T17:06:09+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -844,7 +844,7 @@
     -0.036
    ],
    "odds": [
-    5.59,
+    5.63,
     4.02,
     1.29
    ],
@@ -865,18 +865,20 @@
    "reasons": [],
    "info": {
     "official": {
-     "name": "",
-     "fouls": null
+     "name": "C Pawson",
+     "fouls": {
+      "n": 52,
+      "mean": 22.38
+     },
+     "full": "Craig Pawson",
+     "n": 19,
+     "cards": 3.05,
+     "pen": 0.21
     },
     "sides": [
      {
-      "missing": [
-       "Josh King",
-       "Oscar Bobb",
-       "Ryan Sessegnon",
-       "Benjamin Lecomte"
-      ],
-      "key": 1,
+      "missing": [],
+      "key": 0,
       "pos": 18,
       "pts": 13,
       "n": 38,
@@ -897,13 +899,11 @@
         "starts": 29
        }
       ],
-      "missingGoals": 1
+      "missingGoals": 0
      },
      {
-      "missing": [
-       "Bukayo Saka"
-      ],
-      "key": 1,
+      "missing": [],
+      "key": 0,
       "pos": 1,
       "pts": 38,
       "n": 38,
@@ -924,7 +924,7 @@
         "starts": 21
        }
       ],
-      "missingGoals": 7
+      "missingGoals": 0
      }
     ],
     "external": null,
@@ -1149,8 +1149,8 @@
    ],
    "league": "ENG1",
    "code": "3416411",
-   "created": "2026-12-29T06:01:12+03:00",
-   "oddsAt": "2026-12-29T05:47:42+03:00",
+   "created": "2026-12-29T17:25:21+03:00",
+   "oddsAt": "2026-12-29T17:06:09+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -1229,9 +1229,9 @@
     -0.031
    ],
    "odds": [
-    1.37,
-    3.85,
-    4.73
+    1.38,
+    3.81,
+    4.62
    ],
    "fav": 0,
    "fail": 0.530843,
@@ -1250,16 +1250,20 @@
    "reasons": [],
    "info": {
     "official": {
-     "name": "",
-     "fouls": null
+     "name": "S Attwell",
+     "fouls": {
+      "n": 54,
+      "mean": 21.89
+     },
+     "full": "Stuart Attwell",
+     "n": 25,
+     "cards": 4.76,
+     "pen": 0.28
     },
     "sides": [
      {
-      "missing": [
-       "Benjamin Šeško",
-       "Manuel Ugarte"
-      ],
-      "key": 1,
+      "missing": [],
+      "key": 0,
       "pos": 17,
       "pts": 14,
       "n": 38,
@@ -1280,15 +1284,11 @@
         "starts": 29
        }
       ],
-      "missingGoals": 11
+      "missingGoals": 0
      },
      {
-      "missing": [
-       "Brian Brobbey",
-       "Omar Alderete",
-       "Romaine Mundle"
-      ],
-      "key": 1,
+      "missing": [],
+      "key": 0,
       "pos": 15,
       "pts": 17,
       "n": 38,
@@ -1309,7 +1309,7 @@
         "starts": 33
        }
       ],
-      "missingGoals": 8
+      "missingGoals": 0
      }
     ],
     "external": null,
@@ -1534,8 +1534,8 @@
    ],
    "league": "ENG1",
    "code": "3416408",
-   "created": "2026-12-29T06:01:12+03:00",
-   "oddsAt": "2026-12-29T05:47:42+03:00",
+   "created": "2026-12-29T17:25:21+03:00",
+   "oddsAt": "2026-12-29T17:06:09+03:00",
    "baseAt": "2026-12-28T18:18:01+03:00",
    "models": {
     "Lig": [
@@ -1635,15 +1635,20 @@
    "reasons": [],
    "info": {
     "official": {
-     "name": "",
-     "fouls": null
+     "name": "A Madley",
+     "fouls": {
+      "n": 52,
+      "mean": 23.42
+     },
+     "full": "Andy Madley",
+     "n": 19,
+     "cards": 3.79,
+     "pen": 0.26
     },
     "sides": [
      {
-      "missing": [
-       "Amadou Onana"
-      ],
-      "key": 1,
+      "missing": [],
+      "key": 0,
       "pos": 5,
       "pts": 28,
       "n": 38,
@@ -1664,19 +1669,11 @@
         "starts": 21
        }
       ],
-      "missingGoals": 2
+      "missingGoals": 0
      },
      {
-      "missing": [
-       "Bradley Barcola",
-       "Cody Gakpo",
-       "Hugo Ekitiké",
-       "Ryan Gravenberch",
-       "Conor Bradley",
-       "Virgil van Dijk",
-       "Vítězslav Jaroš"
-      ],
-      "key": 2,
+      "missing": [],
+      "key": 0,
       "pos": 4,
       "pts": 30,
       "n": 38,
@@ -1697,7 +1694,7 @@
         "starts": 23
        }
       ],
-      "missingGoals": 29
+      "missingGoals": 0
      }
     ],
     "external": null,
