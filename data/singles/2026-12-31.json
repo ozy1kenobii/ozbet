@@ -208,6 +208,58 @@
      "t": "2026-12-29T17:15:23+03:00"
     }
    }
+  },
+  {
+   "id": "20261231-al-ittihad-al-taawoun",
+   "key": [
+    "2026-12-31",
+    "suudi arabistan pro lig",
+    "al-ittihad",
+    "al-taawoun"
+   ],
+   "code": "3418707",
+   "kickoff": "2026-12-31T20:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.661,
+    "X": 0.1924,
+    "2": 0.1466
+   },
+   "odds": {
+    "1": 1.31,
+    "X": 3.73,
+    "2": 4.59
+   },
+   "market": {
+    "1": 0.661,
+    "X": 0.1924,
+    "2": 0.1466
+   },
+   "basis": "piyasa",
+   "confidence": "yüksek",
+   "ev": -0.13409,
+   "break_even": 0.763359,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-30T04:17:57+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-30T04:08:44+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-30T04:16:03+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-30T04:08:44+03:00"
+    }
+   }
   }
  ]
 }
