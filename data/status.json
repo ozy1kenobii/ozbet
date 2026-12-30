@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T16:17:28+03:00",
+ "generated_at": "2026-12-30T21:05:41+03:00",
  "run_label": "18:30",
  "sources": [
   {
    "id": "nesine_results",
    "name": "Nesine (sonuçlar)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": "Devre dışı: robots.txt sonuç sayfalarına otomatik erişimi yasaklıyor.",
    "items": 0
   },
@@ -14,7 +14,7 @@
    "id": "flashscore",
    "name": "Flashscore (fikstür, sonuç, eksik oyuncu)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": "Devre dışı: kullanım şartları otomatik istek ve veri çıkarmayı yasaklıyor (md. 2.9-2.10).",
    "items": 0
   },
@@ -22,7 +22,7 @@
    "id": "forebet",
    "name": "Forebet (matematiksel tahmin)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": "Devre dışı: site Cloudflare bot doğrulamasıyla korunuyor (her istekte HTTP 403) ve veri çekilmeyecek kaynaklar listesinde; koruma aşılmaz.",
    "items": 0
   },
@@ -30,7 +30,7 @@
    "id": "soccerstats",
    "name": "SoccerStats (lig istatistik eğilimi)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır.",
    "items": 0
   },
@@ -38,7 +38,7 @@
    "id": "soccerstats_tr2",
    "name": "SoccerStats sonuçlar (1. Lig geçmişi)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": "Devre dışı: sitenin Cloudflare güvenlik duvarı GitHub Actions isteklerini HTTP 403 ile engelliyor; engel aşılmaz. Engellenmeyen ağda OZBET_ENABLE_SOURCES=soccerstats ile açılır. 1. Lig geçmişi TFF'den geliyor.",
    "items": 0
   },
@@ -46,7 +46,7 @@
    "id": "api_football",
    "name": "API-Football (yedek, anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": "Ücretsiz modda API_FOOTBALL_KEY kullanılmaz.",
    "items": 0
   },
@@ -54,23 +54,23 @@
    "id": "nesine",
    "name": "Nesine iddaa bülteni (kod, MBS, oran)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:06:39+03:00",
+   "fetched_at": "2026-12-30T20:56:17+03:00",
    "note": null,
-   "items": 78
+   "items": 55
   },
   {
    "id": "iddaa",
    "name": "iddaa.com resmi bülten (oran, MBS)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:06:44+03:00",
+   "fetched_at": "2026-12-30T20:56:18+03:00",
    "note": null,
-   "items": 67
+   "items": 55
   },
   {
    "id": "football_data_fixtures",
    "name": "football-data.co.uk fixtures.csv (oran yedeği)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:06:46+03:00",
+   "fetched_at": "2026-12-30T20:56:19+03:00",
    "note": null,
    "items": 14
   },
@@ -78,7 +78,7 @@
    "id": "football_data_history",
    "name": "football-data.co.uk (geçmiş sonuçlar + oranlar)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:07:33+03:00",
+   "fetched_at": "2026-12-30T20:57:07+03:00",
    "note": null,
    "items": 16603
   },
@@ -86,7 +86,7 @@
    "id": "understat",
    "name": "Understat (xG, 5 büyük lig)",
    "status": "missing",
-   "fetched_at": "2026-12-30T16:07:34+03:00",
+   "fetched_at": "2026-12-30T20:57:08+03:00",
    "note": "Maintenance: understat bakımda (site 'We will come back soon' sayfası döndürüyor)",
    "items": 0
   },
@@ -94,7 +94,7 @@
    "id": "tff_tr2",
    "name": "TFF sonuçlar (1. Lig güncel sezon; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:07:49+03:00",
+   "fetched_at": "2026-12-30T20:57:16+03:00",
    "note": null,
    "items": 190
   },
@@ -102,7 +102,7 @@
    "id": "archive_history",
    "name": "Birikimli sonuç arşivi (modele giren ligler)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:07:49+03:00",
+   "fetched_at": "2026-12-30T20:57:16+03:00",
    "note": "Henüz eşik altında: BEL1 10/60, ESP1 10/60, GER1 9/60, GER2 9/60, GRE1 7/60, ITA1 12/60, ITA2 10/60, NED1 9/60, POR1 9/60, SCO1 3/60, TR1 9/60",
    "items": 0
   },
@@ -110,7 +110,7 @@
    "id": "api_football_history",
    "name": "API-Football geçmiş (1. Lig vb., anahtar gerekir)",
    "status": "skipped",
-   "fetched_at": "2026-12-30T16:07:49+03:00",
+   "fetched_at": "2026-12-30T20:57:16+03:00",
    "note": "Ücretsiz modda API_FOOTBALL_KEY kullanılmaz.",
    "items": 0
   },
@@ -118,15 +118,15 @@
    "id": "tff_referees",
    "name": "TFF hakem atamaları (Süper Lig; Kaynak: TFF (tff.org))",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:11:15+03:00",
-   "note": "49 maç hakemi okundu; 44 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
-   "items": 49
+   "fetched_at": "2026-12-30T21:00:39+03:00",
+   "note": "144 maç hakemi okundu; 128 geçmiş satıra, 0 bugünkü maça eklendi. Kaynak: TFF (tff.org)",
+   "items": 144
   },
   {
    "id": "clubelo",
    "name": "ClubElo (kulüp Elo puanları, lig-arası düzeltme)",
    "status": "missing",
-   "fetched_at": "2026-12-30T16:14:43+03:00",
+   "fetched_at": "2026-12-30T21:04:08+03:00",
    "note": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-30 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0",
    "items": 0
   },
@@ -134,7 +134,7 @@
    "id": "transfermarkt",
    "name": "Transfermarkt (sakatlık listesi)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:14:47+03:00",
+   "fetched_at": "2026-12-30T21:04:11+03:00",
    "note": null,
    "items": 16
   },
@@ -142,15 +142,15 @@
    "id": "news_rss",
    "name": "Haber akışları (RSS/Atom: A Spor, NTV Spor, Fotomaç, TRT, AA, ESPN, Sky...)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:14:59+03:00",
-   "note": "11 akış okundu; okunamayan: guardian_football(Blocked)",
-   "items": 20
+   "fetched_at": "2026-12-30T21:04:21+03:00",
+   "note": "10 akış okundu; okunamayan: espn_soccer(Blocked), guardian_football(Blocked)",
+   "items": 27
   },
   {
    "id": "sportytrader",
    "name": "SportyTrader (uzman tahmini)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:15:47+03:00",
+   "fetched_at": "2026-12-30T21:04:24+03:00",
    "note": null,
    "items": 12
   },
@@ -158,7 +158,7 @@
    "id": "freesupertips",
    "name": "FreeSuperTips (ipucu)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:16:05+03:00",
+   "fetched_at": "2026-12-30T21:04:25+03:00",
    "note": null,
    "items": 7
   },
@@ -166,7 +166,7 @@
    "id": "sharp_edge",
    "name": "Keskin piyasa farkı (iddaa × Pinnacle/Betfair adil olasılık; hipotez, kanıtlanmış kazanç değil)",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:16:13+03:00",
+   "fetched_at": "2026-12-30T21:04:32+03:00",
    "note": "13 maç kıyaslandı (betfair 13); 0 maçta fark eşiği aşıldı. Referans oranlar fixtures.csv'nin son güncellemesine aittir (anlık değil).",
    "items": 13
   },
@@ -174,8 +174,8 @@
    "id": "pipeline",
    "name": "OZBET işleme",
    "status": "ok",
-   "fetched_at": "2026-12-30T16:17:26+03:00",
-   "note": "Eşlenemeyen lig adları (ilk 15): BAE - Arap Körfez Ligi, Cezayir 1. Lig, Cezayir 2.Lig, Merkez Batı, Fas Premier Ligi, Irak Ligi, Jamaika Premier Lig, Kuzey İrlanda Premiership, Portekiz 2. Lig, Ruanda Ulusal Lig, Suudi Arabistan 1. Lig, Tanzanya Premier Lig, Uganda Premier Ligi, Umman Ligi, Zambiya Süper Lig, Grup A, Zambiya Süper Lig, Grup B",
+   "fetched_at": "2026-12-30T21:05:40+03:00",
+   "note": "Eşlenemeyen lig adları (ilk 15): Cezayir 1. Lig, Fas Premier Ligi, Jamaika Premier Lig, Kuzey İrlanda Premiership, Portekiz 2. Lig, İngiltere Premier Lig Günlük Bahisler, İspanya 3. Federasyon",
    "items": 67
   }
  ],
@@ -332,7 +332,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "iddaa": {
@@ -354,7 +354,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "football_data_fixtures": {
@@ -375,8 +375,8 @@
      "ok"
     ],
     "streak": 0,
-    "ok_rate": 0.738,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "ok_rate": 0.762,
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "football_data_history": {
@@ -398,7 +398,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "understat": {
@@ -442,7 +442,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "archive_history": {
@@ -464,7 +464,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "api_football_history": {
@@ -508,7 +508,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "clubelo": {
@@ -538,7 +538,6 @@
      "partial",
      "partial",
      "partial",
-     "partial",
      "missing",
      "ok",
      "ok",
@@ -548,11 +547,12 @@
      "missing",
      "missing",
      "missing",
+     "ok",
      "ok"
     ],
     "streak": 0,
-    "ok_rate": 0.095,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "ok_rate": 0.119,
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "news_rss": {
@@ -560,7 +560,7 @@
      "partial",
      "partial",
      "partial",
-     "partial",
+     "ok",
      "ok",
      "ok",
      "ok",
@@ -573,8 +573,8 @@
      "ok"
     ],
     "streak": 0,
-    "ok_rate": 0.452,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "ok_rate": 0.476,
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "sportytrader": {
@@ -596,7 +596,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "freesupertips": {
@@ -618,12 +618,12 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "sharp_edge": {
     "history": [
-     "skipped",
+     "ok",
      "ok",
      "ok",
      "ok",
@@ -640,7 +640,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    },
    "pipeline": {
@@ -662,7 +662,7 @@
     ],
     "streak": 0,
     "ok_rate": 1.0,
-    "last_ok": "2026-12-30T16:17:28+03:00",
+    "last_ok": "2026-12-30T21:05:41+03:00",
     "level": "ok"
    }
   },
@@ -689,12 +689,12 @@
   "team_match_pct": 0.964,
   "odds_coverage_pct": 1.0,
   "model_coverage_pct": 1.0,
-  "cross_source_match_pct": 0.946,
+  "cross_source_match_pct": 1.0,
   "cross_source": {
-   "pct": 0.946,
-   "joined": 35,
-   "nesine": 48,
-   "iddaa": 37
+   "pct": 1.0,
+   "joined": 25,
+   "nesine": 25,
+   "iddaa": 25
   },
   "unmatched_teams": {
    "POR1": [
@@ -702,62 +702,51 @@
    ]
   },
   "unknown_leagues": [
-   "BAE - Arap Körfez Ligi",
    "Cezayir 1. Lig",
-   "Cezayir 2.Lig, Merkez Batı",
    "Fas Premier Ligi",
-   "Irak Ligi",
    "Jamaika Premier Lig",
    "Kuzey İrlanda Premiership",
    "Portekiz 2. Lig",
-   "Ruanda Ulusal Lig",
-   "Suudi Arabistan 1. Lig",
-   "Tanzanya Premier Lig",
-   "Uganda Premier Ligi",
-   "Umman Ligi",
-   "Zambiya Süper Lig, Grup A",
-   "Zambiya Süper Lig, Grup B",
-   "Ürdün Pro Ligi",
    "İngiltere Premier Lig Günlük Bahisler",
    "İspanya 3. Federasyon"
   ],
   "validation": {
-   "eksik_1x2": 3
+   "eksik_1x2": 2
   },
   "market_map": {
    "half": {
     "n": 13,
     "mse": {
-     "36=HT": 0.00577,
-     "36=2H": 0.00331
+     "36=HT": 0.00595,
+     "36=2H": 0.0035
     },
     "decision": "36=2H"
    },
    "team": {
     "n": 13,
     "mse": {
-     "603=H": 0.00831,
-     "603=A": 0.12197
+     "603=H": 0.00882,
+     "603=A": 0.11875
     },
     "decision": "603=H"
    },
    "hcp": {
     "n": 12,
     "mse": {
-     "sov=ev": 0.00276,
-     "sov=dep": 0.10668
+     "sov=ev": 0.00303,
+     "sov=dep": 0.10362
     },
     "decision": "sov=ev"
    },
    "mskg": {
     "n": 13,
     "mse": {
-     "698": 0.00123,
-     "699": 0.01612
+     "698": 0.00132,
+     "699": 0.01598
     },
     "decision": "698"
    },
-   "added_odds": 913
+   "added_odds": 781
   }
  }
 }
