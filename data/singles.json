@@ -4,8 +4,8 @@
  "to": "2026-12-31",
  "files": 30,
  "excluded": {
-  "live": 39,
-  "invalid": 25
+  "invalid": 25,
+  "live": 39
  },
  "archive": {
   "n": 480,

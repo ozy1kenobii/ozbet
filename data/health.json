@@ -1,113 +1,6 @@
 {
 "runs": [
 {
-"t": "2026-12-23T20:44:11+03:00",
-"label": "18:30",
-"inputs": {
-"xg": false,
-"elo": false,
-"consensus_sources": 2,
-"squad": false,
-"news": false
-},
-"sources": {
-"nesine_results": [
-"skipped",
-0
-],
-"flashscore": [
-"skipped",
-0
-],
-"forebet": [
-"skipped",
-0
-],
-"soccerstats": [
-"skipped",
-0
-],
-"soccerstats_tr2": [
-"skipped",
-0
-],
-"api_football": [
-"skipped",
-0
-],
-"nesine": [
-"ok",
-55
-],
-"iddaa": [
-"ok",
-52
-],
-"football_data_fixtures": [
-"ok",
-7
-],
-"football_data_history": [
-"ok",
-16519
-],
-"understat": [
-"missing",
-0
-],
-"tff_tr2": [
-"ok",
-190
-],
-"archive_history": [
-"ok",
-0
-],
-"api_football_history": [
-"skipped",
-0
-],
-"tff_referees": [
-"ok",
-144
-],
-"clubelo": [
-"missing",
-0
-],
-"transfermarkt": [
-"partial",
-0
-],
-"news_rss": [
-"partial",
-0
-],
-"sportytrader": [
-"ok",
-4
-],
-"freesupertips": [
-"ok",
-20
-],
-"sharp_edge": [
-"ok",
-4
-],
-"pipeline": [
-"ok",
-71
-]
-},
-"quality": {
-"league_mapped_pct": 0.056,
-"team_match_pct": 0.75,
-"odds_coverage_pct": 1.0,
-"cross_source_match_pct": 0.786
-}
-},
-{
 "t": "2026-12-24T00:01:14+03:00",
 "label": "18:30",
 "inputs": {
@@ -4457,6 +4350,113 @@
 "tff_referees": [
 "ok",
 64
+],
+"clubelo": [
+"missing",
+0
+],
+"transfermarkt": [
+"missing",
+0
+],
+"news_rss": [
+"ok",
+10
+],
+"sportytrader": [
+"ok",
+12
+],
+"freesupertips": [
+"ok",
+20
+],
+"sharp_edge": [
+"ok",
+25
+],
+"pipeline": [
+"ok",
+64
+]
+},
+"quality": {
+"league_mapped_pct": 0.219,
+"team_match_pct": 0.929,
+"odds_coverage_pct": 1.0,
+"cross_source_match_pct": 0.905
+}
+},
+{
+"t": "2027-01-01T01:59:31+03:00",
+"label": "08:30",
+"inputs": {
+"xg": false,
+"elo": false,
+"consensus_sources": 2,
+"squad": false,
+"news": true
+},
+"sources": {
+"nesine_results": [
+"skipped",
+0
+],
+"flashscore": [
+"skipped",
+0
+],
+"forebet": [
+"skipped",
+0
+],
+"soccerstats": [
+"skipped",
+0
+],
+"soccerstats_tr2": [
+"skipped",
+0
+],
+"api_football": [
+"skipped",
+0
+],
+"nesine": [
+"ok",
+403
+],
+"iddaa": [
+"ok",
+403
+],
+"football_data_fixtures": [
+"ok",
+32
+],
+"football_data_history": [
+"ok",
+16658
+],
+"understat": [
+"missing",
+0
+],
+"tff_tr2": [
+"ok",
+190
+],
+"archive_history": [
+"ok",
+0
+],
+"api_football_history": [
+"skipped",
+0
+],
+"tff_referees": [
+"ok",
+104
 ],
 "clubelo": [
 "missing",
