@@ -1,6 +1,34 @@
 {
  "checks": [
   {
+   "id": "20261230-newcastle-nottingham-f",
+   "state": "candidate"
+  },
+  {
+   "id": "20261230-ipswich-town-chelsea",
+   "state": "candidate"
+  },
+  {
+   "id": "20261229-wrexham-blackburn-r",
+   "state": "candidate"
+  },
+  {
+   "id": "20261229-burnley-lincoln-city",
+   "state": "candidate"
+  },
+  {
+   "id": "20261229-norwich-city-charlton",
+   "state": "candidate"
+  },
+  {
+   "id": "20261229-swansea-city-qpr",
+   "state": "candidate"
+  },
+  {
+   "id": "20261229-birmingham-cardiff-city",
+   "state": "candidate"
+  },
+  {
    "id": "20261228-maritimo-braga",
    "state": "candidate"
   },
@@ -511,35 +539,38 @@
  ],
  "counts": {
   "excluded": 6,
-  "missing": 141,
-  "candidate": 121,
+  "candidate": 128,
+  "missing": 119,
   "matched": 5,
   "time": 1
  },
  "forward": {
-  "n": 82,
+  "n": 97,
   "market": {
-   "hits": 35,
-   "brier": 0.654798,
-   "logloss": 1.078804
+   "hits": 45,
+   "brier": 0.636609,
+   "logloss": 1.052491
   },
   "old": {
-   "hits": 35,
-   "brier": 0.65238,
-   "logloss": 1.074382
+   "hits": 45,
+   "brier": 0.635234,
+   "logloss": 1.04981
   },
   "lab": {
-   "hits": 37,
-   "brier": 0.647588,
-   "logloss": 1.067591
+   "hits": 43,
+   "brier": 0.647174,
+   "logloss": 1.067401
   },
   "blend": {
-   "hits": 35,
-   "brier": 0.652062,
-   "logloss": 1.074316
+   "hits": 44,
+   "brier": 0.635688,
+   "logloss": 1.050763
   },
-  "days": 6,
-  "interval": null
+  "days": 8,
+  "interval": [
+   -0.00569,
+   0.00356
+  ]
  },
  "live": true,
  "historical": {
@@ -697,8 +728,8 @@
  ],
  "days": {
   "2026-12-31": 0,
-  "2027-01-01": 0,
-  "2027-01-02": 0
+  "2027-01-01": 12,
+  "2027-01-02": 22
  },
  "research": {
   "version": "context-v1",
@@ -1084,18 +1115,21 @@
    }
   },
   "forward": {
-   "n": 82,
-   "days": 6,
-   "interval": null,
+   "n": 97,
+   "days": 8,
+   "interval": [
+    -0.01898,
+    0.0074
+   ],
    "base": {
-    "hits": 35,
-    "brier": 0.652062,
-    "logloss": 1.074316
+    "hits": 44,
+    "brier": 0.635688,
+    "logloss": 1.050763
    },
    "test": {
-    "hits": 38,
-    "brier": 0.642845,
-    "logloss": 1.061239
+    "hits": 47,
+    "brier": 0.629934,
+    "logloss": 1.043153
    }
   },
   "coverage": {

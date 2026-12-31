@@ -80,62 +80,65 @@
  },
  "locked": {
   "n": 148,
-  "settled": 65,
-  "missing": 83,
+  "settled": 80,
+  "missing": 68,
   "void": 0,
   "conflict": 0,
-  "hits": 28,
-  "net": -17.57,
-  "roi": -0.270308,
-  "days": 6,
-  "interval": null,
-  "paired": 65,
-  "same_favorite": 65,
+  "hits": 38,
+  "net": -15.46,
+  "roi": -0.19325,
+  "days": 8,
+  "interval": [
+   -0.35559,
+   -0.028
+  ],
+  "paired": 80,
+  "same_favorite": 80,
   "metrics": {
    "forecast": [
-    0.645534,
-    1.067114
+    0.626028,
+    1.038682
    ],
    "market": [
-    0.647654,
-    1.070932
+    0.626939,
+    1.040502
    ]
   },
   "bands": [
    {
     "low": 30,
-    "n": 11,
-    "expected": 0.38786,
-    "hits": 3,
-    "roi": -0.41091
+    "n": 14,
+    "expected": 0.38835,
+    "hits": 5,
+    "roi": -0.22643
    },
    {
     "low": 40,
-    "n": 27,
-    "expected": 0.4491,
-    "hits": 10,
-    "roi": -0.30667
+    "n": 32,
+    "expected": 0.44734,
+    "hits": 13,
+    "roi": -0.23688
    },
    {
     "low": 50,
-    "n": 14,
-    "expected": 0.5316,
-    "hits": 8,
-    "roi": -0.06786
+    "n": 16,
+    "expected": 0.53141,
+    "hits": 10,
+    "roi": 0.01625
    },
    {
     "low": 60,
-    "n": 7,
-    "expected": 0.64033,
-    "hits": 4,
-    "roi": -0.21286
+    "n": 11,
+    "expected": 0.64131,
+    "hits": 6,
+    "roi": -0.25909
    },
    {
     "low": 70,
-    "n": 6,
-    "expected": 0.717,
-    "hits": 3,
-    "roi": -0.38833
+    "n": 7,
+    "expected": 0.71834,
+    "hits": 4,
+    "roi": -0.30286
    }
   ]
  },

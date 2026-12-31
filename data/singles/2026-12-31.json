@@ -260,6 +260,110 @@
      "t": "2026-12-30T04:08:44+03:00"
     }
    }
+  },
+  {
+   "id": "20261231-al-khlood-al-hazem",
+   "key": [
+    "2026-12-31",
+    "suudi arabistan pro lig",
+    "al-khlood",
+    "al-hazem"
+   ],
+   "code": "3418708",
+   "kickoff": "2026-12-31T18:10:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4625,
+    "X": 0.2458,
+    "2": 0.2918
+   },
+   "odds": {
+    "1": 1.81,
+    "X": 3.1,
+    "2": 2.69
+   },
+   "market": {
+    "1": 0.4625,
+    "X": 0.2458,
+    "2": 0.2918
+   },
+   "basis": "piyasa",
+   "confidence": "orta",
+   "ev": -0.162875,
+   "break_even": 0.552486,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-31T16:37:37+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-31T16:26:02+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-31T16:35:48+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-31T16:26:02+03:00"
+    }
+   }
+  },
+  {
+   "id": "20261231-al-ittihad-al-taawoun",
+   "key": [
+    "2026-12-31",
+    "suudi arabistan pro lig",
+    "al-ittihad",
+    "al-taawoun"
+   ],
+   "code": "3418707",
+   "kickoff": "2026-12-31T20:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6791,
+    "X": 0.1847,
+    "2": 0.1362
+   },
+   "odds": {
+    "1": 1.28,
+    "X": 3.86,
+    "2": 4.86
+   },
+   "market": {
+    "1": 0.6791,
+    "X": 0.1847,
+    "2": 0.1362
+   },
+   "basis": "piyasa",
+   "confidence": "yüksek",
+   "ev": -0.130752,
+   "break_even": 0.78125,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2026-12-31T16:37:37+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2026-12-31T16:26:02+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2026-12-31T16:35:48+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2026-12-31T16:26:02+03:00"
+    }
+   }
   }
  ]
 }

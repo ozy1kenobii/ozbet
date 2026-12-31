@@ -222,8 +222,17 @@
    "away": {
     "name": "Leeds Utd"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     5
+    ],
+    "ht": [
+     0,
+     3
+    ]
+   },
    "flags": [
     "Model-piyasa farkı çok büyük (veri hatası olabilir)"
    ],
@@ -255,6 +264,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-29T21:24:45+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -2581,8 +2594,17 @@
    "away": {
     "name": "Brighton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -2612,6 +2634,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-29T21:24:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -5090,8 +5116,17 @@
    "away": {
     "name": "Man. City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -5121,6 +5156,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-29T21:24:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -9870,8 +9909,17 @@
    "away": {
     "name": "Stoke City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     3
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -9901,6 +9949,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-29T21:24:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -14618,8 +14670,17 @@
    "away": {
     "name": "Sheffield Utd"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -14645,6 +14706,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-29T21:24:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -16952,8 +17017,17 @@
    "away": {
     "name": "Bolton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -16979,6 +17053,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-29T21:24:45+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -19468,8 +19546,17 @@
    "away": {
     "name": "Portsmouth"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     4,
+     2
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -19495,6 +19582,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-29T21:24:45+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -28682,8 +28773,17 @@
    "away": {
     "name": "Wolverhampton"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -28709,6 +28809,10 @@
     "predictions": {
      "source": "sportytrader, freesupertips",
      "t": "2026-12-29T21:24:45+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -35420,8 +35524,17 @@
    "away": {
     "name": "West Ham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     3
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -35447,6 +35560,10 @@
     "predictions": {
      "source": "freesupertips",
      "t": "2026-12-29T21:24:48+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -37916,8 +38033,17 @@
    "away": {
     "name": "Famalicao"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   },
    "flags": [],
    "provenance": {
     "fixture": {
@@ -37939,6 +38065,10 @@
     "model": {
      "source": "OZBET Dixon-Coles + 10.000 MC",
      "t": "2026-12-29T21:24:59+03:00"
+    },
+    "score": {
+     "source": "football-data.co.uk",
+     "t": "2026-12-31T16:26:01+03:00"
     }
    },
    "odds": {
@@ -114103,8 +114233,17 @@
    "away": {
     "name": "Rotherham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     3
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -120356,8 +120495,17 @@
    "away": {
     "name": "Bradford"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     3
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -124536,8 +124684,17 @@
    "away": {
     "name": "Oxford"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -126543,8 +126700,17 @@
    "away": {
     "name": "Doncaster"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -130745,8 +130911,17 @@
    "away": {
     "name": "Crawley Town"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -135019,8 +135194,17 @@
    "away": {
     "name": "Barnet"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     3,
+     1
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -137262,8 +137446,17 @@
    "away": {
     "name": "Oldham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -141395,8 +141588,17 @@
    "away": {
     "name": "Leicester City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Model-piyasa farkı çok büyük (veri hatası olabilir)",
@@ -149383,8 +149585,17 @@
    "away": {
     "name": "Cheltenham"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -153527,8 +153738,17 @@
    "away": {
     "name": "Bristol Rovers"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -157359,8 +157579,17 @@
    "away": {
     "name": "Salford City"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     0,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -163906,8 +164135,17 @@
    "away": {
     "name": "Huddersfield"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -168038,8 +168276,17 @@
    "away": {
     "name": "Chesterfield"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -176208,8 +176455,17 @@
    "away": {
     "name": "Stevenage"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     4,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
@@ -180364,8 +180620,17 @@
    "away": {
     "name": "Peterborough"
    },
-   "status": "scheduled",
-   "result": null,
+   "status": "finished",
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   },
    "flags": [
     "Lig dışı/düşük kapsam",
     "Kupa/çapraz lig: model düşük güvenli, değer etiketi verilmez"
