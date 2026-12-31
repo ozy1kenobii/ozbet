@@ -519,28 +519,12 @@
   {
    "id": "20261202-e-frankfurt-borussia-dortmund",
    "state": "candidate"
-  },
-  {
-   "id": "20261201-holstein-kiel-koln",
-   "state": "candidate"
-  },
-  {
-   "id": "20261201-stuttgart-d-dresden",
-   "state": "candidate"
-  },
-  {
-   "id": "20261201-bayern-munih-hertha-berlin",
-   "state": "candidate"
-  },
-  {
-   "id": "20261201-borussia-mgladbach-darmstadt-98",
-   "state": "candidate"
   }
  ],
  "counts": {
   "excluded": 6,
-  "candidate": 128,
-  "missing": 119,
+  "missing": 121,
+  "candidate": 124,
   "matched": 5,
   "time": 1
  },
@@ -603,7 +587,7 @@
  },
  "historic_day": "2026-12-19",
  "version": "gamma-dc-1",
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "health": [
   {
    "file": "xg.csv",
@@ -727,7 +711,6 @@
   }
  ],
  "days": {
-  "2026-12-31": 0,
   "2027-01-01": 12,
   "2027-01-02": 22
  },
@@ -1080,16 +1063,16 @@
    }
   },
   "sample": 357,
-  "training": 399,
+  "training": 414,
   "models": {
    "rest": {
-    "n": 397,
+    "n": 412,
     "coef": 0.0269866,
     "leagues": {}
    },
    "travel": {
-    "n": 397,
-    "coef": -0.0349053,
+    "n": 411,
+    "coef": -0.0390545,
     "leagues": {}
    },
    "squad": null,
@@ -1104,13 +1087,13 @@
     "leagues": {}
    },
    "calibration": {
-    "n": 399,
-    "coef": -0.2150215,
+    "n": 414,
+    "coef": -0.2043393,
     "leagues": {
-     "ENG1": -0.0776859,
-     "ENG2": -0.222053,
-     "ESP1": 0.0455335,
-     "ITA2": 0.0559901
+     "ENG1": -0.0103529,
+     "ENG2": -0.2023698,
+     "ESP1": 0.0401936,
+     "ITA2": 0.052465
     }
    }
   },
