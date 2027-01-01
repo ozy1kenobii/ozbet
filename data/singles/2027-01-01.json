@@ -2628,6 +2628,82 @@
      "t": "2027-01-01T16:55:46+03:00"
     }
    }
+  },
+  {
+   "id": "20270101-leeds-everton",
+   "key": [
+    "2027-01-01",
+    "ENG1",
+    "leeds",
+    "everton"
+   ],
+   "code": "3420677",
+   "kickoff": "2027-01-01T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5362,
+    "X": 0.2655,
+    "2": 0.1983
+   },
+   "odds": {
+    "1": 1.6,
+    "X": 3.07,
+    "2": 3.96
+   },
+   "market": {
+    "1": 0.5468,
+    "X": 0.2611,
+    "2": 0.1921
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.14208,
+   "break_even": 0.625,
+   "comparison": {
+    "BFE": {
+     "1": 0.5297,
+     "X": 0.2721,
+     "2": 0.1982
+    },
+    "B365": {
+     "1": 0.5357,
+     "X": 0.2692,
+     "2": 0.1951
+    },
+    "BW": {
+     "1": 0.5257,
+     "X": 0.2659,
+     "2": 0.2084
+    }
+   },
+   "reference": {
+    "1": 0.5297,
+    "X": 0.2721,
+    "2": 0.1982
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-01T21:38:17+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-01T21:28:09+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-01T21:37:13+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-01T21:28:09+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-01T21:28:12+03:00"
+    }
+   }
   }
  ]
 }
