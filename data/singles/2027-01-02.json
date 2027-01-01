@@ -6072,6 +6072,1806 @@
      "t": "2027-01-02T00:46:47+03:00"
     }
    }
+  },
+  {
+   "id": "20270102-fiorentina-lazio",
+   "key": [
+    "2027-01-02",
+    "ITA1",
+    "fiorentina",
+    "lazio"
+   ],
+   "code": "3423119",
+   "kickoff": "2027-01-02T17:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2734,
+    "X": 0.2394,
+    "2": 0.4872
+   },
+   "odds": {
+    "1": 3.0,
+    "X": 3.34,
+    "2": 1.76
+   },
+   "market": {
+    "1": 0.2694,
+    "X": 0.2372,
+    "2": 0.4934
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.142528,
+   "break_even": 0.568182,
+   "comparison": {
+    "BFE": {
+     "1": 0.2621,
+     "X": 0.249,
+     "2": 0.4889
+    },
+    "B365": {
+     "1": 0.2596,
+     "X": 0.2385,
+     "2": 0.5019
+    },
+    "BW": {
+     "1": 0.2683,
+     "X": 0.2394,
+     "2": 0.4923
+    }
+   },
+   "reference": {
+    "1": 0.2621,
+    "X": 0.249,
+    "2": 0.4889
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:18+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-cagliari-genoa",
+   "key": [
+    "2027-01-02",
+    "ITA1",
+    "cagliari",
+    "genoa"
+   ],
+   "code": "3423120",
+   "kickoff": "2027-01-02T14:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.357,
+    "X": 0.3069,
+    "2": 0.3362
+   },
+   "odds": {
+    "1": 2.38,
+    "X": 2.64,
+    "2": 2.49
+   },
+   "market": {
+    "1": 0.3524,
+    "X": 0.313,
+    "2": 0.3347
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.15034,
+   "break_even": 0.420168,
+   "comparison": {
+    "BFE": {
+     "1": 0.3512,
+     "X": 0.3217,
+     "2": 0.327
+    },
+    "B365": {
+     "1": 0.3531,
+     "X": 0.3166,
+     "2": 0.3303
+    },
+    "BW": {
+     "1": 0.3498,
+     "X": 0.3134,
+     "2": 0.3368
+    }
+   },
+   "reference": {
+    "1": 0.3512,
+    "X": 0.3217,
+    "2": 0.327
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:18+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-monza-milan",
+   "key": [
+    "2027-01-02",
+    "ITA1",
+    "monza",
+    "milan"
+   ],
+   "code": "3423122",
+   "kickoff": "2027-01-02T22:45:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2121,
+    "X": 0.2372,
+    "2": 0.5507
+   },
+   "odds": {
+    "1": 3.7,
+    "X": 3.31,
+    "2": 1.59
+   },
+   "market": {
+    "1": 0.2094,
+    "X": 0.2394,
+    "2": 0.5513
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.124387,
+   "break_even": 0.628931,
+   "comparison": {
+    "BFE": {
+     "1": 0.2091,
+     "X": 0.2462,
+     "2": 0.5447
+    },
+    "B365": {
+     "1": 0.1949,
+     "X": 0.2539,
+     "2": 0.5512
+    },
+    "BW": {
+     "1": 0.2051,
+     "X": 0.2454,
+     "2": 0.5495
+    }
+   },
+   "reference": {
+    "1": 0.2091,
+    "X": 0.2462,
+    "2": 0.5447
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-torino-venezia",
+   "key": [
+    "2027-01-02",
+    "ITA1",
+    "torino",
+    "venezia"
+   ],
+   "code": "3423123",
+   "kickoff": "2027-01-02T17:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4422,
+    "X": 0.2809,
+    "2": 0.277
+   },
+   "odds": {
+    "1": 1.99,
+    "X": 2.85,
+    "2": 2.87
+   },
+   "market": {
+    "1": 0.4304,
+    "X": 0.2859,
+    "2": 0.2836
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.120022,
+   "break_even": 0.502513,
+   "comparison": {
+    "BFE": {
+     "1": 0.4171,
+     "X": 0.2957,
+     "2": 0.2871
+    },
+    "B365": {
+     "1": 0.4248,
+     "X": 0.2899,
+     "2": 0.2853
+    },
+    "BW": {
+     "1": 0.4231,
+     "X": 0.2838,
+     "2": 0.2931
+    }
+   },
+   "reference": {
+    "1": 0.4171,
+    "X": 0.2957,
+    "2": 0.2871
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-sunderland-hull",
+   "key": [
+    "2027-01-02",
+    "ENG1",
+    "sunderland",
+    "hull"
+   ],
+   "code": "3423250",
+   "kickoff": "2027-01-02T18:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4694,
+    "X": 0.2937,
+    "2": 0.2369
+   },
+   "odds": {
+    "1": 1.79,
+    "X": 2.8,
+    "2": 3.48
+   },
+   "market": {
+    "1": 0.4835,
+    "X": 0.2913,
+    "2": 0.2252
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.159774,
+   "break_even": 0.558659,
+   "comparison": {
+    "BFE": {
+     "1": 0.4825,
+     "X": 0.2873,
+     "2": 0.2301
+    },
+    "B365": {
+     "1": 0.4804,
+     "X": 0.286,
+     "2": 0.2336
+    },
+    "BW": {
+     "1": 0.4764,
+     "X": 0.287,
+     "2": 0.2366
+    }
+   },
+   "reference": {
+    "1": 0.4825,
+    "X": 0.2873,
+    "2": 0.2301
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-nottingham-f-fulham",
+   "key": [
+    "2027-01-02",
+    "ENG1",
+    "nottingham-f",
+    "fulham"
+   ],
+   "code": "3423251",
+   "kickoff": "2027-01-02T18:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5106,
+    "X": 0.2663,
+    "2": 0.223
+   },
+   "odds": {
+    "1": 1.67,
+    "X": 3.08,
+    "2": 3.59
+   },
+   "market": {
+    "1": 0.5222,
+    "X": 0.2607,
+    "2": 0.2171
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.147298,
+   "break_even": 0.598802,
+   "comparison": {
+    "BFE": {
+     "1": 0.5129,
+     "X": 0.2718,
+     "2": 0.2153
+    },
+    "B365": {
+     "1": 0.5053,
+     "X": 0.268,
+     "2": 0.2268
+    },
+    "BW": {
+     "1": 0.503,
+     "X": 0.2661,
+     "2": 0.2309
+    }
+   },
+   "reference": {
+    "1": 0.5129,
+    "X": 0.2718,
+    "2": 0.2153
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-brighton-manchester-united",
+   "key": [
+    "2027-01-02",
+    "ENG1",
+    "brighton",
+    "manchester-united"
+   ],
+   "code": "3423252",
+   "kickoff": "2027-01-02T15:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5483,
+    "X": 0.2268,
+    "2": 0.2249
+   },
+   "odds": {
+    "1": 1.58,
+    "X": 3.54,
+    "2": 3.49
+   },
+   "market": {
+    "1": 0.5549,
+    "X": 0.2207,
+    "2": 0.2245
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.133686,
+   "break_even": 0.632911,
+   "comparison": {
+    "BFE": {
+     "1": 0.5306,
+     "X": 0.2347,
+     "2": 0.2347
+    },
+    "B365": {
+     "1": 0.5263,
+     "X": 0.2337,
+     "2": 0.24
+    },
+    "BW": {
+     "1": 0.5263,
+     "X": 0.2337,
+     "2": 0.24
+    }
+   },
+   "reference": {
+    "1": 0.5306,
+    "X": 0.2347,
+    "2": 0.2347
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-liverpool-coventry",
+   "key": [
+    "2027-01-02",
+    "ENG1",
+    "liverpool",
+    "coventry"
+   ],
+   "code": "3423253",
+   "kickoff": "2027-01-02T18:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.8393,
+    "X": 0.1049,
+    "2": 0.0558
+   },
+   "odds": {
+    "1": 1.06,
+    "X": 6.32,
+    "2": 9.65
+   },
+   "market": {
+    "1": 0.8499,
+    "X": 0.0981,
+    "2": 0.052
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.110342,
+   "break_even": 0.943396,
+   "comparison": {
+    "BFE": {
+     "1": 0.7863,
+     "X": 0.1344,
+     "2": 0.0793
+    },
+    "B365": {
+     "1": 0.7808,
+     "X": 0.1474,
+     "2": 0.0719
+    },
+    "BW": {
+     "1": 0.7819,
+     "X": 0.123,
+     "2": 0.0951
+    }
+   },
+   "reference": {
+    "1": 0.7863,
+    "X": 0.1344,
+    "2": 0.0793
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-bournemouth-aston-villa",
+   "key": [
+    "2027-01-02",
+    "ENG1",
+    "bournemouth",
+    "aston-villa"
+   ],
+   "code": "3423254",
+   "kickoff": "2027-01-02T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.4418,
+    "X": 0.2526,
+    "2": 0.3055
+   },
+   "odds": {
+    "1": 1.93,
+    "X": 3.22,
+    "2": 2.69
+   },
+   "market": {
+    "1": 0.4458,
+    "X": 0.2481,
+    "2": 0.3061
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.147326,
+   "break_even": 0.518135,
+   "comparison": {
+    "BFE": {
+     "1": 0.4204,
+     "X": 0.2602,
+     "2": 0.3195
+    },
+    "B365": {
+     "1": 0.4233,
+     "X": 0.2516,
+     "2": 0.3251
+    },
+    "BW": {
+     "1": 0.4145,
+     "X": 0.2597,
+     "2": 0.3258
+    }
+   },
+   "reference": {
+    "1": 0.4204,
+    "X": 0.2602,
+    "2": 0.3195
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:19+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-brentford-crystal-palace",
+   "key": [
+    "2027-01-02",
+    "ENG1",
+    "brentford",
+    "crystal-palace"
+   ],
+   "code": "3423256",
+   "kickoff": "2027-01-02T18:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6419,
+    "X": 0.205,
+    "2": 0.1531
+   },
+   "odds": {
+    "1": 1.35,
+    "X": 3.86,
+    "2": 4.9
+   },
+   "market": {
+    "1": 0.657,
+    "X": 0.1971,
+    "2": 0.1459
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.133435,
+   "break_even": 0.740741,
+   "comparison": {
+    "BFE": {
+     "1": 0.5991,
+     "X": 0.2247,
+     "2": 0.1761
+    },
+    "B365": {
+     "1": 0.6169,
+     "X": 0.2158,
+     "2": 0.1673
+    },
+    "BW": {
+     "1": 0.5971,
+     "X": 0.2126,
+     "2": 0.1903
+    }
+   },
+   "reference": {
+    "1": 0.5991,
+    "X": 0.2247,
+    "2": 0.1761
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-clermont-pau",
+   "key": [
+    "2027-01-02",
+    "FRA2",
+    "clermont",
+    "pau"
+   ],
+   "code": "3423260",
+   "kickoff": "2027-01-02T21:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.3469,
+    "X": 0.2753,
+    "2": 0.3778
+   },
+   "odds": {
+    "1": 2.43,
+    "X": 2.92,
+    "2": 2.24
+   },
+   "market": {
+    "1": 0.3441,
+    "X": 0.2785,
+    "2": 0.3774
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.153728,
+   "break_even": 0.446429,
+   "comparison": {
+    "BFE": {
+     "1": 0.2902,
+     "X": 0.2814,
+     "2": 0.4283
+    },
+    "B365": {
+     "1": 0.2871,
+     "X": 0.2871,
+     "2": 0.4258
+    },
+    "BW": {
+     "1": 0.2966,
+     "X": 0.2774,
+     "2": 0.426
+    }
+   },
+   "reference": {
+    "1": 0.2902,
+    "X": 0.2814,
+    "2": 0.4283
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-monaco-nice",
+   "key": [
+    "2027-01-02",
+    "FRA1",
+    "monaco",
+    "nice"
+   ],
+   "code": "3423267",
+   "kickoff": "2027-01-02T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5105,
+    "X": 0.2414,
+    "2": 0.2481
+   },
+   "odds": {
+    "1": 1.71,
+    "X": 3.29,
+    "2": 3.22
+   },
+   "market": {
+    "1": 0.5099,
+    "X": 0.2419,
+    "2": 0.2482
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.127045,
+   "break_even": 0.584795,
+   "comparison": {
+    "BFE": {
+     "1": 0.4896,
+     "X": 0.2586,
+     "2": 0.2518
+    },
+    "B365": {
+     "1": 0.5047,
+     "X": 0.2545,
+     "2": 0.2408
+    },
+    "BW": {
+     "1": 0.4899,
+     "X": 0.244,
+     "2": 0.2662
+    }
+   },
+   "reference": {
+    "1": 0.4896,
+    "X": 0.2586,
+    "2": 0.2518
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-troyes-rennes",
+   "key": [
+    "2027-01-02",
+    "FRA1",
+    "troyes",
+    "rennes"
+   ],
+   "code": "3423268",
+   "kickoff": "2027-01-02T23:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.2597,
+    "X": 0.2378,
+    "2": 0.5025
+   },
+   "odds": {
+    "1": 3.13,
+    "X": 3.34,
+    "2": 1.72
+   },
+   "market": {
+    "1": 0.2564,
+    "X": 0.2374,
+    "2": 0.5063
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.1357,
+   "break_even": 0.581395,
+   "comparison": {
+    "BFE": {
+     "1": 0.2659,
+     "X": 0.2485,
+     "2": 0.4856
+    },
+    "B365": {
+     "1": 0.2488,
+     "X": 0.2597,
+     "2": 0.4915
+    },
+    "BW": {
+     "1": 0.2742,
+     "X": 0.2438,
+     "2": 0.482
+    }
+   },
+   "reference": {
+    "1": 0.2659,
+    "X": 0.2485,
+    "2": 0.4856
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-brest-olympique-marsilya",
+   "key": [
+    "2027-01-02",
+    "FRA1",
+    "brest",
+    "olympique-marsilya"
+   ],
+   "code": "3423269",
+   "kickoff": "2027-01-02T19:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.348,
+    "X": 0.2531,
+    "2": 0.3988
+   },
+   "odds": {
+    "1": 2.39,
+    "X": 3.14,
+    "2": 2.15
+   },
+   "market": {
+    "1": 0.3501,
+    "X": 0.2552,
+    "2": 0.3947
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.14258,
+   "break_even": 0.465116,
+   "comparison": {
+    "BFE": {
+     "1": 0.3514,
+     "X": 0.2673,
+     "2": 0.3813
+    },
+    "B365": {
+     "1": 0.3513,
+     "X": 0.26,
+     "2": 0.3886
+    },
+    "BW": {
+     "1": 0.3513,
+     "X": 0.26,
+     "2": 0.3886
+    }
+   },
+   "reference": {
+    "1": 0.3514,
+    "X": 0.2673,
+    "2": 0.3813
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-toulouse-angers",
+   "key": [
+    "2027-01-02",
+    "FRA1",
+    "toulouse",
+    "angers"
+   ],
+   "code": "3423270",
+   "kickoff": "2027-01-02T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6831,
+    "X": 0.187,
+    "2": 0.1299
+   },
+   "odds": {
+    "1": 1.29,
+    "X": 4.08,
+    "2": 5.42
+   },
+   "market": {
+    "1": 0.6896,
+    "X": 0.1832,
+    "2": 0.1272
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.118801,
+   "break_even": 0.775194,
+   "comparison": {
+    "BFE": {
+     "1": 0.6506,
+     "X": 0.2074,
+     "2": 0.142
+    },
+    "B365": {
+     "1": 0.6455,
+     "X": 0.2152,
+     "2": 0.1392
+    },
+    "BW": {
+     "1": 0.6492,
+     "X": 0.206,
+     "2": 0.1448
+    }
+   },
+   "reference": {
+    "1": 0.6506,
+    "X": 0.2074,
+    "2": 0.142
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-lorient-auxerre",
+   "key": [
+    "2027-01-02",
+    "FRA1",
+    "lorient",
+    "auxerre"
+   ],
+   "code": "3423271",
+   "kickoff": "2027-01-02T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6226,
+    "X": 0.2319,
+    "2": 0.1455
+   },
+   "odds": {
+    "1": 1.39,
+    "X": 3.46,
+    "2": 5.17
+   },
+   "market": {
+    "1": 0.6374,
+    "X": 0.2259,
+    "2": 0.1367
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.134586,
+   "break_even": 0.719424,
+   "comparison": {
+    "BFE": {
+     "1": 0.5728,
+     "X": 0.2556,
+     "2": 0.1716
+    },
+    "B365": {
+     "1": 0.5662,
+     "X": 0.2599,
+     "2": 0.1739
+    },
+    "BW": {
+     "1": 0.5633,
+     "X": 0.253,
+     "2": 0.1837
+    }
+   },
+   "reference": {
+    "1": 0.5728,
+    "X": 0.2556,
+    "2": 0.1716
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-girona-ce-sabadell",
+   "key": [
+    "2027-01-02",
+    "ESP2",
+    "girona",
+    "ce-sabadell"
+   ],
+   "code": "3425733",
+   "kickoff": "2027-01-02T18:15:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5121,
+    "X": 0.2607,
+    "2": 0.2271
+   },
+   "odds": {
+    "1": 1.68,
+    "X": 3.12,
+    "2": 3.48
+   },
+   "market": {
+    "1": 0.5185,
+    "X": 0.2564,
+    "2": 0.2251
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.139672,
+   "break_even": 0.595238,
+   "comparison": {
+    "BFE": {
+     "1": 0.5105,
+     "X": 0.2653,
+     "2": 0.2242
+    },
+    "B365": {
+     "1": 0.5122,
+     "X": 0.2644,
+     "2": 0.2233
+    },
+    "BW": {
+     "1": 0.5037,
+     "X": 0.2763,
+     "2": 0.2201
+    }
+   },
+   "reference": {
+    "1": 0.5105,
+    "X": 0.2653,
+    "2": 0.2242
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-real-valladolid-burgos",
+   "key": [
+    "2027-01-02",
+    "ESP2",
+    "real-valladolid",
+    "burgos"
+   ],
+   "code": "3425737",
+   "kickoff": "2027-01-02T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.525,
+    "X": 0.2606,
+    "2": 0.2144
+   },
+   "odds": {
+    "1": 1.61,
+    "X": 3.15,
+    "2": 3.79
+   },
+   "market": {
+    "1": 0.5434,
+    "X": 0.2536,
+    "2": 0.203
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.15475,
+   "break_even": 0.621118,
+   "comparison": {
+    "BFE": {
+     "1": 0.5269,
+     "X": 0.2665,
+     "2": 0.2066
+    },
+    "B365": {
+     "1": 0.5272,
+     "X": 0.2597,
+     "2": 0.2131
+    },
+    "BW": {
+     "1": 0.5108,
+     "X": 0.2704,
+     "2": 0.2188
+    }
+   },
+   "reference": {
+    "1": 0.5269,
+    "X": 0.2665,
+    "2": 0.2066
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:20+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-granada-almeria",
+   "key": [
+    "2027-01-02",
+    "ESP2",
+    "granada",
+    "almeria"
+   ],
+   "code": "3425738",
+   "kickoff": "2027-01-02T23:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3719,
+    "X": 0.2875,
+    "2": 0.3406
+   },
+   "odds": {
+    "1": 2.29,
+    "X": 2.79,
+    "2": 2.47
+   },
+   "market": {
+    "1": 0.3683,
+    "X": 0.2938,
+    "2": 0.3379
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.148349,
+   "break_even": 0.436681,
+   "comparison": {
+    "BFE": {
+     "1": 0.3605,
+     "X": 0.3026,
+     "2": 0.3369
+    },
+    "B365": {
+     "1": 0.3732,
+     "X": 0.2827,
+     "2": 0.3441
+    },
+    "BW": {
+     "1": 0.3584,
+     "X": 0.2905,
+     "2": 0.3511
+    }
+   },
+   "reference": {
+    "1": 0.3605,
+    "X": 0.3026,
+    "2": 0.3369
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:21+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-eibar-r-sociedad--b",
+   "key": [
+    "2027-01-02",
+    "ESP2",
+    "eibar",
+    "r-sociedad--b"
+   ],
+   "code": "3425739",
+   "kickoff": "2027-01-02T16:00:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.5993,
+    "X": 0.2276,
+    "2": 0.1731
+   },
+   "odds": {
+    "1": 1.46,
+    "X": 3.49,
+    "2": 4.4
+   },
+   "market": {
+    "1": 0.6057,
+    "X": 0.225,
+    "2": 0.1693
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.125022,
+   "break_even": 0.684932,
+   "comparison": {
+    "BFE": {
+     "1": 0.5494,
+     "X": 0.2406,
+     "2": 0.21
+    },
+    "B365": {
+     "1": 0.552,
+     "X": 0.2512,
+     "2": 0.1969
+    },
+    "BW": {
+     "1": 0.5439,
+     "X": 0.2473,
+     "2": 0.2087
+    }
+   },
+   "reference": {
+    "1": 0.5494,
+    "X": 0.2406,
+    "2": 0.21
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:21+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-levante-valencia",
+   "key": [
+    "2027-01-02",
+    "ESP1",
+    "levante",
+    "valencia"
+   ],
+   "code": "3425767",
+   "kickoff": "2027-01-02T18:15:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.3771,
+    "X": 0.2831,
+    "2": 0.3398
+   },
+   "odds": {
+    "1": 2.28,
+    "X": 2.87,
+    "2": 2.41
+   },
+   "market": {
+    "1": 0.3694,
+    "X": 0.2837,
+    "2": 0.3469
+   },
+   "basis": "piyasa+model",
+   "confidence": "düşük",
+   "ev": -0.140212,
+   "break_even": 0.438596,
+   "comparison": {
+    "BFE": {
+     "1": 0.3635,
+     "X": 0.286,
+     "2": 0.3505
+    },
+    "B365": {
+     "1": 0.3648,
+     "X": 0.2844,
+     "2": 0.3508
+    },
+    "BW": {
+     "1": 0.3648,
+     "X": 0.2844,
+     "2": 0.3508
+    }
+   },
+   "reference": {
+    "1": 0.3635,
+    "X": 0.286,
+    "2": 0.3505
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:21+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-rayo-vallecano-atletico-madrid",
+   "key": [
+    "2027-01-02",
+    "ESP1",
+    "rayo-vallecano",
+    "atletico-madrid"
+   ],
+   "code": "3425768",
+   "kickoff": "2027-01-02T16:00:00+03:00",
+   "outcome": "2",
+   "probs": {
+    "1": 0.1875,
+    "X": 0.2269,
+    "2": 0.5856
+   },
+   "odds": {
+    "1": 4.24,
+    "X": 3.56,
+    "2": 1.46
+   },
+   "market": {
+    "1": 0.1766,
+    "X": 0.2188,
+    "2": 0.6046
+   },
+   "basis": "piyasa+model",
+   "confidence": "orta",
+   "ev": -0.145024,
+   "break_even": 0.684932,
+   "comparison": {
+    "BFE": {
+     "1": 0.1855,
+     "X": 0.2406,
+     "2": 0.5739
+    },
+    "B365": {
+     "1": 0.1855,
+     "X": 0.2349,
+     "2": 0.5796
+    },
+    "BW": {
+     "1": 0.1986,
+     "X": 0.2307,
+     "2": 0.5707
+    }
+   },
+   "reference": {
+    "1": 0.1855,
+    "X": 0.2406,
+    "2": 0.5739
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:21+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-r-sociedad-osasuna",
+   "key": [
+    "2027-01-02",
+    "ESP1",
+    "r-sociedad",
+    "osasuna"
+   ],
+   "code": "3425774",
+   "kickoff": "2027-01-02T20:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.6061,
+    "X": 0.2127,
+    "2": 0.1812
+   },
+   "odds": {
+    "1": 1.42,
+    "X": 3.75,
+    "2": 4.32
+   },
+   "market": {
+    "1": 0.6228,
+    "X": 0.2051,
+    "2": 0.1721
+   },
+   "basis": "piyasa+model",
+   "confidence": "yüksek",
+   "ev": -0.139338,
+   "break_even": 0.704225,
+   "comparison": {
+    "BFE": {
+     "1": 0.5977,
+     "X": 0.2214,
+     "2": 0.181
+    },
+    "B365": {
+     "1": 0.6026,
+     "X": 0.2139,
+     "2": 0.1834
+    },
+    "BW": {
+     "1": 0.58,
+     "X": 0.2264,
+     "2": 0.1936
+    }
+   },
+   "reference": {
+    "1": 0.5977,
+    "X": 0.2214,
+    "2": 0.181
+   },
+   "reference_source": "betfair",
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "iddaa.com, nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "OZBET Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:21+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "sharp": {
+     "source": "football-data.co.uk fixtures.csv (betfair) × iddaa oranı",
+     "t": "2027-01-02T01:53:52+03:00"
+    }
+   }
+  },
+  {
+   "id": "20270102-sporting-cp-santa-clara",
+   "key": [
+    "2027-01-02",
+    "POR1",
+    "sporting-cp",
+    "santa-clara"
+   ],
+   "code": "3432611",
+   "kickoff": "2027-01-02T23:30:00+03:00",
+   "outcome": "1",
+   "probs": {
+    "1": 0.7671,
+    "X": 0.1541,
+    "2": 0.0788
+   },
+   "odds": {
+    "1": 1.17,
+    "X": 4.66,
+    "2": 7.62
+   },
+   "market": {
+    "1": 0.7671,
+    "X": 0.1541,
+    "2": 0.0788
+   },
+   "basis": "piyasa",
+   "confidence": "yüksek",
+   "ev": -0.102493,
+   "break_even": 0.854701,
+   "comparison": null,
+   "reference": null,
+   "reference_source": null,
+   "decision": "pass",
+   "reason": "fiyat",
+   "version": "ms-logit-v1",
+   "at": "2027-01-02T02:03:06+03:00",
+   "sources": {
+    "odds": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    },
+    "model": {
+     "source": "iddaa oranları (Shin) → Dixon-Coles + 10.000 MC",
+     "t": "2027-01-02T02:01:21+03:00"
+    },
+    "fixture": {
+     "source": "nesine",
+     "t": "2027-01-02T01:53:49+03:00"
+    }
+   }
   }
  ]
 }
